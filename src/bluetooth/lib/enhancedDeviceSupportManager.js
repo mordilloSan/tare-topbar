@@ -1,7 +1,7 @@
 'use strict';
 import GObject from 'gi://GObject';
 
-import {getBluezDeviceProxy} from './bluezDeviceProxy.js';
+import {getBluezDeviceProxyAsync} from './bluezDeviceProxy.js';
 import {DbusClient} from './dbusClient.js';
 import {isBudsLink, DeviceTypeBudsLink} from './devices/budslink/companionDevices.js';
 import {isGfps, DeviceTypeGfpsLink} from './devices/budslink/gfpsDevice.js';
@@ -17,6 +17,32 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
         this._extPath = toggle.extPath;
         this._deviceMap = new Map();
         this._companionMap = new Map();
+        this._bluezProxies = new Map();
+    }
+
+    // Tare Topbar: one proxy for each device, made without waiting for BlueZ and then kept.
+    // Upstream made a new one for every device on every sync, and the shell stood still
+    // until BlueZ had answered each of them.
+    _bluezProxy(path) {
+        let entry = this._bluezProxies.get(path);
+        if (!entry) {
+            entry = {ready: false, proxy: null};
+            this._bluezProxies.set(path, entry);
+            entry.proxy = getBluezDeviceProxyAsync(path, () => {
+                if (entry.ready || this._bluezProxies.get(path) !== entry)
+                    return;
+                entry.ready = true;
+                this._toggle.sync();
+            });
+        }
+        return entry;
+    }
+
+    // Tare Topbar: false until BlueZ has said what the device is, or has failed to. The
+    // toggle makes the item of a device only after that, because the kind of item is chosen
+    // when it is made and does not change later.
+    isDeviceKnown(path) {
+        return this._bluezProxy(path).ready;
     }
 
     updateDeviceMapCb(path, dataHandler, alias = null) {
@@ -50,7 +76,7 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
             deviceProps.connected = connected;
         }
 
-        const bluezDeviceProxy = getBluezDeviceProxy(path);
+        const bluezDeviceProxy = this._bluezProxy(path).proxy;
 
         const deviceModes = [
             {
@@ -95,7 +121,7 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
                 } else if (deviceProps.type === DeviceTypeGattBas) {
                     deviceProps.enhancedDevice =
                         new GattBasDevices(this._settings, path, deviceProps.deviceIcon,
-                            this.updateDeviceMapCb.bind(this));
+                            this.updateDeviceMapCb.bind(this), this._bluezProxy(path).proxy);
                 }
             } else if (!deviceProps.connected && deviceProps.enhancedDevice) {
                 this._destroyEnhancedDevice(path);
@@ -199,6 +225,7 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
 
         this._destroyEnhancedDevice(path);
         this._deviceMap.delete(path);
+        this._bluezProxies.delete(path);
     }
 
     destroy() {
@@ -207,5 +234,6 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
         const paths = Array.from(this._deviceMap.keys());
         for (const path of paths)
             this._removedEnhancedDevice(path);
+        this._bluezProxies.clear();
     }
 });

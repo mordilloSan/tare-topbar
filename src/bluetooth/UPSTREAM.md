@@ -24,3 +24,9 @@ Each one has a comment that starts with "Tare Topbar:" in the code.
 - `lib/devices/gattBas/gattBasDevices.js`: `destroy()` destroys its `GattBasDbus` and
   disconnects its handler from the settings. Without that, every Bluetooth LE device that was
   ever connected keeps its D-Bus proxies and stays in memory until the shell restarts.
+- `lib/bluezDeviceProxy.js`, `lib/enhancedDeviceSupportManager.js`, `lib/bluetoothToggle.js`
+  and `lib/devices/gattBas/gattBasDevices.js`: the manager keeps one BlueZ proxy for each
+  device and makes it without waiting for BlueZ. Upstream made a new one for every paired
+  device on every sync, and the shell stood still until BlueZ had answered each of them. The
+  toggle makes the item of a device once its proxy is ready (`isDeviceKnown`), and the GATT
+  device takes the manager's proxy and does not make its own.

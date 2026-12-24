@@ -484,6 +484,12 @@ export const BluetoothBatteryMeter = GObject.registerClass({
                 continue;
             }
 
+            // Tare Topbar: what kind of device this is comes from BlueZ, which is asked
+            // without waiting for the answer. The manager syncs again when the answer is
+            // there, and the item is made then.
+            if (this.enhancedDeviceManager && !this.enhancedDeviceManager.isDeviceKnown(path))
+                continue;
+
             const enhancedDeviceProps = this.enhancedDeviceManager?.onDeviceSync(
                 path, dev.connected, dev.icon, dev.alias);
 

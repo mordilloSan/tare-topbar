@@ -18,7 +18,7 @@ export function isGattBas(bluezDeviceProxy) {
 export const GattBasDevices = GObject.registerClass({
     GTypeName: 'TareTopbarBluetooth_GattBasDevices',
 }, class GattBasDevices extends GObject.Object {
-    _init(settings, devicePath, icon, updateDeviceMapCb) {
+    _init(settings, devicePath, icon, updateDeviceMapCb, bluezDeviceProxy = null) {
         super._init();
         this._settings = settings;
         this._devicePath = devicePath;
@@ -31,7 +31,9 @@ export const GattBasDevices = GObject.registerClass({
             updateBatteryProps: this.updateBatteryProps.bind(this),
         };
 
-        this._bluezDeviceProxy = getBluezDeviceProxy(this._devicePath);
+        // Tare Topbar: the manager hands over the proxy it already has, so that the shell
+        // does not have to wait for BlueZ here.
+        this._bluezDeviceProxy = bluezDeviceProxy ?? getBluezDeviceProxy(this._devicePath);
         const servicesResolved = this._bluezDeviceProxy.ServicesResolved;
         if (!servicesResolved) {
             this._bluezSignalId = this._bluezDeviceProxy.connect(

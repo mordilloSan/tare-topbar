@@ -20,3 +20,9 @@ const BluezDeviceProxy = Gio.DBusProxy.makeProxyWrapper(BluezDeviceInterface);
 export function getBluezDeviceProxy(path) {
     return  new BluezDeviceProxy(Gio.DBus.system, 'org.bluez', path);
 }
+
+// Tare Topbar: the same proxy, made without waiting for BlueZ to answer. Its properties read
+// as empty until onReady is called, and stay empty if BlueZ did not answer.
+export function getBluezDeviceProxyAsync(path, onReady) {
+    return new BluezDeviceProxy(Gio.DBus.system, 'org.bluez', path, onReady);
+}
