@@ -1,6 +1,6 @@
 # Checks, tests, installs and packs Tare Topbar. Run "make" to list the targets.
 # Needs: glib-compile-schemas and msgfmt (check, build, install, pack), shellcheck and shfmt (check),
-#        gjs (test), zip (pack)
+#        gjs (test), zip (pack), gnome-shell (try)
 
 SHELL := bash
 .SHELLFLAGS := -euo pipefail -c
@@ -18,10 +18,11 @@ SHIPPED := metadata.json extension.js prefs.js src icons LICENSE NOTICE
 # The shell loads one stylesheet. The Bluetooth part brings its own, which the build adds to ours.
 STYLESHEETS := stylesheet.css src/bluetooth/stylesheet.css
 
-SCRIPTS := tools/vendor.sh tools/merge-translations.sh tools/try.sh .github/scripts/install-build-tools.sh
+SCRIPTS := tools/vendor.sh tools/merge-translations.sh tools/try.sh $(wildcard tools/try/*.sh) \
+	.github/scripts/install-build-tools.sh
 
 .DEFAULT_GOAL := help
-.PHONY: help check test install uninstall pack clean build
+.PHONY: help check test try install uninstall pack clean build
 
 # Quiet by default: a target prints what it is doing and a ✓ or ✗ for each step.
 # "make V=1 <target>" also shows every command, and "make V=1 test" names every test.
@@ -69,6 +70,20 @@ check: need-glib-compile-schemas need-msgfmt need-shellcheck need-shfmt ## Check
 test: need-gjs ## Run the unit tests
 	@$(SAY) "$(CYAN)🧪 Running the unit tests...$(RESET)"
 	$(call step,Unit tests,gjs -m tests/run.js $(if $(V),--verbose))
+
+# What a run printed is kept in build/try, and the facts that failed are shown.
+try_step = $(call step,$(1),mkdir -p build/try && $(2) > build/try/$(1).txt 2>&1 || { grep -E "^(FAIL|try:)" build/try/$(1).txt >&2; exit 1; })
+
+try: need-gnome-shell need-gjs ## Run the extension and the scenarios of tools/try in a GNOME Shell of their own
+	@$(SAY) "$(CYAN)🧪 Trying the extension in a GNOME Shell of its own...$(RESET)"
+	$(call try_step,start,tools/try.sh)
+	$(call try_step,transparency,tools/try.sh tools/try/transparency.sh)
+	$(call try_step,matching,tools/try.sh tools/try/matching.sh)
+	$(call try_step,matching-150,TRY_MONITOR=1920x1080 tools/try.sh tools/try/matching.sh 1.5)
+	$(call try_step,matching-second-screen,TRY_MONITOR="1280x720 1280x720" tools/try.sh tools/try/matching.sh 1 1)
+	$(call try_step,hide,tools/try.sh tools/try/hide.sh)
+	$(call try_step,tray,tools/try.sh tools/try/tray.sh)
+	$(call try_step,bluetooth,tools/try.sh tools/try/bluetooth.sh)
 
 install: need-glib-compile-schemas need-msgfmt build ## Install your local copy into GNOME Shell
 	@$(SAY) "$(CYAN)🚀 Installing to $(INSTALL_DIR)...$(RESET)"

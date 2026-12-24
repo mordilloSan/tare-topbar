@@ -4,6 +4,9 @@
 #   tools/try.sh                 start, check every part, save two pictures, stop
 #   tools/try.sh <command...>    start, run the command inside the session, stop
 #
+# tools/try/ has commands for the second form, one scenario each, that check what the default
+# run cannot see: tools/try.sh tools/try/hide.sh. "make try" runs everything.
+#
 # The shell is headless and has its own D-Bus session, settings, home and runtime folders,
 # so your own session is not touched and you do not need to log out. It still talks to the
 # real Bluetooth service, so the earbud connections ("BudsLink") are off here: this shell
@@ -17,15 +20,15 @@
 #
 # Extra settings for one run: TRY_SETTINGS="key=value hide:key=value" (a prefix picks the
 # .hide, .tray or .bluetooth schema), TRY_EXTENSIONS="uuid uuid" to turn on other installed
-# extensions too, TRY_MONITOR=1920x1080 for another screen size, TRY_KEEP=1 to keep the
-# temporary folder.
+# extensions too, TRY_MONITOR=1920x1080 for another screen size or TRY_MONITOR="1280x720
+# 1280x720" for two screens, TRY_KEEP=1 to keep the temporary folder.
 #
 # Needs: gnome-shell, dbus-run-session, gsettings, gdbus, glib-compile-schemas, make
 set -euo pipefail
 
 UUID=tare-topbar@tare-os
 SCHEMA=org.gnome.shell.extensions.tare-topbar
-MONITOR=${TRY_MONITOR:-1280x720}
+MONITORS=${TRY_MONITOR:-1280x720}
 WAYLAND_NAME=tare-topbar-try
 REPO=$(cd "$(dirname "$0")/.." && pwd)
 
@@ -144,8 +147,11 @@ inside() {
 	ext_set bluetooth:enable-gfps-device false
 	for pair in ${TRY_SETTINGS:-}; do ext_set "${pair%%=*}" "${pair#*=}"; done
 
+	local size monitors=()
+	for size in $MONITORS; do monitors+=(--virtual-monitor "$size"); done
+
 	trap stop_shell EXIT
-	gnome-shell --headless --unsafe-mode --virtual-monitor "$MONITOR" \
+	gnome-shell --headless --unsafe-mode "${monitors[@]}" \
 		--wayland-display "$WAYLAND_NAME" >"$TRY_WORK/shell.log" 2>&1 &
 	SHELL_PID=$!
 	for _ in {1..150}; do
