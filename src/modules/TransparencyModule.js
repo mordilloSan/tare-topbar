@@ -50,6 +50,8 @@ export class TransparencyModule {
         this._settings = null;
         this._isWatchingWindows = false;
         this._stylesBefore = null;
+        this._config = null;
+        this._applyLaterId = 0;
     }
 
     enable() {
@@ -58,27 +60,33 @@ export class TransparencyModule {
         this._stylesBefore = new Map(
             [Main.layoutManager.panelBox, ...groupBoxes()].map(actor => [actor, actor.get_style()]));
 
-        for (const key of STYLE_KEYS)
-            this._settings.connectObject(`changed::${key}`, () => this._apply(), this);
-        this._settings.connectObject(`changed::${WATCH_KEY}`, () => this._syncWindowWatch(), this);
+        this._readSettings();
+        for (const key of STYLE_KEYS) {
+            this._settings.connectObject(`changed::${key}`, () => {
+                this._readSettings();
+                this._queueApply();
+            }, this);
+        }
+        this._settings.connectObject(`changed::${WATCH_KEY}`, () => {
+            this._readSettings();
+            this._syncWindowWatch();
+        }, this);
 
         // 'showing' and 'hiding' fire as the overview starts to open or close, which is when
         // the shell's own theme changes the bar too.
-        Main.overview.connectObject(
-            'showing', () => this._apply(),
-            'hiding', () => this._apply(),
-            this);
+        const queueApply = () => this._queueApply();
+        Main.overview.connectObject('showing', queueApply, 'hiding', queueApply, this);
 
         // Items come and go, and show and hide: a group that becomes empty loses its pill.
         for (const box of groupBoxes()) {
             box.connectObject(
                 'child-added', (_box, item) => {
                     this._watchItem(item);
-                    this._apply();
+                    this._queueApply();
                 },
                 'child-removed', (_box, item) => {
                     item.disconnectObject(this);
-                    this._apply();
+                    this._queueApply();
                 },
                 this);
             box.get_children().forEach(item => this._watchItem(item));
@@ -95,14 +103,48 @@ export class TransparencyModule {
             box.get_children().forEach(item => item.disconnectObject(this));
         }
         this._unwatchWindows();
+        this._cancelQueuedApply();
 
         this._setLook(null);
         this._stylesBefore = null;
+        this._config = null;
         this._settings = null;
     }
 
+    // The settings are read when they change, not each time the look is worked out.
+    _readSettings() {
+        const settings = this._settings;
+        this._config = {
+            style: settings.get_string('background-style'),
+            color: settings.get_string('background-color'),
+            opacity: settings.get_int('background-opacity'),
+            solidOpacity: settings.get_int('solid-opacity'),
+            cornerRadius: settings.get_int('corner-radius'),
+            keepLookInOverview: settings.get_boolean('keep-look-in-overview'),
+            solidUnderWindows: settings.get_boolean(WATCH_KEY),
+        };
+    }
+
+    // A window that is dragged reports every step, and the bar reports every frame as it
+    // slides. However many of those arrive before the next frame is drawn, the look is
+    // worked out once, just before that frame.
+    _queueApply() {
+        if (this._applyLaterId) return;
+        this._applyLaterId = global.compositor.get_laters().add(Meta.LaterType.BEFORE_REDRAW, () => {
+            this._applyLaterId = 0;
+            this._apply();
+            return false;
+        });
+    }
+
+    _cancelQueuedApply() {
+        if (!this._applyLaterId) return;
+        global.compositor.get_laters().remove(this._applyLaterId);
+        this._applyLaterId = 0;
+    }
+
     _watchItem(item) {
-        item.connectObject('notify::visible', () => this._apply(), this);
+        item.connectObject('notify::visible', () => this._queueApply(), this);
     }
 
     // look is what panelLook() returns: null for the bar as the theme draws it.
@@ -119,7 +161,7 @@ export class TransparencyModule {
     }
 
     _syncWindowWatch() {
-        if (this._settings.get_boolean(WATCH_KEY)) this._watchWindows();
+        if (this._config.solidUnderWindows) this._watchWindows();
         else this._unwatchWindows();
         this._apply();
     }
@@ -128,11 +170,11 @@ export class TransparencyModule {
         if (this._isWatchingWindows) return;
         this._isWatchingWindows = true;
 
-        const apply = () => this._apply();
+        const apply = () => this._queueApply();
         global.display.connectObject(
             'window-created', (_display, window) => {
                 this._watchWindow(window);
-                this._apply();
+                this._queueApply();
             },
             'restacked', apply,
             'window-entered-monitor', apply,
@@ -152,10 +194,16 @@ export class TransparencyModule {
         for (const actor of global.get_window_actors()) this._watchWindow(actor.meta_window);
     }
 
+    // A window has no 'destroy' signal, so the shell does not let go of these handlers, or
+    // of the window, by itself: they go when the window does ('unmanaged').
     _watchWindow(window) {
         if (!window) return;
-        const apply = () => this._apply();
-        window.connectObject('position-changed', apply, 'size-changed', apply, this);
+        const apply = () => this._queueApply();
+        window.connectObject(
+            'position-changed', apply,
+            'size-changed', apply,
+            'unmanaged', () => window.disconnectObject(this),
+            this);
     }
 
     _unwatchWindows() {
@@ -189,19 +237,13 @@ export class TransparencyModule {
     }
 
     _apply() {
-        if (!this._settings) return;
+        if (!this._config) return;
         // True from the moment the overview starts to open until it starts to close.
         const inOverview = Main.overview.visibleTarget === true;
-        const solidUnderWindows = this._settings.get_boolean(WATCH_KEY);
+        const { solidUnderWindows } = this._config;
 
         this._setLook(panelLook({
-            style: this._settings.get_string('background-style'),
-            color: this._settings.get_string('background-color'),
-            opacity: this._settings.get_int('background-opacity'),
-            solidOpacity: this._settings.get_int('solid-opacity'),
-            cornerRadius: this._settings.get_int('corner-radius'),
-            keepLookInOverview: this._settings.get_boolean('keep-look-in-overview'),
-            solidUnderWindows,
+            ...this._config,
             inOverview,
             windowReaches: solidUnderWindows && !inOverview && this._aWindowReachesBar(),
         }));
