@@ -117,7 +117,15 @@ export class PanelVisibilityManager {
 
     hide(animationTime, trigger) {
         DEBUG("hide(" + trigger + ")");
-        if(this._preventHide) return;
+        if(this._preventHide) {
+            // Tare Topbar: the pointer is watched to hide the bar when it
+            // leaves. Once it has left a bar that has to stay, there is
+            // nothing more to watch for, and the listener would otherwise run
+            // this far on every pointer move until the bar next hides.
+            if(!this._isHovering(...global.get_pointer()))
+                this._stopWatchingPointer();
+            return;
+        }
 
         let anchor_y = PanelBox.get_pivot_point()[1],
             delta_y = -PanelBox.height;

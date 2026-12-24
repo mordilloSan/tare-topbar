@@ -21,3 +21,6 @@ Each one has a comment that starts with "Tare Topbar:" in the code.
 - `lib/bluetoothToggle.js` and `lib/hideBackgroundApps.js`: the wait for the Quick Settings
   item is a 100 ms timer and not an idle source. The idle source kept one processor fully busy
   until the item appeared, and for good on a shell where it never does.
+- `lib/devices/gattBas/gattBasDevices.js`: `destroy()` destroys its `GattBasDbus` and
+  disconnects its handler from the settings. Without that, every Bluetooth LE device that was
+  ever connected keeps its D-Bus proxies and stays in memory until the shell restarts.

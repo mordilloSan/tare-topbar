@@ -181,6 +181,11 @@ export const GattBasDevices = GObject.registerClass({
             this._bluezDeviceProxy.disconnect(this._bluezSignalId);
         this._bluezSignalId = null;
         this._bluezDeviceProxy = null;
+        // Tare Topbar: without these two, every device that was ever connected keeps its
+        // D-Bus proxies and its settings handler, and stays in memory with them.
+        this._gattBasDbus?.destroy();
+        this._gattBasDbus = null;
+        this._settings.disconnectObject(this);
         this.dataHandler = null;
         this._battInfoRecieved = false;
     }
