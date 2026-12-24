@@ -102,6 +102,7 @@ Everything is done with `make` from the project folder:
 | `make install` | Install your local copy into GNOME Shell |
 | `make check` | Check the schemas, the translations and the scripts |
 | `make test` | Run the unit tests |
+| `make try` | Run the extension and the scenarios of `tools/try/` in a GNOME Shell of their own |
 | `make pack` | Run the checks and the tests, then build the extension zip in `build/` |
 | `make uninstall` | Remove the local install |
 | `make clean` | Remove build files |
@@ -116,6 +117,21 @@ tools/try.sh
 ```
 
 This loads the working tree in a headless GNOME Shell of its own, with its own settings, and reports whether the extension runs, which parts are on and what the shell logged. It saves a picture of the desktop and of the overview in `build/try/`. Your own session is not touched. The comment at the top of the script lists what else it can do.
+
+`tools/try/` holds scenarios for the same shell, one script for each part. A scenario moves windows and the pointer, changes settings and prints one fact a line, `ok` or `FAIL`:
+
+```bash
+tools/try.sh tools/try/hide.sh
+```
+
+The matching scenario takes a scale for the screen, and the number of the screen that gets the bar when `TRY_MONITOR` names more than one:
+
+```bash
+TRY_MONITOR=1920x1080 tools/try.sh tools/try/matching.sh 1.5
+TRY_MONITOR="1280x720 1280x720" tools/try.sh tools/try/matching.sh 1 1
+```
+
+They check what a unit test cannot: that nothing stays in memory after it is destroyed, that the shell does no work when there is nothing to decide, and that the bar still hides, shows and takes its colours when it should. `make try` runs the default check and every scenario, and takes a few minutes. The Bluetooth scenario needs a shell built with Bluetooth; it reads the devices paired on the machine and connects to none.
 
 ### How the code is laid out
 
@@ -138,7 +154,9 @@ tools/vendor.sh hide ~/src/hidetopbar
 tools/vendor.sh bluetooth ~/src/Bluetooth-Battery-Meter
 ```
 
-The script copies the files, writes the project's schema under Tare Topbar's path and renames what would clash with the original extension. `git diff` then shows what upstream changed. Run `make test` and `tools/try.sh` afterwards: the tests tell you when a default in `10_tare-topbar.gschema.override` or a key on a settings page no longer exists.
+The script copies the files, writes the project's schema under Tare Topbar's path and renames what would clash with the original extension. It then applies Tare's own fixes to upstream's code, which are the patches in `tools/patches/`, and lists them in the folder's `UPSTREAM.md`. A patch that no longer fits stops the run. `git diff` then shows what upstream changed.
+
+To fix something in upstream's code, change it in `src/`, mark the change with a comment that starts with `Tare Topbar:` and save it as a patch: `git diff src/hide/intellihide.js > tools/patches/hide/0004-what-it-fixes.patch`. Put a note on what it is for above the first `diff --git` line of the patch, and the same note under "Local changes" in the folder's `UPSTREAM.md`. `make test` fails while a marked change has no patch, or a patch has no note in `UPSTREAM.md`. When upstream takes a fix, delete its patch. Run `make test` and `tools/try.sh` afterwards: the tests tell you when a default in `10_tare-topbar.gschema.override` or a key on a settings page no longer exists.
 
 `tools/merge-translations.sh` merges the three projects' translations into `po/`. Text that only Tare Topbar has is not translated yet.
 

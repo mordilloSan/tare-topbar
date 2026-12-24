@@ -59,3 +59,42 @@ test('vendored: every named GObject type carries Tare Topbar\'s prefix', () => {
     }
     assertTrue(found > 0, 'found named types to check:');
 });
+
+// The lines a patch adds to one file that carry the mark of a local change.
+function marksAddedTo(patch, file) {
+    const parts = patch.split(/^diff --git /m).slice(1).filter(part => part.startsWith(`a/${file} `));
+    return parts.join('').split('\n').filter(line => line.startsWith('+') && line.includes('Tare Topbar:')).length;
+}
+
+function readPatches(id) {
+    const folder = `tools/patches/${id}`;
+    if (!exists(folder)) return [];
+    return listFiles(folder, '.patch').map(name => ({ name: `${folder}/${name}`, text: readText(folder, name) }));
+}
+
+// tools/vendor.sh replaces a copied folder with upstream's files. A change made there by hand
+// comes back only if a patch in tools/patches holds it. Such a change is told apart from
+// upstream's code by a comment that starts with "Tare Topbar:".
+test('vendored: every local change to a copied project is kept as a patch', () => {
+    for (const id of VENDORED) {
+        const patches = readPatches(id);
+        for (const file of listFilesDeep(`src/${id}`, '.js')) {
+            const marked = readText(file).split('Tare Topbar:').length - 1;
+            const kept = patches.reduce((count, patch) => count + marksAddedTo(patch.text, file), 0);
+            assertEqual(kept, marked, `${file}: changes marked "Tare Topbar:" that a patch holds:`);
+        }
+    }
+});
+
+// The text before the first file of a patch says what the change is for, and tools/vendor.sh
+// copies it into UPSTREAM.md.
+test('vendored: UPSTREAM.md describes every patch', () => {
+    for (const id of VENDORED) {
+        const notes = readText('src', id, 'UPSTREAM.md');
+        for (const patch of readPatches(id)) {
+            const note = patch.text.split(/^diff --git /m)[0].trim();
+            assertTrue(note !== '', `${patch.name} starts with a note:`);
+            assertTrue(notes.includes(note), `src/${id}/UPSTREAM.md has the note of ${patch.name}:`);
+        }
+    }
+});

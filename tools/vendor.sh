@@ -14,7 +14,11 @@
 # Topbar's: schemas/org.gnome.shell.extensions.tare-topbar.<module>.gschema.xml. Tare's own
 # defaults go in schemas/10_tare-topbar.gschema.override, never in that file.
 #
-# The changes made to the copies are listed under "Local changes" below.
+# The changes made to the copies are listed under "Local changes" below. Tare's own fixes to
+# upstream's code are patches in tools/patches/<module>, applied in the order of their names.
+# Each patch starts with a note on what it is for, which goes into the folder's UPSTREAM.md.
+# A patch that no longer fits stops the run: src/<module> is then upstream's code with the
+# patches before that one.
 set -euo pipefail
 
 usage() {
@@ -90,6 +94,17 @@ if grep -rn "GTypeName: *'" "$target" | grep -v "GTypeName: *'TareTopbar"; then
 	exit 1
 fi
 
+# Tare's fixes. A fix that upstream has taken is dropped by deleting its patch.
+patches=()
+for patch in "$root/tools/patches/$module"/*.patch; do
+	[[ -e $patch ]] || continue
+	git -C "$root" apply "$patch" || {
+		echo "vendor: ${patch#"$root"/} no longer fits upstream's code: write it again or delete it" >&2
+		exit 1
+	}
+	patches+=("$patch")
+done
+
 # The schema moves under Tare Topbar's id and path, and takes its translation domain.
 sed -E -e 's/(<schemalist)( gettext-domain="[^"]*")?>/\1 gettext-domain="tare-topbar@tare-os">/' \
 	-e 's/ id="org\.gnome\.shell\.extensions\.[^"]*"/ id="org.gnome.shell.extensions.tare-topbar.'"$module"'"/' \
@@ -109,7 +124,22 @@ Copied from $url by \`tools/vendor.sh $module\`.
 | Date | $date |
 
 The files in this folder are upstream's. Change them only to fix something that cannot wait
-for upstream, and say so here, because the next \`tools/vendor.sh $module\` overwrites them.
+for upstream, and keep the change as a patch in \`tools/patches/$module\`: the next
+\`tools/vendor.sh $module\` overwrites the files and then applies those patches.
 EOF
+if ((${#patches[@]})); then
+	{
+		cat <<EOF
+
+## Local changes
+
+One patch in \`tools/patches/$module\` for each. In the code, each one has a comment that
+starts with "Tare Topbar:".
+
+EOF
+		# The note of a patch is what comes before its first file.
+		for patch in "${patches[@]}"; do sed '/^diff --git /,$d; /^$/d' "$patch"; done
+	} >>"$target/UPSTREAM.md"
+fi
 
 echo "vendor: src/$module is now $name at ${commit:0:12} ($date)"
