@@ -88,8 +88,13 @@ export function panelLook({
 // The three groups of items in the bar: left, centre, right.
 const GROUPS = [0, 1, 2];
 
-// The main colour of a picture, as '#rrggbb', or of its columns from "from" up to "to".
-// picture is { pixels, width, height, rowstride, channels }, as GdkPixbuf gives it.
+// The main colour of the top row of a picture, as '#rrggbb', or of that row's columns from
+// "from" up to "to". picture is { pixels, width, height, rowstride, channels }, as GdkPixbuf
+// gives it.
+//
+// Only the top row is read. The picture is of one row of the screen, and on a screen scaled
+// to 125% or 150% that comes back as two rows of pixels, the second of which was never drawn
+// on: it holds what was in memory, mostly black.
 //
 // Colours that are almost the same (a gradient, the grain of a photo) count as one: they
 // are sorted into 16 steps of red, green and blue, and the fullest of those wins. What
@@ -98,7 +103,7 @@ const STEP_BITS = 4;
 const STEPS = 1 << STEP_BITS;
 
 export function dominantColor(picture, from = 0, to = picture.width) {
-    const { pixels, width, height, rowstride, channels } = picture;
+    const { pixels, width, height, channels } = picture;
     const first = Math.max(0, Math.floor(from));
     const last = Math.min(width, Math.ceil(to));
     if (first >= last || height < 1) return null;
@@ -108,16 +113,13 @@ export function dominantColor(picture, from = 0, to = picture.width) {
     const shift = 8 - STEP_BITS;
     let best = 0;
 
-    for (let y = 0; y < height; y++) {
-        let offset = y * rowstride + first * channels;
-        for (let x = first; x < last; x++, offset += channels) {
-            const red = pixels[offset], green = pixels[offset + 1], blue = pixels[offset + 2];
-            const step = ((red >> shift) << (2 * STEP_BITS)) | ((green >> shift) << STEP_BITS) | (blue >> shift);
-            sums[step * 3] += red;
-            sums[step * 3 + 1] += green;
-            sums[step * 3 + 2] += blue;
-            if (++counts[step] > counts[best]) best = step;
-        }
+    for (let x = first, offset = first * channels; x < last; x++, offset += channels) {
+        const red = pixels[offset], green = pixels[offset + 1], blue = pixels[offset + 2];
+        const step = ((red >> shift) << (2 * STEP_BITS)) | ((green >> shift) << STEP_BITS) | (blue >> shift);
+        sums[step * 3] += red;
+        sums[step * 3 + 1] += green;
+        sums[step * 3 + 2] += blue;
+        if (++counts[step] > counts[best]) best = step;
     }
 
     const hex = sum => Math.round(sum / counts[best]).toString(16).padStart(2, '0');

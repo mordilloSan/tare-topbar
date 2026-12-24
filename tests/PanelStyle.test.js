@@ -176,9 +176,17 @@ test('dominantColor: colours that are almost the same count as one, and come bac
     assertEqual(dominantColor(noisy), '#232327');
 });
 
-test('dominantColor: reads every row, with or without alpha, and skips the padding of a row', () => {
-    assertEqual(dominantColor(picture([[WHITE, GREY], [GREY, GREY], [RED, GREY]], 3, 2)), '#222226');
-    assertEqual(dominantColor(picture([[WHITE, GREY], [GREY, GREY]], 4, 4)), '#222226');
+test('dominantColor: reads pixels with or without alpha', () => {
+    assertEqual(dominantColor(picture([[WHITE, GREY, GREY]], 3, 2)), '#222226');
+    assertEqual(dominantColor(picture([[WHITE, GREY, GREY]], 4, 4)), '#222226');
+});
+
+// On a screen scaled to 125% or 150%, one row of the screen comes back as two rows of pixels,
+// and the second one holds whatever was in memory: mostly black, and different every time.
+test('dominantColor: only the top row counts, what is under it may be junk', () => {
+    const JUNK = [0, 0, 0];
+    assertEqual(dominantColor(picture([[GREY, GREY, WHITE], [JUNK, JUNK, JUNK]])), '#222226');
+    assertEqual(dominantColor(picture([[WHITE, WHITE, GREY], [JUNK, JUNK, JUNK]], 3, 2), 0, 2), '#ffffff');
 });
 
 test('dominantColor: columns outside the picture are left out, and no columns give no colour', () => {
