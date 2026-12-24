@@ -1,0 +1,706 @@
+# Ukrainian translation of gnome-shell-extension-appindicator.
+# Copyright (C) 2024 AppIndicatorExtension Contributors
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Yevhen Popok <xalt7x.service@gmail.com>, 2024.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-03-07 02:36+0100\n"
+"PO-Revision-Date: 2024-01-08 22:43+0200\n"
+"Last-Translator: Yevhen Popok <xalt7x.service@gmail.com>\n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.4\n"
+
+msgid "Enable Legacy Tray Icons support"
+msgstr "Увімкнути підтримку застарілих піктограм лотка"
+
+msgid "Opacity (min: 0, max: 255)"
+msgstr "Непрозорість (мін: 0, макс: 255)"
+
+msgid "Desaturation (min: 0.0, max: 1.0)"
+msgstr "Знебарвлення (мін: 0.0, макс: 1.0)"
+
+msgid "Brightness (min: -1.0, max: 1.0)"
+msgstr "Яксравість (мін: -1.0, макс: 1.0)"
+
+msgid "Contrast (min: -1.0, max: 1.0)"
+msgstr "Контраст (мін: -1.0, макс: 1.0)"
+
+msgid "Icon size (min: 0, max: 96)"
+msgstr "Розмір піктограм (мін: 0, макс: 96)"
+
+msgid "Tray horizontal alignment"
+msgstr "Горизонтальне вирівнювання лотка"
+
+msgid "Center"
+msgstr "По центру"
+
+msgid "Left"
+msgstr "Ліворуч"
+
+msgid "Right"
+msgstr "Праворуч"
+
+msgid "Indicator ID"
+msgstr "ID індикатора"
+
+msgid "Icon Name"
+msgstr "Назва піктограми"
+
+msgid "Attention Icon Name"
+msgstr "Назва піктограми уваги"
+
+msgid "Preferences"
+msgstr "Налаштування"
+
+msgid "Custom Icons"
+msgstr "Спец. піктограми"
+
+msgid "Enable legacy tray icons support"
+msgstr "Увімкнути підтримку застарілих піктограм"
+
+msgid "Saturation"
+msgstr "Насиченість"
+
+msgid "Brightness"
+msgstr "Яскравість"
+
+msgid "Contrast"
+msgstr "Контраст"
+
+msgid "Opacity"
+msgstr "Непрозорість"
+
+msgid "Icon size"
+msgstr "Розмір піктограм "
+
+msgid "Icon size in pixel"
+msgstr "Розмір піктограм в пікселях"
+
+msgid "Icon spacing"
+msgstr "Відстань між піктограмами"
+
+msgid "Icon spacing within the tray"
+msgstr "Відстань між піктограмами в межах лотка"
+
+msgid "Position in tray"
+msgstr "Розташування в лотку"
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr "Вказати, де в лотку Gnome повинен з’являтися лоток піктограм"
+
+msgid "Order in tray"
+msgstr "Порядок в лотку"
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr "Вказати, де поміж інших лотків повинен з’являтися лоток піктограм"
+
+msgid "Custom icons"
+msgstr "Спец. піктограми"
+
+msgid "Replace any icons with custom icons from themes"
+msgstr "Замінювати будь-які піктограми на спец. піктограми з тем"
+
+msgid "Bluetooth Battery Meter"
+msgstr "Рівень заряду Bluetooth"
+
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d Під'єднано"
+msgstr[1] "%d Під'єднано"
+msgstr[2] "%d Під'єднано"
+msgstr[3] "%d Під'єднано"
+
+msgid "Expand submenu"
+msgstr ""
+
+msgid "Disconnect"
+msgstr "Від'єднатися"
+
+msgid "Connect"
+msgstr "З'єднатись"
+
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "Від'єднатися від %s"
+
+#, javascript-format
+msgid "Connect to %s"
+msgstr "З'єднатися з %s"
+
+msgid "Pin to panel"
+msgstr ""
+
+msgid "Device settings"
+msgstr ""
+
+msgid "Collapse submenu"
+msgstr "Згорнути підменю"
+
+msgid "Battery Status:"
+msgstr "Рівень заряду:"
+
+msgid "Reported"
+msgstr "Повідомлено"
+
+msgid "Not Available"
+msgstr "Недоступно"
+
+msgid "Reported from Battery Service (BAS)"
+msgstr ""
+
+msgid "Reported from BudsLink app"
+msgstr ""
+
+msgid "Icon"
+msgstr "Іконка"
+
+msgid "Select Icon"
+msgstr "Оберіть іконку"
+
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Оберіть іконку для індикатору та швидкого меню"
+
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+
+msgid "Icon can be configured in the BudsLink app"
+msgstr ""
+
+msgid "Open the BudsLink app to change the icon"
+msgstr ""
+
+msgid "Quick Menu"
+msgstr "Швидке меню"
+
+msgid "Display Battery Level"
+msgstr "Показувати рівень акумулятора"
+
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Показувати рівень заряду акумулятора в панелі швидкого меню Bluetooth"
+
+msgid "Indicator"
+msgstr "Індикатор"
+
+msgid "Configure Indicator"
+msgstr "Налаштувати індикатор"
+
+msgid "Choose how the indicator should behave"
+msgstr "Оберіть, як повинен поводитися індикатор"
+
+msgid "Do not show Icon"
+msgstr "Не показувати значок"
+
+msgid "Show Icon without Battery level"
+msgstr "Показувати значок без рівня заряду акумулятора"
+
+msgid "Show Icon with Battery Level"
+msgstr "Показувати значок з рівнем заряду акумулятора"
+
+msgid "Hide Icon"
+msgstr "Приховати іконку"
+
+msgid "Show Icon"
+msgstr "Показати іконку"
+
+msgid "Configure device."
+msgstr "Налаштування пристрою."
+
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Видалити інформацію про пристрій: кнопка доступна після від'єднання пристрою"
+
+msgid "(Removed)"
+msgstr "(Видалено)"
+
+msgid "(Paired)"
+msgstr "(З'єднано)"
+
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+
+msgid "Currently supported earbuds and headbands are:"
+msgstr ""
+
+msgid "AirPods"
+msgstr "AirPods"
+
+msgid "Beats"
+msgstr "Beats"
+
+msgid "Sony"
+msgstr "Sony"
+
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+msgid "Bose"
+msgstr "Bose"
+
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+msgid "Installed"
+msgstr ""
+
+msgid "Update Extension"
+msgstr ""
+
+msgid "Update BudsLink"
+msgstr ""
+
+msgid "Not Installed"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Призначити колір %d - %d%%"
+
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Встановити колір для діапазону заряду батареї %d - %d%%"
+
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"Деякі пристрої Bluetooth не повідомляють про рівень заряду батареї, доки "
+"експериментальні функції Bluez не будуть увімкнені в системі. Перегляньте <a "
+"href=\"%s\">Readme</a> для отримання детальної інформації."
+
+msgid "Alias"
+msgstr "Ім'я"
+
+msgid "Device Alias"
+msgstr "Ім'я пристрою"
+
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr ""
+"Видалити інформацію про пристрій: кнопка доступна після від'єднання upower "
+"пристрою"
+
+msgid "(Offline)"
+msgstr "(Офлайн)"
+
+msgid "(Online)"
+msgstr "(Онлайн)"
+
+msgid "GNU General Public License, version 3 or later"
+msgstr "Загальна громадська ліцензія GNU версія 3 або новіша"
+
+#, javascript-format
+msgid "© %s %s"
+msgstr "©️ %s %s"
+
+#, javascript-format
+msgid ""
+"This application comes with absolutely no warranty. See the <a "
+"href=\"%s\">%s</a> for details."
+msgstr ""
+"Ця програма постачається БЕЗ БУДЬ-ЯКИХ ГАРАНТІЙ. Щоб дізнатися більше, "
+"відвідайте <a href=\"%s\">%s</a>."
+
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Одиничний значок, кнопка на панелі, швидке меню, обкладинка альбому"
+
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Кілька індикаторів, круглі віджети батареї"
+
+msgid "Icon "
+msgstr "Іконка "
+
+msgid "Battery 1 Icon"
+msgstr "Іконка акумулятора 1"
+
+msgid "Battery 2 Icon"
+msgstr "Іконка акумулятора 2"
+
+msgid "Battery 3 Icon"
+msgstr "Іконка акумулятора 3"
+
+msgid "Battery Service (BAS)"
+msgstr "Служба акумулятора (BAS)"
+
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "Кнопка буде доступна після вимкнення режиму %s"
+
+msgid "UPower"
+msgstr "UPower"
+
+msgid "Enable UPower Devices"
+msgstr "Увімкнути UPower пристрої"
+
+msgid "Enable indicator for UPower devices"
+msgstr "Увімкнути індикатор для UPower пристроїв"
+
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Деякі пристрої UPower, такі як бездротова миша 2.4 ГГц, клавіатура тощо, "
+"можуть повідомляти про рівень заряду акумулятора, якщо це підтримується "
+"ядром або сторонніми драйверами. Увімкніть цей параметр, щоб показувати стан "
+"заряду акумулятора у системному треї GNOME."
+
+msgid "Configuration by Device"
+msgstr "Конфігурація по пристроях"
+
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+"Примітка: Загальні налаштування мають перевагу над налаштуваннями для "
+"конкретного пристрою"
+
+msgid "No compatible device found!"
+msgstr "Сумісний пристрій не знайдено!"
+
+msgid "Battery Widget Settings"
+msgstr "Параметри Віджету Батареї"
+
+msgid "Indicator Widget Settings"
+msgstr "Параметри віджета індикатора"
+
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr "Показувати тільки іконку (Сховати індикатор/крапки)"
+
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+
+msgid "Display battery percentage as text"
+msgstr "Показувати відсоток заряду батареї як текст"
+
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr ""
+"Показує відсоток заряду акумулятора поруч із піктограмою Bluetooth-пристрою"
+
+msgid "Battery Level Indicator Type"
+msgstr "Тип індикатора рівня заряду батареї"
+
+msgid "Dots offer better visibility"
+msgstr "Точки забезпечують кращу видимість"
+
+msgid "Battery Bar Position"
+msgstr "Розташування індикатора батареї"
+
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr "Виберіть, де показувати індикатор батареї відносно іконки пристрою"
+
+msgid "Device Icon Size"
+msgstr "Розмір значка пристрою"
+
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+"Налаштуйте розмір значка пристрою, що показується над індикатором рівня "
+"заряду акумулятора"
+
+msgid "Battery Indicator Color Scheme"
+msgstr "Колірна схема індикатора батареї"
+
+msgid "Choose color scheme for level bar/dots"
+msgstr "Виберіть колірну схему для рівня індикатора/точок"
+
+msgid "Circle Widget Settings"
+msgstr "Налаштування кругового віджета"
+
+msgid "Circle Widget Color Scheme"
+msgstr "Колірна схема кругового віджета"
+
+msgid "Choose color scheme for battery circle widget"
+msgstr "Виберіть колірну схему для віджета кола батареї"
+
+msgid "Battery Level Bar"
+msgstr "Індикатор заряду батареї"
+
+msgid "Battery Level Dot"
+msgstr "Рівень заряду батареї точкою"
+
+msgid "Below"
+msgstr "Знизу"
+
+msgid "Symbolic"
+msgstr "Символьний"
+
+msgid "Colored"
+msgstr "Кольоровий"
+
+msgid "Customized"
+msgstr "Персоналізований"
+
+msgid "Device"
+msgstr "Пристрій"
+
+msgid "No Bluetooth device paired!"
+msgstr "Пристрій Bluetooth не з'єднано!"
+
+msgid "About"
+msgstr "Про застосунок"
+
+msgid "Read me"
+msgstr "Прочитай мене"
+
+msgid "Report an Issue"
+msgstr "Повідомити про проблему"
+
+msgid "Translations"
+msgstr "Переклади"
+
+msgid "View sources on Github"
+msgstr "Переглянути вихідні коди на Github"
+
+msgid "Legal"
+msgstr "Юридичні відомості"
+
+msgid "Weblate"
+msgstr "Weblate"
+
+msgid "Online Tutorials"
+msgstr "Посібники онлайн"
+
+msgid "Note!"
+msgstr "Примітка!"
+
+msgid "Quick Menu Settings"
+msgstr "Налаштування швидкого меню"
+
+msgid "Modify Bluetooth device menu"
+msgstr ""
+
+msgid "Add battery information and device controls to the menu"
+msgstr ""
+
+msgid "Enable popup submenu widget mode"
+msgstr "Увімкнути спливаюче підменю віджета"
+
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Додає підменю, яке показує рівень заряду батареї та інші налаштування "
+"активного шумогасіння (ANC), якщо доступно"
+
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Показати значок акумулятора для Bluetooth-пристроїв"
+
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+"Показує піктограму у спливаючому меню рівня заряду акумулятора Bluetooth-"
+"пристрою"
+
+msgid "Show Bluetooth device battery percentage"
+msgstr "Показувати відсоток заряду батареї пристрою Bluetooth"
+
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "Показувати відсоток заряду батареї пристрою Bluetooth як текст"
+
+msgid "Display battery level icon before text"
+msgstr "Відображувати піктограму заряду акумулятора перед текстом"
+
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Міняє положення піктограми заряду батареї та відсотків"
+
+msgid "Sort By History"
+msgstr "Сортувати за історією"
+
+msgid "Sort devices by connection history"
+msgstr "Сортування пристроїв за історією з'єднань"
+
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Увімкнути сортування пристроїв за історією з'єднань або вимкнути сортування "
+"за статусом з'єднання та псевдонімом"
+
+msgid "Bluetooth System Indicator Settings"
+msgstr "Параметри системного індикатору Bluetooth"
+
+msgid "Bluetooth Connection Status Indicator"
+msgstr "Індикатор стану з'єднання Bluetooth"
+
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+"Умовно приховується: Показується лише тоді, коли немає інших індикаторів, "
+"пов'язаних з Bluetooth"
+
+msgid "Battery Indicator Settings"
+msgstr "Параметри індикатора заряду"
+
+msgid "Choose Indicator mode"
+msgstr "Вибрати режим індикатора"
+
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+
+msgid "Panel Button Mode"
+msgstr "Режим Кнопки Панелі"
+
+msgid "Panel button indicator mode."
+msgstr ""
+
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+"Увімкнено: Показувати один обраний пристрій. Вимкнено: Показати всі пристрої"
+
+msgid "Indicator Settings"
+msgstr "Параметри індикатора"
+
+msgid "Show Multiple Battery Indicators per Device"
+msgstr ""
+
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+
+msgid "Show Popup on Hover"
+msgstr "Показати попап при наведенні"
+
+msgid "Show Detailed Info on Hover"
+msgstr "Показати детальну інформацію при наведенні"
+
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"Показує спливаюче вікно з інформацією про батарею та елементами керування, "
+"коли вказівник миші наводиться на індикатор для налаштування затримки"
+
+msgid "Hover Activation Delay"
+msgstr "Затримка активації при наведенні"
+
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+"Вкажіть кількість секунд, протягом яких миша має бути наведена на індикатор, "
+"перш ніж відобразиться детальна інформація."
+
+msgid "Tooltips"
+msgstr "Підказки"
+
+msgid "Enable tooltips"
+msgstr "Увімкнути підказки"
+
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr ""
+
+msgid "Default Behaviour"
+msgstr "Поведінка за замовчуванням"
+
+msgid "Hide Always"
+msgstr "Приховувати завжди"
+
+msgid "Hide Conditionally"
+msgstr "Приховати умовно"
+
+msgid "Off"
+msgstr "Вимкнено"
+
+msgid "System Tray"
+msgstr "Системний Трей"
+
+msgid "Panel Button"
+msgstr "Кнопка Панелі"
+
+msgid "BudsLink Companion"
+msgstr ""
+
+msgid "Enable BudsLink integration"
+msgstr ""
+
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+
+msgid "Hide from Background Apps"
+msgstr ""
+
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr ""
+
+msgid "Installation Status"
+msgstr ""
+
+msgid "BudsLink Installation Status"
+msgstr ""
+
+msgid "BudsLink on Flathub"
+msgstr ""
+
+msgid "BudsLink Documentation"
+msgstr ""
+
+msgid "Experimental"
+msgstr "Експериментально"
+
+msgid "Battery Service (BAS) Settings"
+msgstr "Налаштування служби заряду акумулятора (BAS)"
+
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Увімкнути звітування про обслуговування батареї GATT"
+
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+"Показати рівень заряду батареї для Bluetooth-пристроїв за допомогою GATT "
+"Battery Service (BAS)."
+
+msgid "No compatible device paired!"
+msgstr "Сумісні пристрої не з'єднано!"
+
+#~ msgid "Reported from enhanced device service"
+#~ msgstr "Звітовано з розширеної служби пристрою"
+
+#~ msgid "This is an enhanced device"
+#~ msgstr "Цей покращений пристрій"
+
+#~ msgid ""
+#~ "Icon selection if available are in Enhanced device per device settings"
+#~ msgstr ""
+#~ "Вибір іконки, якщо вони доступні, знаходиться в налаштуваннях покращеного "
+#~ "пристрою для кожного пристрою"

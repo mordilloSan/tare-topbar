@@ -1,0 +1,708 @@
+# Spanish translation of gnome-shell.
+# Copyright (C) 2009 gnome-shell's COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-shell package.
+# Jorge González <jorgegonz@svn.gnome.org>, 2009, 2010, 2011.
+# Benjamín Valero Espinosa <benjavalero@gmail.com>, 2011.
+# Óscar Fernández Díaz <oscfdezdz@tuta.io>, 2023.
+# Daniel Mustieles <daniel.mustieles@gmail.com>, 2022-2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-01 20:40-0600\n"
+"PO-Revision-Date: 2026-11-23 18:10+0000\n"
+"Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/budslink/"
+"bluetooth-battery-meter/es/>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.10.dev0\n"
+
+msgid "Bluetooth Battery Meter"
+msgstr "Medidor de Batería Bluetooth"
+
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d conectado"
+msgstr[1] "%d conectados"
+
+msgid "Expand submenu"
+msgstr "Expandir submenú"
+
+msgid "Disconnect"
+msgstr "Desconectar"
+
+msgid "Connect"
+msgstr "Conectar"
+
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "Desconectar %s"
+
+#, javascript-format
+msgid "Connect to %s"
+msgstr "Conectar a %s"
+
+msgid "Pin to panel"
+msgstr "Fijar al panel"
+
+msgid "Device settings"
+msgstr "Ajustes de dispositivo"
+
+msgid "Collapse submenu"
+msgstr "Colapsar submenú"
+
+msgid "Battery Status:"
+msgstr "Estado de batería:"
+
+msgid "Reported"
+msgstr "Reportar"
+
+msgid "Not Available"
+msgstr "No disponible"
+
+msgid "Reported from Battery Service (BAS)"
+msgstr "Informado desde el Servicio de Batería (BAS)"
+
+msgid "Reported from BudsLink app"
+msgstr "Informado desde BudsLink app"
+
+msgid "Icon"
+msgstr "Icono"
+
+msgid "Select Icon"
+msgstr "Seleccionar icono"
+
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Seleccionar el icono usado para el indicador y el menú rápido"
+
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr ""
+"El icono se puede configurar en la configuración del Servicio de Batería "
+"(BAS)"
+
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+"Ve a la configuración del Servicio de Batería (BAS) para cambiar el icono"
+
+msgid "Icon can be configured in the BudsLink app"
+msgstr "El icono se puede configurar en la aplicación BudsLink"
+
+msgid "Open the BudsLink app to change the icon"
+msgstr "Abre la aplicación BudsLink para cambiar el icono"
+
+msgid "Quick Menu"
+msgstr "Menú rápido"
+
+msgid "Display Battery Level"
+msgstr "Mostrar el nivel de batería"
+
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr ""
+"Mostrar el nivel de la batería en el menú rápido del panel de Bluetooth"
+
+msgid "Indicator"
+msgstr "Indicador"
+
+msgid "Configure Indicator"
+msgstr "Configurar indicador"
+
+msgid "Choose how the indicator should behave"
+msgstr "Elegir cómo debe comportarse el indicador"
+
+msgid "Do not show Icon"
+msgstr "No mostrar el icono"
+
+msgid "Show Icon without Battery level"
+msgstr "Mostrar el icono sin nivel de batería"
+
+msgid "Show Icon with Battery Level"
+msgstr "Mostrar el icono con nivel de batería"
+
+msgid "Hide Icon"
+msgstr "Ocultar icono"
+
+msgid "Show Icon"
+msgstr "Mostrar icono"
+
+msgid "Configure device."
+msgstr "Configurar dispositivo."
+
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Eliminar información del dispositivo: el botón está disponible tras "
+"desemparejar el dispositivo"
+
+msgid "(Removed)"
+msgstr "(Eliminado)"
+
+msgid "(Paired)"
+msgstr "(Emparejado)"
+
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+"Instale BudsLink desde Flathub para monitorizar los niveles de batería de "
+"múltiples dispositivos y para acceder a controles avanzados como el control "
+"de la cancelación de ruido, el ecualizador y los gestos, cuando el "
+"dispositivo lo permita"
+
+msgid "Currently supported earbuds and headbands are:"
+msgstr "Los auriculares de casco y diadema soportados actualmente son:"
+
+msgid "AirPods"
+msgstr "AirPods"
+
+msgid "Beats"
+msgstr "Beats"
+
+msgid "Sony"
+msgstr "Sony"
+
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+msgid "Bose"
+msgstr "Bose"
+
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+msgid "Installed"
+msgstr "Instalado"
+
+msgid "Update Extension"
+msgstr "Actualizar Extensión"
+
+msgid "Update BudsLink"
+msgstr "Actualizar BudsLink"
+
+msgid "Not Installed"
+msgstr "No Instalado"
+
+msgid "Refresh"
+msgstr "Actualizar"
+
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Asignar color para %d - %d%%"
+
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Establecer el color para el rango de batería de %d - %d%%"
+
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"Algunos dispositivos Bluetooth no informan del nivel de batería hasta que "
+"las funciones experimentales de Bluez se activan en el sistema. Revise <a "
+"href=\"%s\">Léame</a> para más detalles."
+
+msgid "Alias"
+msgstr "Alias"
+
+msgid "Device Alias"
+msgstr "Alias del Dispositivo"
+
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr ""
+"Borrar información del dispositivo: El botón está disponible una vez "
+"retirado el dispositivo upower"
+
+msgid "(Offline)"
+msgstr "(Sin conexión)"
+
+msgid "(Online)"
+msgstr "(Conectado)"
+
+msgid "GNU General Public License, version 3 or later"
+msgstr "Licencia Pública General de GNU, versión 3 o posterior"
+
+#, javascript-format
+msgid "© %s %s"
+msgstr "© %s %s"
+
+#, javascript-format
+msgid ""
+"This application comes with absolutely no warranty. See the <a "
+"href=\"%s\">%s</a> for details."
+msgstr ""
+"Esta aplicación viene sin garantía de ningún tipo. Consulte <a "
+"href=\"%s\">%s</a> para más información."
+
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Indicador Único, Botón del Panel, Menú Rápido, Carátula del Álbum"
+
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Indicadores Múltiples, Widgets de Batería Circulares"
+
+msgid "Icon "
+msgstr "Icono "
+
+msgid "Battery 1 Icon"
+msgstr "Icono de batería 1"
+
+msgid "Battery 2 Icon"
+msgstr "Icono de batería 2"
+
+msgid "Battery 3 Icon"
+msgstr "Icono de batería 3"
+
+msgid "Battery Service (BAS)"
+msgstr "Servicio de Batería (BAS)"
+
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "El botón está disponible después de desactivar el modo %s"
+
+msgid "UPower"
+msgstr "UPower"
+
+msgid "Enable UPower Devices"
+msgstr "Habilitar Dispositivos UPower"
+
+msgid "Enable indicator for UPower devices"
+msgstr "Habilitar indicador para dispositivos UPower"
+
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Algunos dispositivos UPower, como los ratones inalámbricos a 2.4GHz, "
+"teclados, etc, puede informar el nivel de batería si lo soporta el kernel o "
+"los drivers de terceros. Habilita esta opción para mostrar el estado de la "
+"batería en la bandeja de sistema de GNOME."
+
+msgid "Configuration by Device"
+msgstr "Configuración por Dispositivo"
+
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+"Nota: La Configuración general sobrescribe parámetros específicos del "
+"dispositivo"
+
+msgid "No compatible device found!"
+msgstr "¡Dispositivo incompatible encontrado!"
+
+msgid "Battery Widget Settings"
+msgstr "Configuración del Widget de Batería"
+
+msgid "Indicator Widget Settings"
+msgstr "Configuración del Widget de indicadores"
+
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+"El Widget Indicador de Batería solo está disponible en modo Bandeja del "
+"Sistema o Panel de Botones con múltiples indicadores"
+
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr "Mostrar solo el icono (Ocultar Barras/Puntos)"
+
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+"Oculta el indicador de nivel de batería en el icono. Úsalo con el porcentaje "
+"en modo texto para mostrar la información de la batería"
+
+msgid "Display battery percentage as text"
+msgstr "Mostrar el porcentaje de batería como texto"
+
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr ""
+"Muestra el porcentaje de batería junto al icono del dispositivo Bluetooth"
+
+msgid "Battery Level Indicator Type"
+msgstr "Tipo de indicador de nivel de batería"
+
+msgid "Dots offer better visibility"
+msgstr "Los puntos ofrecen mejor visibilidad"
+
+msgid "Battery Bar Position"
+msgstr "Posición de la Barra de la Batería"
+
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr ""
+"Elije donde mostrar la barra de batería en relación al icono del dispositivo"
+
+msgid "Device Icon Size"
+msgstr "Tamaño del Icono del Dispositivo"
+
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+"Ajusta el tamaño del icono del dispositivo encima del indicador de nivel de "
+"batería"
+
+msgid "Battery Indicator Color Scheme"
+msgstr "Combinación de colores del indicador de batería"
+
+msgid "Choose color scheme for level bar/dots"
+msgstr "Elegir la combinación de colores para la barra/puntos de nivel"
+
+msgid "Circle Widget Settings"
+msgstr "Configuración del Widget Circular"
+
+msgid "Circle Widget Color Scheme"
+msgstr "Esquema de Color del Widget Circular"
+
+msgid "Choose color scheme for battery circle widget"
+msgstr "Elije el esquema de color para el widget circular de batería"
+
+msgid "Battery Level Bar"
+msgstr "Barra de nivel de batería"
+
+msgid "Battery Level Dot"
+msgstr "Punto de nivel de batería"
+
+msgid "Left"
+msgstr "Izquierdo"
+
+msgid "Right"
+msgstr "Derecho"
+
+msgid "Below"
+msgstr "Debajo"
+
+msgid "Symbolic"
+msgstr "Simbólico"
+
+msgid "Colored"
+msgstr "De color"
+
+msgid "Customized"
+msgstr "Personalizado"
+
+msgid "Device"
+msgstr "Dispositivo"
+
+msgid "No Bluetooth device paired!"
+msgstr "¡Ningún dispositivo Bluetooth emparejado!"
+
+msgid "About"
+msgstr "Acerca de"
+
+msgid "Read me"
+msgstr "Léame"
+
+msgid "Report an Issue"
+msgstr "Informar de un problema"
+
+msgid "Translations"
+msgstr "Traducciones"
+
+msgid "View sources on Github"
+msgstr "Ver código fuente en Github"
+
+msgid "Legal"
+msgstr "Legal"
+
+msgid "Weblate"
+msgstr "Weblate"
+
+msgid "Online Tutorials"
+msgstr "Tutoriales en línea"
+
+msgid "Note!"
+msgstr "¡Aviso!"
+
+msgid "Quick Menu Settings"
+msgstr "Configuración del menú rápido"
+
+msgid "Modify Bluetooth device menu"
+msgstr "Modificar el menú de dispositivo Bluetooth"
+
+msgid "Add battery information and device controls to the menu"
+msgstr ""
+"Añadir información de la batería y los controles del dispositivo al menú"
+
+msgid "Enable popup submenu widget mode"
+msgstr "Activar el modo widget del submenú desplegable"
+
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Añadir un submenú que muestre los niveles de batería y otros controles (ANC) "
+"si están disponibles"
+
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Mostrar el icono de batería para dispositivos Bluetooth"
+
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+"Muestra un icono en el menú emergente para el nivel de batería de los "
+"dispositivos Bluetooth"
+
+msgid "Show Bluetooth device battery percentage"
+msgstr "Mostrar el porcentaje de batería de los dispositivos Bluetooth"
+
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr ""
+"Muestra el porcentaje de batería de los dispositivos Bluetooth como texto"
+
+msgid "Display battery level icon before text"
+msgstr "Mostrar el icono de nivel de batería antes del texto"
+
+msgid "Swaps position of battery level icon and percentage text"
+msgstr ""
+"Intercambia la posición del icono de nivel de batería y el texto con el "
+"porcentaje"
+
+msgid "Sort By History"
+msgstr "Ordenar Por Historial"
+
+msgid "Sort devices by connection history"
+msgstr "Ordenar los dispositivos por historial de conexiones"
+
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Activar para ordenar los dispositivos por historial de conexiones, "
+"desactivar para ordenar por estado de conexión y alias"
+
+msgid "Bluetooth System Indicator Settings"
+msgstr "Configuración del Indicador del Sistema Bluetooth"
+
+msgid "Bluetooth Connection Status Indicator"
+msgstr "Indicador de estado de conexión Bluetooth"
+
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+"Ocultar condicionalmente: se muestra solo cuando no hay otros indicadores de "
+"Bluetooth presentes"
+
+msgid "Battery Indicator Settings"
+msgstr "Configuración del indicador de batería"
+
+msgid "Choose Indicator mode"
+msgstr "Elegir el modo del indicador"
+
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+"Desactivado: sin indicador de batería.\n"
+"Indicador del sistema: icono de batería en la barra superior.\n"
+"Botón del panel: icono de batería con menú."
+
+msgid "Panel Button Mode"
+msgstr "Modo de botón del panel"
+
+msgid "Panel button indicator mode."
+msgstr "Modo del indicador del botón del panel."
+
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+"Activado: mostrar un dispositivo seleccionado. Desactivado: mostrar todos "
+"los dispositivos"
+
+msgid "Indicator Settings"
+msgstr "Configuración de los indicadores"
+
+msgid "Show Multiple Battery Indicators per Device"
+msgstr "Mostrar varios indicadores de batería por dispositivo"
+
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+"En los dispositivos con varias baterías, al activar esta opción se muestra "
+"un indicador independiente para cada batería. Al desactivarla, se muestra un "
+"único indicador con el nivel de batería más bajo del dispositivo."
+
+msgid "Show Popup on Hover"
+msgstr "Mostrar una ventana emergente al pasar el puntero por encima"
+
+msgid "Show Detailed Info on Hover"
+msgstr "Mostrar información detallada al pasar el puntero por encima"
+
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"Muestra una ventana emergente con información de la batería y controles "
+"cuando el puntero del ratón permanece sobre el indicador durante el tiempo "
+"configurado"
+
+msgid "Hover Activation Delay"
+msgstr "Tiempo de espera para la activación al pasar el puntero por encima"
+
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+"Especifica cuántos segundos debe permanecer el puntero del ratón sobre el "
+"indicador antes de mostrar la información detallada."
+
+msgid "Tooltips"
+msgstr "Descripciones emergentes"
+
+msgid "Enable tooltips"
+msgstr "Activar las descripciones emergentes"
+
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr ""
+"Mostrar descripciones emergentes al pasar el puntero sobre los botones sin "
+"etiqueta"
+
+msgid "Default Behaviour"
+msgstr "Comportamiento predeterminado"
+
+msgid "Hide Always"
+msgstr "Ocultar siempre"
+
+msgid "Hide Conditionally"
+msgstr "Ocultar condicionalmente"
+
+msgid "Off"
+msgstr "Desactivado"
+
+msgid "System Tray"
+msgstr "Bandeja del sistema"
+
+msgid "Panel Button"
+msgstr "Botón del panel"
+
+msgid "BudsLink Companion"
+msgstr "Compañero BudsLink"
+
+msgid "Enable BudsLink integration"
+msgstr "Activar la integración con BudsLink"
+
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"Funciona como complemento de la aplicación BudsLink, que se ejecuta en "
+"segundo plano para ofrecer funciones adicionales en los auriculares de "
+"diadema e intraurales compatibles"
+
+msgid "Hide from Background Apps"
+msgstr "Ocultar de las aplicaciones en segundo plano"
+
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "Ocultar BudsLink de la lista de aplicaciones en segundo plano de GNOME"
+
+msgid "Installation Status"
+msgstr "Estado de la instalación"
+
+msgid "BudsLink Installation Status"
+msgstr "Estado de la instalación de BudsLink"
+
+msgid "BudsLink on Flathub"
+msgstr "BudsLink en Flathub"
+
+msgid "BudsLink Documentation"
+msgstr "Documentación de BudsLink"
+
+msgid "Experimental"
+msgstr "Experimental"
+
+msgid "Battery Service (BAS) Settings"
+msgstr "Configuración del Servicio de Batería (BAS)"
+
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Activar la obtención de información del Servicio de Batería GATT"
+
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+"Mostrar los niveles de batería de los dispositivos Bluetooth mediante el "
+"Servicio de Batería GATT (BAS)."
+
+msgid "No compatible device paired!"
+msgstr "¡No hay ningún dispositivo compatible emparejado!"
+
+msgid "Sensitivity"
+msgstr "Sensibilidad"
+
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Mostrar la barra cuando el cursor se acerque al borde de la pantalla"
+
+msgid "In the above case, also show panel when fullscreen"
+msgstr "En el caso anterior, mostrar también la barra en pantalla completa"
+
+msgid "Show panel in overview"
+msgstr "Mostrar la barra en la vista de actividades"
+
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr ""
+"Mantener habilitada la esquina activa, incluso cuando la barra esté oculta"
+
+msgid "In the above case show overview, too"
+msgstr "En el caso anterior, mostrar también la vista de actividades"
+
+msgid "Keep round corners when top bar is hidden"
+msgstr "Mantener las esquinas redondeadas cuando la barra superior esté oculta"
+
+msgid "Pressure barrier's threshold:"
+msgstr "Sensibilidad del borde:"
+
+msgid "Pressure barrier's timeout:"
+msgstr "Tiempo de espera del borde:"
+
+msgid "Animation"
+msgstr "Animación"
+
+msgid "Slide animation time when entering/leaving overview:"
+msgstr "Duración de la animación al entrar o salir de la vista de actividades:"
+
+msgid "Slide animation time when mouse approaches edge of the screen:"
+msgstr "Duración de la animación al acercar el cursor al borde de la pantalla:"
+
+msgid "Keyboard shortcuts"
+msgstr "Atajos de teclado"
+
+msgid ""
+"Key that triggers the bar to be shown (press backspace to deactivate the "
+"shortcut):"
+msgstr "Atajo para mostrar la barra (pulse Retroceso para desactivarlo):"
+
+msgid ""
+"Delay before the bar rehides after key press (a value of 0 disables the "
+"rehiding):"
+msgstr ""
+"Retraso antes de volver a ocultar la barra tras usar el atajo (un valor de 0 "
+"desactiva el ocultamiento automático):"
+
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Volver a pulsar el atajo vuelve a ocultar la barra"
+
+msgid "Intellihide"
+msgstr "Ocultación inteligente"
+
+msgid "Only hide panel when a window takes the space"
+msgstr "Ocultar la barra solo cuando una ventana ocupe su espacio"
+
+msgid "Only when the active window takes the space"
+msgstr "Solo cuando la ventana activa ocupe su espacio"

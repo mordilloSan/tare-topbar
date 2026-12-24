@@ -1,0 +1,736 @@
+# Turkish translation for AppIndicatorExtension.
+# Copyright (C) 2019-2023 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+#
+# Serdar Sağlam <teknomobil@yandex.com>, 2019.
+# Sabri Ünal <libreajans@gmail.com>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: https://github.com/ubuntu/gnome-shell-extension-"
+"appindicator\n"
+"POT-Creation-Date: 2023-03-07 02:36+0100\n"
+"PO-Revision-Date: 2023-04-20 12:56+0300\n"
+"Last-Translator: Sabri Ünal <libreajans@gmail.com>\n"
+"Language-Team: Turkish <takim@gnome.org.tr>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.2.2\n"
+
+msgid "Enable Legacy Tray Icons support"
+msgstr "Eski Tepsi Simgeleri desteğini etkinleştir"
+
+msgid "Opacity (min: 0, max: 255)"
+msgstr "Opaklık (az: 0, çok: 255)"
+
+msgid "Desaturation (min: 0.0, max: 1.0)"
+msgstr "Doygunluk (az: 0.0, çok: 1.0)"
+
+msgid "Brightness (min: -1.0, max: 1.0)"
+msgstr "Parlaklık (az: -1.0, çok: 1.0)"
+
+msgid "Contrast (min: -1.0, max: 1.0)"
+msgstr "Karşıtlık (az: -1.0, çok: 1.0)"
+
+msgid "Icon size (min: 0, max: 96)"
+msgstr "Simge boyutu (az: 0, çok : 96)"
+
+msgid "Tray horizontal alignment"
+msgstr "Tepsi yatay hizalama"
+
+msgid "Center"
+msgstr "Ortala"
+
+msgid "Left"
+msgstr "Sol"
+
+msgid "Right"
+msgstr "Sağ"
+
+msgid "Indicator ID"
+msgstr "Belirteç Kimliği"
+
+msgid "Icon Name"
+msgstr "Simge Adı"
+
+msgid "Attention Icon Name"
+msgstr "Dikkat Simgesi Adı"
+
+msgid "Preferences"
+msgstr "Tercihler"
+
+msgid "Custom Icons"
+msgstr "Özel Simgeler"
+
+msgid "Enable legacy tray icons support"
+msgstr "Eski tepsi simgeleri desteğini etkinleştir"
+
+msgid "Saturation"
+msgstr "Doygunluk"
+
+msgid "Brightness"
+msgstr "Parlaklık"
+
+msgid "Contrast"
+msgstr "Karşıtlık"
+
+msgid "Opacity"
+msgstr "Matlık"
+
+msgid "Icon size"
+msgstr "Simge boyutu"
+
+msgid "Icon size in pixel"
+msgstr "Simge boyutu (piksel olarak)"
+
+msgid "Icon spacing"
+msgstr "Simge boşluğu"
+
+msgid "Icon spacing within the tray"
+msgstr "Tepsi içindeki simge boşluğu"
+
+msgid "Position in tray"
+msgstr "Tepsideki konumu"
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr "Simge tepsisinin GNOME tepsisinde nerede görüneceğini ayarla"
+
+msgid "Order in tray"
+msgstr "Tepsideki sırası"
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr "Simge tepsisinin diğer tepsiler arasında nerede görüneceğini ayarla"
+
+msgid "Custom icons"
+msgstr "Özel simgeler"
+
+msgid "Replace any icons with custom icons from themes"
+msgstr "Herhangi bir simgeyi temalardaki özel simgelerle değiştir"
+
+msgid "Bluetooth Battery Meter"
+msgstr ""
+
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d Bağlı"
+
+msgid "Expand submenu"
+msgstr ""
+
+msgid "Disconnect"
+msgstr "Bağlantıyı Kes"
+
+msgid "Connect"
+msgstr "Bağlan"
+
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "%s Bağlantısını Kes"
+
+#, javascript-format
+msgid "Connect to %s"
+msgstr "Bağlan: %s"
+
+msgid "Pin to panel"
+msgstr ""
+
+msgid "Device settings"
+msgstr ""
+
+msgid "Collapse submenu"
+msgstr ""
+
+msgid "Battery Status:"
+msgstr ""
+
+msgid "Reported"
+msgstr ""
+
+msgid "Not Available"
+msgstr ""
+
+msgid "Reported from Battery Service (BAS)"
+msgstr ""
+
+msgid "Reported from BudsLink app"
+msgstr ""
+
+msgid "Icon"
+msgstr "simge"
+
+msgid "Select Icon"
+msgstr ""
+
+msgid "Select the icon used for the indicator and quick menu"
+msgstr ""
+
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+
+msgid "Icon can be configured in the BudsLink app"
+msgstr ""
+
+msgid "Open the BudsLink app to change the icon"
+msgstr ""
+
+msgid "Quick Menu"
+msgstr ""
+
+msgid "Display Battery Level"
+msgstr ""
+
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr ""
+
+msgid "Indicator"
+msgstr ""
+
+msgid "Configure Indicator"
+msgstr ""
+
+msgid "Choose how the indicator should behave"
+msgstr ""
+
+msgid "Do not show Icon"
+msgstr ""
+
+msgid "Show Icon without Battery level"
+msgstr ""
+
+msgid "Show Icon with Battery Level"
+msgstr ""
+
+msgid "Hide Icon"
+msgstr ""
+
+msgid "Show Icon"
+msgstr ""
+
+msgid "Configure device."
+msgstr ""
+
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+
+msgid "(Removed)"
+msgstr ""
+
+msgid "(Paired)"
+msgstr ""
+
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+
+msgid "Currently supported earbuds and headbands are:"
+msgstr ""
+
+msgid "AirPods"
+msgstr "AirPods"
+
+msgid "Beats"
+msgstr "Beats"
+
+msgid "Sony"
+msgstr "Sony"
+
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+msgid "Bose"
+msgstr "Bose"
+
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+msgid "Installed"
+msgstr ""
+
+msgid "Update Extension"
+msgstr ""
+
+msgid "Update BudsLink"
+msgstr ""
+
+msgid "Not Installed"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr ""
+
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr ""
+
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+
+msgid "Alias"
+msgstr ""
+
+msgid "Device Alias"
+msgstr ""
+
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr ""
+
+msgid "(Offline)"
+msgstr ""
+
+msgid "(Online)"
+msgstr ""
+
+msgid "GNU General Public License, version 3 or later"
+msgstr "GNU Genel Kamu Lisansı, sürüm 3 ya da sonrası"
+
+#, javascript-format
+msgid "© %s %s"
+msgstr "© %s %s"
+
+#, javascript-format
+msgid ""
+"This application comes with absolutely no warranty. See the <a "
+"href=\"%s\">%s</a> for details."
+msgstr ""
+"Bu program kesinlikle hiçbir garanti vermiyor. Ayrıntılar için <a "
+"href=\"%s\">%s</a> bağlantısına bakın."
+
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr ""
+
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr ""
+
+msgid "Icon "
+msgstr "İkon "
+
+msgid "Battery 1 Icon"
+msgstr ""
+
+msgid "Battery 2 Icon"
+msgstr ""
+
+msgid "Battery 3 Icon"
+msgstr ""
+
+msgid "Battery Service (BAS)"
+msgstr ""
+
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr ""
+
+msgid "UPower"
+msgstr "UPower"
+
+msgid "Enable UPower Devices"
+msgstr ""
+
+msgid "Enable indicator for UPower devices"
+msgstr ""
+
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+
+msgid "Configuration by Device"
+msgstr ""
+
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+
+msgid "No compatible device found!"
+msgstr ""
+
+msgid "Battery Widget Settings"
+msgstr ""
+
+msgid "Indicator Widget Settings"
+msgstr ""
+
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr ""
+
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+
+msgid "Display battery percentage as text"
+msgstr ""
+
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr ""
+
+msgid "Battery Level Indicator Type"
+msgstr ""
+
+msgid "Dots offer better visibility"
+msgstr ""
+
+msgid "Battery Bar Position"
+msgstr ""
+
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr ""
+
+msgid "Device Icon Size"
+msgstr ""
+
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+
+msgid "Battery Indicator Color Scheme"
+msgstr ""
+
+msgid "Choose color scheme for level bar/dots"
+msgstr ""
+
+msgid "Circle Widget Settings"
+msgstr ""
+
+msgid "Circle Widget Color Scheme"
+msgstr ""
+
+msgid "Choose color scheme for battery circle widget"
+msgstr ""
+
+msgid "Battery Level Bar"
+msgstr ""
+
+msgid "Battery Level Dot"
+msgstr ""
+
+msgid "Below"
+msgstr ""
+
+msgid "Symbolic"
+msgstr ""
+
+msgid "Colored"
+msgstr ""
+
+msgid "Customized"
+msgstr ""
+
+msgid "Device"
+msgstr ""
+
+msgid "No Bluetooth device paired!"
+msgstr ""
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "Read me"
+msgstr "Beni Oku"
+
+msgid "Report an Issue"
+msgstr "Sorun Bildir"
+
+msgid "Translations"
+msgstr "Çeviriler"
+
+msgid "View sources on Github"
+msgstr "Github'da kaynak kodunu görüntüle"
+
+msgid "Legal"
+msgstr "Yasal"
+
+msgid "Weblate"
+msgstr "Weblate"
+
+msgid "Online Tutorials"
+msgstr "Çevrimiçi Eğitimler"
+
+msgid "Note!"
+msgstr "Not!"
+
+msgid "Quick Menu Settings"
+msgstr "Hızlı Menü Ayarları"
+
+msgid "Modify Bluetooth device menu"
+msgstr ""
+
+msgid "Add battery information and device controls to the menu"
+msgstr ""
+
+msgid "Enable popup submenu widget mode"
+msgstr ""
+
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+
+msgid "Show battery icon for Bluetooth devices"
+msgstr ""
+
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+
+msgid "Show Bluetooth device battery percentage"
+msgstr "Bluetooth aygıtının pil yüzdesini göster"
+
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "Bluetooth aygıtının pil düzeyi yüzdesini metin olarak gösterir"
+
+msgid "Display battery level icon before text"
+msgstr "Pil düzeyi simgesini metinden önce göster"
+
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Pil düzeyi simgesi ile yüzde metninin konumunu değiştirir"
+
+msgid "Sort By History"
+msgstr ""
+
+msgid "Sort devices by connection history"
+msgstr ""
+
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+
+msgid "Bluetooth System Indicator Settings"
+msgstr ""
+
+msgid "Bluetooth Connection Status Indicator"
+msgstr ""
+
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+
+msgid "Battery Indicator Settings"
+msgstr ""
+
+msgid "Choose Indicator mode"
+msgstr ""
+
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+
+msgid "Panel Button Mode"
+msgstr ""
+
+msgid "Panel button indicator mode."
+msgstr ""
+
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+
+msgid "Indicator Settings"
+msgstr "Gösterge Ayarları"
+
+msgid "Show Multiple Battery Indicators per Device"
+msgstr ""
+
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+
+msgid "Show Popup on Hover"
+msgstr ""
+
+msgid "Show Detailed Info on Hover"
+msgstr ""
+
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+
+msgid "Hover Activation Delay"
+msgstr ""
+
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+
+msgid "Tooltips"
+msgstr ""
+
+msgid "Enable tooltips"
+msgstr ""
+
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr ""
+
+msgid "Default Behaviour"
+msgstr ""
+
+msgid "Hide Always"
+msgstr ""
+
+msgid "Hide Conditionally"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "System Tray"
+msgstr ""
+
+msgid "Panel Button"
+msgstr ""
+
+msgid "BudsLink Companion"
+msgstr ""
+
+msgid "Enable BudsLink integration"
+msgstr ""
+
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+
+msgid "Hide from Background Apps"
+msgstr ""
+
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr ""
+
+msgid "Installation Status"
+msgstr ""
+
+msgid "BudsLink Installation Status"
+msgstr ""
+
+msgid "BudsLink on Flathub"
+msgstr ""
+
+msgid "BudsLink Documentation"
+msgstr ""
+
+msgid "Experimental"
+msgstr ""
+
+msgid "Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Enable GATT Battery Service Reporting"
+msgstr ""
+
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+
+msgid "No compatible device paired!"
+msgstr ""
+
+msgid "Sensitivity"
+msgstr "Duyarlılık"
+
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Fare ekran kenarına yaklaştığında üst çubuğu göster"
+
+msgid "In the above case, also show panel when fullscreen"
+msgstr "Yukarıdaki durumda, tam ekranda da üst çubuğu göster"
+
+msgid "Show panel in overview"
+msgstr "Genel Görünüm'de üst çubuğu göster"
+
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Gizli durumda bile sıcak köşeyi etkin tut"
+
+msgid "In the above case show overview, too"
+msgstr "Yukarıdaki durumda genel görünümü de göster"
+
+msgid "Keep round corners when top bar is hidden"
+msgstr "Üst çubuk gizliyken yuvarlak köşeleri koru"
+
+msgid "Pressure barrier's threshold:"
+msgstr "Basınç bariyerinin eşiği:"
+
+msgid "Pressure barrier's timeout:"
+msgstr "Basınç bariyerinin zaman aşımı:"
+
+msgid "Animation"
+msgstr "Animasyon"
+
+msgid "Slide animation time when entering/leaving overview:"
+msgstr "Genel görünüme girerken/çıkarken kayma animasyon süresi:"
+
+msgid "Slide animation time when mouse approaches edge of the screen:"
+msgstr "Fare ekran kenarına yaklaştığında kayma animasyon süresi:"
+
+msgid "Keyboard shortcuts"
+msgstr "Klavye kısayolları"
+
+msgid ""
+"Key that triggers the bar to be shown (press backspace to deactivate the "
+"shortcut):"
+msgstr ""
+"Üst çubuğun gösterilmesini tetikleyen tuş (kısayolu devre dışı bırakmak için "
+"Backspace tuşuna basın):"
+
+msgid ""
+"Delay before the bar rehides after key press (a value of 0 disables the "
+"rehiding):"
+msgstr ""
+"Tuşa basıldıktan sonra üst çubuğun yeniden gizlenmesine kadar gecikme (0 "
+"değeri yeniden gizlenmeyi devre dışı bırakır):"
+
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Kısayola yeniden basmak üst çubuğu yeniden gizler"
+
+msgid "Intellihide"
+msgstr "Akıllı gizleme"
+
+msgid "Only hide panel when a window takes the space"
+msgstr "Üst çubuğu yalnızca bir pencere yer kapladığında gizle"
+
+msgid "Only when the active window takes the space"
+msgstr "Yalnızca etkin pencere yer kapladığında"
+
+#~ msgid "Spacing between icons (min: 0, max: 20)"
+#~ msgstr "Simgeler arasında boşluk (az: 0, çok: 20)"
+
+#~ msgid "Tray offset"
+#~ msgstr "Simgeleri dengele"

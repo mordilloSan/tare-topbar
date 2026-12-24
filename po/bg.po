@@ -1,0 +1,109 @@
+# Bulgarian translation for AppIndicatorExtension.
+# Copyright (C) 2024-2025 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Iliya Iliev <iliq0000@proton.me>, 2024-2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-03-07 02:36+0100\n"
+"PO-Revision-Date: 2025-04-24 23:17+0300\n"
+"Last-Translator: Iliya Iliev <iliq0000@proton.me>\n"
+"Language-Team: Bulgarian\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Gtranslator 48.0\n"
+
+msgid "Enable Legacy Tray Icons support"
+msgstr "Поддръжка на икони, използващи стар стандарт"
+
+msgid "Opacity (min: 0, max: 255)"
+msgstr "Плътност (мин: 0, макс: 255)"
+
+msgid "Desaturation (min: 0.0, max: 1.0)"
+msgstr "Обезцветяване (мин: 0.0, макс: 1.0)"
+
+msgid "Brightness (min: -1.0, max: 1.0)"
+msgstr "Яркост (мин: -1,0, макс: 1.0)"
+
+msgid "Contrast (min: -1.0, max: 1.0)"
+msgstr "Контраст (мин: -1,0, макс: 1.0)"
+
+msgid "Icon size (min: 0, max: 96)"
+msgstr "Размер на иконите (мин: 0, макс: 96)"
+
+msgid "Tray horizontal alignment"
+msgstr "Хоризонтално подравняване на иконите"
+
+msgid "Center"
+msgstr "Среда"
+
+msgid "Left"
+msgstr "Ляво"
+
+msgid "Right"
+msgstr "Дясно"
+
+msgid "Indicator ID"
+msgstr "ID на индикатора"
+
+msgid "Icon Name"
+msgstr "Име на иконата"
+
+msgid "Attention Icon Name"
+msgstr "Име на иконата при известие"
+
+msgid "Preferences"
+msgstr "Настройки"
+
+msgid "Custom Icons"
+msgstr "Персонализирани икони"
+
+msgid "Enable legacy tray icons support"
+msgstr "Поддръжка на икони, използващи стар стандарт"
+
+msgid "Saturation"
+msgstr "Наситеност"
+
+msgid "Brightness"
+msgstr "Яркост"
+
+msgid "Contrast"
+msgstr "Контраст"
+
+msgid "Opacity"
+msgstr "Плътност"
+
+msgid "Icon size"
+msgstr "Размер на иконите"
+
+msgid "Icon size in pixel"
+msgstr "Размер на иконите в пиксели"
+
+msgid "Icon spacing"
+msgstr "Разстояние между иконите"
+
+msgid "Icon spacing within the tray"
+msgstr "Разстояние между иконите в системната област"
+
+msgid "Position in tray"
+msgstr ""
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr ""
+
+msgid "Order in tray"
+msgstr ""
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr ""
+
+msgid "Custom icons"
+msgstr "Персонализирани икони"
+
+msgid "Replace any icons with custom icons from themes"
+msgstr "Замяна на иконите с персонализирани такива"

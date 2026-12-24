@@ -1,0 +1,111 @@
+# Serbian translation for AppIndicatorExtension.
+# Copyright (C) 2017 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Xabre <Xabre@archlinux.info>, 2017.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-09-27 20:43+0200\n"
+"PO-Revision-Date: 2017-09-16 13:28+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: sr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.0.3\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Opacity (min: 0, max: 255)"
+msgstr "Прозирност (мин: 0, макс: 255)"
+
+msgid "Desaturation (min: 0.0, max: 1.0)"
+msgstr "Одсићење (мин: 0,0, макс: 1,0)"
+
+msgid "Brightness (min: -1.0, max: 1.0)"
+msgstr "Светлина  (мин: -1,0, макс: 1,0)"
+
+msgid "Contrast (min: -1.0, max: 1.0)"
+msgstr "Контраст (мин: -1,0, макс: 1,0)"
+
+msgid "Icon size (min: 0, max: 96)"
+msgstr "Величина икона (мин: 0, макс: 96)"
+
+msgid "Tray horizontal alignment"
+msgstr "Хоризонтални положај касете"
+
+msgid "Center"
+msgstr "центар"
+
+msgid "Left"
+msgstr "лево"
+
+msgid "Right"
+msgstr "десно"
+
+msgid "Indicator ID"
+msgstr ""
+
+msgid "Icon Name"
+msgstr ""
+
+msgid "Attention Icon Name"
+msgstr ""
+
+msgid "Preferences"
+msgstr ""
+
+msgid "Custom Icons"
+msgstr ""
+
+msgid "Saturation"
+msgstr ""
+
+msgid "Brightness"
+msgstr ""
+
+msgid "Contrast"
+msgstr ""
+
+msgid "Opacity"
+msgstr ""
+
+msgid "Icon size"
+msgstr ""
+
+#, fuzzy
+msgid "Icon size in pixel"
+msgstr "Величина икона (мин: 0, макс: 96)"
+
+msgid "Icon spacing"
+msgstr ""
+
+msgid "Icon spacing within the tray"
+msgstr ""
+
+msgid "Position in tray"
+msgstr ""
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr ""
+
+msgid "Order in tray"
+msgstr ""
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr ""
+
+msgid "Custom icons"
+msgstr ""
+
+msgid "Replace any icons with custom icons from themes"
+msgstr ""
+
+#~ msgid "Spacing between icons (min: 0, max: 20)"
+#~ msgstr "Размак између икона (мин: 0, макс: 20)"
+
+#~ msgid "Tray offset"
+#~ msgstr "Одступ касете"

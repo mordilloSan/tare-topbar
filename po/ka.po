@@ -1,0 +1,104 @@
+# Georgian translation for AppIndicatorExtension.
+# Copyright (C) 2025 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Ekaterine Papava <papava.e@gtu.ge>, 2025.
+# Temuri Doghonadze <temuri.doghonadze@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-05-06 21:44+0200\n"
+"PO-Revision-Date: 2025-08-26 06:12+0200\n"
+"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
+"Language-Team: Georgian <(nothing)>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.7\n"
+
+msgid "General"
+msgstr "ზოგადი"
+
+msgid "Enable Legacy Tray Icons support"
+msgstr "მოძველებული სისტემური კუთხის ხატულების მხარდაჭერა"
+
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "X11-ის მოძველებული სისტემური კუთხის ხატულების დამატება პანელის არეში"
+
+msgid "Opacity"
+msgstr "გაუმჭირვალობა"
+
+msgid "Desaturation"
+msgstr "გაუჯერებლობა"
+
+msgid "Brightness"
+msgstr "სიკაშკაშე"
+
+msgid "Contrast"
+msgstr "კონტრასტი"
+
+msgid "Icon Size"
+msgstr "ხატულების ზომა"
+
+msgid "Center"
+msgstr "ცენტრი"
+
+msgid "Left"
+msgstr "მარცხენა"
+
+msgid "Right"
+msgstr "მარჯვენა"
+
+msgid "Tray Horizontal Alignment"
+msgstr "პანელის ჰორიზონტალური სწორება"
+
+msgid "Custom Icons"
+msgstr "ხატულების ხელით მითითება"
+
+msgid "Indicator ID"
+msgstr "ინდიკატორის ID"
+
+msgid "Icon Name"
+msgstr "ხატულას სახელი"
+
+msgid "Attention Icon Name"
+msgstr "საყურადღებო ხატულის სახელი"
+
+msgid "Enable legacy tray icons support"
+msgstr "მოძველებული სისტემური კუთხის ხატულების მხარდაჭერის ჩართვა"
+
+msgid "Saturation"
+msgstr "გაჯერებულობა"
+
+msgid "Icon size"
+msgstr "ხატულას ზომა"
+
+msgid "Icon size in pixel"
+msgstr "ხატულას ზომა პიქსელებში"
+
+msgid "Icon spacing"
+msgstr "ადგილი ხატულებს შორის"
+
+msgid "Icon spacing within the tray"
+msgstr "ადგილი ხატულებს შორის სისტემურ კუთხეში"
+
+msgid "Position in tray"
+msgstr "მდებარეობა სისტემურ კუთხეში"
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr ""
+"დააყენეთ, სად უნდა გამოჩნდეს ხატულების სისტემური კუთხე GNOME-ის პანელზე"
+
+msgid "Order in tray"
+msgstr "მიმდევრობა სისტემურ კუთხეში"
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr "დააყენეთ, სად უნდა გამოჩნდეს ხატულების სისტემური კუთხე სხვა პანელებზე"
+
+msgid "Custom icons"
+msgstr "ხატულების ხელით მითითება"
+
+msgid "Replace any icons with custom icons from themes"
+msgstr "ყველა ხატულას შეცვლა მორგებული ხატულებით თემებიდან"

@@ -1,0 +1,21 @@
+{
+  "name": "Tare Topbar",
+  "url": "https://github.com/tare-OS/tare-topbar",
+  "description": "The Tare OS top bar: a see-through bar that hides when it is in the way, shows tray icons and tells you how much battery your Bluetooth devices have left.\n\nTare Topbar joins four extensions into one, with one settings window:\n\u2022 Transparent Topbar by Enrico Sorio (rewritten)\n\u2022 AppIndicator and KStatusNotifierItem Support by Jonas K\u00fcmmerlin, Marco Trevisan and many other authors\n\u2022 Bluetooth Battery Meter by maniacx\n\u2022 Hide Top Bar by Thomas Vogt and Mathieu Bidon\n\nTurn those extensions off before you turn this one on. A part of Tare Topbar stays off while the extension it replaces is still on.",
+  "uuid": "tare-topbar@tare-os",
+  "gettext-domain": "tare-topbar@tare-os",
+  "settings-schema": "org.gnome.shell.extensions.tare-topbar",
+  "session-modes": [
+    "user",
+    "unlock-dialog"
+  ],
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version-name": "dev"
+}

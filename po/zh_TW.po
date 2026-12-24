@@ -1,0 +1,661 @@
+# Chinese (Traditional) translation for AppIndicatorExtension.
+# Copyright (C) 2024 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Peter Dave Hello <hsu@peterdavehello.org>, 2024.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-03-07 02:36+0100\n"
+"PO-Revision-Date: 2024-04-16 15:17+0800\n"
+"Last-Translator: Peter Dave Hello <hsu@peterdavehello.org>\n"
+"Language-Team: Chinese (traditional)\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Enable Legacy Tray Icons support"
+msgstr "啟用舊版系統工具列圖示支援"
+
+msgid "Opacity (min: 0, max: 255)"
+msgstr "不透明度（最小：0，最大：255）"
+
+msgid "Desaturation (min: 0.0, max: 1.0)"
+msgstr "色彩飽和度下降（最小：0.0，最大：1.0）"
+
+msgid "Brightness (min: -1.0, max: 1.0)"
+msgstr "亮度（最小：-1.0，最大：1.0）"
+
+msgid "Contrast (min: -1.0, max: 1.0)"
+msgstr "對比度（最小：-1.0，最大：1.0）"
+
+msgid "Icon size (min: 0, max: 96)"
+msgstr "圖示大小（最小：0，最大：96）"
+
+msgid "Tray horizontal alignment"
+msgstr "系統工具列水平對齊"
+
+msgid "Center"
+msgstr "置中"
+
+msgid "Left"
+msgstr "靠左"
+
+msgid "Right"
+msgstr "靠右"
+
+msgid "Indicator ID"
+msgstr "指示器識別碼"
+
+msgid "Icon Name"
+msgstr "圖示名稱"
+
+msgid "Attention Icon Name"
+msgstr "注意圖示名稱"
+
+msgid "Preferences"
+msgstr "偏好設定"
+
+msgid "Custom Icons"
+msgstr "自訂圖示"
+
+msgid "Enable legacy tray icons support"
+msgstr "啟用舊版系統工具列圖示支援"
+
+msgid "Saturation"
+msgstr "飽和度"
+
+msgid "Brightness"
+msgstr "亮度"
+
+msgid "Contrast"
+msgstr "對比度"
+
+msgid "Opacity"
+msgstr "不透明度"
+
+msgid "Icon size"
+msgstr "圖示大小"
+
+msgid "Icon size in pixel"
+msgstr "圖示大小（像素）"
+
+msgid "Icon spacing"
+msgstr "圖示間距"
+
+msgid "Icon spacing within the tray"
+msgstr "系統工具列內的圖示間距"
+
+msgid "Position in tray"
+msgstr "系統工具列中的位置"
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr "設定圖示系統工具列在 GNOME 系統工具列中的顯示位置"
+
+msgid "Order in tray"
+msgstr "系統工具列中的排序"
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr "設定圖示系統工具列與其他系統工具列的顯示順序"
+
+msgid "Custom icons"
+msgstr "自訂圖示"
+
+msgid "Replace any icons with custom icons from themes"
+msgstr "用主題中的自訂圖示替換任何圖示"
+
+msgid "Bluetooth Battery Meter"
+msgstr ""
+
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d 個裝置已連線"
+
+msgid "Expand submenu"
+msgstr ""
+
+msgid "Disconnect"
+msgstr "中斷連線"
+
+msgid "Connect"
+msgstr "連線"
+
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "中斷「%s」連線"
+
+#, javascript-format
+msgid "Connect to %s"
+msgstr "連線至「%s」"
+
+msgid "Pin to panel"
+msgstr ""
+
+msgid "Device settings"
+msgstr ""
+
+msgid "Collapse submenu"
+msgstr ""
+
+msgid "Battery Status:"
+msgstr "電池狀態："
+
+msgid "Reported"
+msgstr "已回報"
+
+msgid "Not Available"
+msgstr "無法使用"
+
+msgid "Reported from Battery Service (BAS)"
+msgstr ""
+
+msgid "Reported from BudsLink app"
+msgstr ""
+
+msgid "Icon"
+msgstr "圖示"
+
+msgid "Select Icon"
+msgstr "選擇圖示"
+
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "選擇用於指示器和快速選單的圖示"
+
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+
+msgid "Icon can be configured in the BudsLink app"
+msgstr ""
+
+msgid "Open the BudsLink app to change the icon"
+msgstr ""
+
+msgid "Quick Menu"
+msgstr "快速選單"
+
+msgid "Display Battery Level"
+msgstr "顯示電池電量"
+
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "在藍牙面板快速選單中顯示電池電量"
+
+msgid "Indicator"
+msgstr "指示器"
+
+msgid "Configure Indicator"
+msgstr "設定指示器"
+
+msgid "Choose how the indicator should behave"
+msgstr "選擇指示器的顯示方式"
+
+msgid "Do not show Icon"
+msgstr "不顯示圖示"
+
+msgid "Show Icon without Battery level"
+msgstr "顯示圖示但不顯示電量"
+
+msgid "Show Icon with Battery Level"
+msgstr "顯示圖示並顯示電量"
+
+msgid "Hide Icon"
+msgstr "隱藏圖示"
+
+msgid "Show Icon"
+msgstr "顯示圖示"
+
+msgid "Configure device."
+msgstr "設定裝置。"
+
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr "刪除裝置資訊：取消配對裝置後此按鈕即可使用"
+
+msgid "(Removed)"
+msgstr "（已移除）"
+
+msgid "(Paired)"
+msgstr "（已配對）"
+
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+
+msgid "Currently supported earbuds and headbands are:"
+msgstr ""
+
+msgid "AirPods"
+msgstr "AirPods"
+
+msgid "Beats"
+msgstr "Beats"
+
+msgid "Sony"
+msgstr "Sony"
+
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+msgid "Bose"
+msgstr "Bose"
+
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+msgid "Installed"
+msgstr ""
+
+msgid "Update Extension"
+msgstr ""
+
+msgid "Update BudsLink"
+msgstr ""
+
+msgid "Not Installed"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "指定 %d – %d%% 的顏色"
+
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "設定電池電量範圍 %d – %d%% 的顏色"
+
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"某些藍牙裝置需要啟用系統中的 Bluez 實驗性功能才能回報電池電量。請參閱<a "
+"href=\"%s\">說明文件</a>瞭解詳情。"
+
+msgid "Alias"
+msgstr ""
+
+msgid "Device Alias"
+msgstr ""
+
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr ""
+
+msgid "(Offline)"
+msgstr ""
+
+msgid "(Online)"
+msgstr ""
+
+msgid "GNU General Public License, version 3 or later"
+msgstr "GNU 通用公眾授權條款第 3 版或更新的版本"
+
+#, javascript-format
+msgid "© %s %s"
+msgstr "© %s %s"
+
+#, javascript-format
+msgid ""
+"This application comes with absolutely no warranty. See the <a "
+"href=\"%s\">%s</a> for details."
+msgstr ""
+"本應用程式完全不提供任何擔保責任。如需更多資訊，請參閱<a href=\"%s\">%s</a>。"
+
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr ""
+
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr ""
+
+msgid "Icon "
+msgstr "圖示 "
+
+msgid "Battery 1 Icon"
+msgstr ""
+
+msgid "Battery 2 Icon"
+msgstr ""
+
+msgid "Battery 3 Icon"
+msgstr ""
+
+msgid "Battery Service (BAS)"
+msgstr ""
+
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr ""
+
+msgid "UPower"
+msgstr "UPower"
+
+msgid "Enable UPower Devices"
+msgstr ""
+
+msgid "Enable indicator for UPower devices"
+msgstr ""
+
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+
+msgid "Configuration by Device"
+msgstr ""
+
+msgid "Note: General settings override device-specific settings"
+msgstr "注意：一般設定會覆寫個別裝置設定"
+
+msgid "No compatible device found!"
+msgstr ""
+
+msgid "Battery Widget Settings"
+msgstr ""
+
+msgid "Indicator Widget Settings"
+msgstr "指示器小工具設定"
+
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr ""
+
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+
+msgid "Display battery percentage as text"
+msgstr "以文字顯示電池電量百分比"
+
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr "在藍牙裝置圖示旁顯示電池電量百分比"
+
+msgid "Battery Level Indicator Type"
+msgstr "電池電量指示器類型"
+
+msgid "Dots offer better visibility"
+msgstr "圓點提供較佳的可見度"
+
+msgid "Battery Bar Position"
+msgstr ""
+
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr ""
+
+msgid "Device Icon Size"
+msgstr ""
+
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+
+msgid "Battery Indicator Color Scheme"
+msgstr "電池指示器配色方案"
+
+msgid "Choose color scheme for level bar/dots"
+msgstr "選擇電量條/圓點的配色方案"
+
+msgid "Circle Widget Settings"
+msgstr ""
+
+msgid "Circle Widget Color Scheme"
+msgstr ""
+
+msgid "Choose color scheme for battery circle widget"
+msgstr ""
+
+msgid "Battery Level Bar"
+msgstr "電池電量條"
+
+msgid "Battery Level Dot"
+msgstr "電池電量圓點"
+
+msgid "Below"
+msgstr ""
+
+msgid "Symbolic"
+msgstr "符號"
+
+msgid "Colored"
+msgstr "彩色"
+
+msgid "Customized"
+msgstr "自訂"
+
+msgid "Device"
+msgstr "裝置"
+
+msgid "No Bluetooth device paired!"
+msgstr "尚未配對藍牙裝置！"
+
+msgid "About"
+msgstr "關於"
+
+msgid "Read me"
+msgstr "讀我"
+
+msgid "Report an Issue"
+msgstr "回報問題"
+
+msgid "Translations"
+msgstr "翻譯"
+
+msgid "View sources on Github"
+msgstr "在 GitHub 上檢視原始碼"
+
+msgid "Legal"
+msgstr "法律聲明"
+
+msgid "Weblate"
+msgstr "Weblate"
+
+msgid "Online Tutorials"
+msgstr "線上教學"
+
+msgid "Note!"
+msgstr "注意！"
+
+msgid "Quick Menu Settings"
+msgstr "快速選單設定"
+
+msgid "Modify Bluetooth device menu"
+msgstr ""
+
+msgid "Add battery information and device controls to the menu"
+msgstr ""
+
+msgid "Enable popup submenu widget mode"
+msgstr ""
+
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+
+msgid "Show battery icon for Bluetooth devices"
+msgstr "顯示藍牙裝置的電池圖示"
+
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr "在彈出式選單中顯示藍牙裝置的電池電量圖示"
+
+msgid "Show Bluetooth device battery percentage"
+msgstr "顯示藍牙裝置電池百分比"
+
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "以文字顯示藍牙裝置電池電量百分比"
+
+msgid "Display battery level icon before text"
+msgstr "在文字前顯示電池電量圖示"
+
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "交換電池電量圖示與百分比文字的位置"
+
+msgid "Sort By History"
+msgstr ""
+
+msgid "Sort devices by connection history"
+msgstr "依連線歷史記錄排序裝置"
+
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr "啟用此選項可依連線歷史記錄排序裝置，停用則依連線狀態和別名排序"
+
+msgid "Bluetooth System Indicator Settings"
+msgstr ""
+
+msgid "Bluetooth Connection Status Indicator"
+msgstr "藍牙連線狀態指示器"
+
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr "條件式隱藏：僅在沒有其他藍牙相關指示器時才顯示"
+
+msgid "Battery Indicator Settings"
+msgstr ""
+
+msgid "Choose Indicator mode"
+msgstr ""
+
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+
+msgid "Panel Button Mode"
+msgstr ""
+
+msgid "Panel button indicator mode."
+msgstr ""
+
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+
+msgid "Indicator Settings"
+msgstr "指示器設定"
+
+msgid "Show Multiple Battery Indicators per Device"
+msgstr ""
+
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+
+msgid "Show Popup on Hover"
+msgstr ""
+
+msgid "Show Detailed Info on Hover"
+msgstr ""
+
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+
+msgid "Hover Activation Delay"
+msgstr ""
+
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+
+msgid "Tooltips"
+msgstr ""
+
+msgid "Enable tooltips"
+msgstr ""
+
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr ""
+
+msgid "Default Behaviour"
+msgstr "預設行為"
+
+msgid "Hide Always"
+msgstr "永遠隱藏"
+
+msgid "Hide Conditionally"
+msgstr "條件式隱藏"
+
+msgid "Off"
+msgstr ""
+
+msgid "System Tray"
+msgstr ""
+
+msgid "Panel Button"
+msgstr ""
+
+msgid "BudsLink Companion"
+msgstr ""
+
+msgid "Enable BudsLink integration"
+msgstr ""
+
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+
+msgid "Hide from Background Apps"
+msgstr ""
+
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr ""
+
+msgid "Installation Status"
+msgstr ""
+
+msgid "BudsLink Installation Status"
+msgstr ""
+
+msgid "BudsLink on Flathub"
+msgstr ""
+
+msgid "BudsLink Documentation"
+msgstr ""
+
+msgid "Experimental"
+msgstr ""
+
+msgid "Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Enable GATT Battery Service Reporting"
+msgstr ""
+
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+
+msgid "No compatible device paired!"
+msgstr ""

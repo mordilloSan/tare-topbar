@@ -1,0 +1,41 @@
+Tare Topbar
+Copyright (C) 2026 Miguel Mariz
+
+Tare Topbar is free software under the GNU General Public License, version 3 or (at your
+option) any later version. The full text is in LICENSE.
+
+Tare Topbar joins the work of other projects into one extension. Their authors keep the
+copyright of their work, and none of them is responsible for, or supports, Tare Topbar.
+
+AppIndicator and KStatusNotifierItem Support          src/tray
+  https://github.com/ubuntu/gnome-shell-extension-appindicator
+  Copyright (C) the authors listed in src/tray/AUTHORS.md, Jonas Kümmerlin first among them.
+  GNU General Public License, version 2 or later (src/tray/LICENSE). Used here under
+  version 3.
+
+Bluetooth Battery Meter                               src/bluetooth
+  https://github.com/maniacx/Bluetooth-Battery-Meter
+  Copyright (C) maniacx and contributors.
+  GNU General Public License, version 3 or later (src/bluetooth/LICENSE).
+
+Hide Top Bar                                          src/hide
+  https://gitlab.gnome.org/tuxor1337/hidetopbar
+  Copyright (C) Thomas Vogt, Mathieu Bidon and contributors. desktopIconsIntegration.js is
+  Copyright (C) 2021 Sergio Costas.
+  GNU General Public License, version 3 or later (src/hide/COPYING.txt).
+
+Transparent Topbar                                    src/modules/TransparencyModule.js
+  https://github.com/esorio/transparent-topbar
+  Copyright (C) Enrico Sorio. GNU General Public License, version 3.
+  The idea of the see-through bar. None of its code is used: the part is new.
+
+Dhruva, by way of Tare Dock                           src/prefs
+  https://github.com/narkagni/dhruva, https://github.com/tare-OS/tare-dock
+  Copyright (C) 2026 NarkAgni.
+  GNU General Public License, version 3 or later.
+  The widgets of the settings window (PrefsWidgets.js, ResetButtons.js, SettingsSignals.js,
+  ShortcutRow.js, AboutPage.js) and tests/lib/assert.js.
+
+Each folder under src/ that holds another project's files has an UPSTREAM.md that names the
+exact commit they were copied from. The translations in po/ are those projects' too, merged
+by tools/merge-translations.sh; the translators are named at the top of each file.

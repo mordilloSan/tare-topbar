@@ -1,0 +1,661 @@
+# Arabic translation for AppIndicatorExtension.
+# Copyright (C) 2025 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Ahmed Najmawi <iramosu@protonmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-05-06 21:44+0200\n"
+"PO-Revision-Date: 2025-07-31 12:30+0300\n"
+"Last-Translator: Ahmed Najmawi <iramosu@protonmail.com>\n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "General"
+msgstr "عام"
+
+msgid "Enable Legacy Tray Icons support"
+msgstr "فعّل دعم أيقونات الحافة التقليدية"
+
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "أضف أيقونات الحافة التقليدية لنظام X11 إلى منطقة اللوحة"
+
+msgid "Opacity"
+msgstr "اجعل مستوى الشفافية"
+
+msgid "Desaturation"
+msgstr "أزل التشبع اللوني"
+
+msgid "Brightness"
+msgstr "عدّل السطوع"
+
+msgid "Contrast"
+msgstr "ضبّط التباين"
+
+msgid "Icon Size"
+msgstr "حدد حجم الأيقونة"
+
+msgid "Center"
+msgstr "وسّط"
+
+msgid "Left"
+msgstr "ضع جهة اليسار"
+
+msgid "Right"
+msgstr "ضع جهة اليمين"
+
+msgid "Tray Horizontal Alignment"
+msgstr "حدد محاذاة الحافة أفقيًا"
+
+msgid "Custom Icons"
+msgstr "استخدم أيقونات مخصصة"
+
+msgid "Indicator ID"
+msgstr "أدخل معرف المؤشر"
+
+msgid "Icon Name"
+msgstr "أدخل اسم الأيقونة"
+
+msgid "Attention Icon Name"
+msgstr "اكتب اسم أيقونة التنبيه"
+
+msgid "Enable legacy tray icons support"
+msgstr "فعّل دعم أيقونات الحافة التقليدية"
+
+msgid "Saturation"
+msgstr "اضبط درجة التشبع"
+
+msgid "Icon size"
+msgstr "حدد حجم الأيقونة"
+
+msgid "Icon size in pixel"
+msgstr "اضبط حجم الأيقونة بوحدة البكسل"
+
+msgid "Icon spacing"
+msgstr "اضبط تباعد الأيقونات"
+
+msgid "Icon spacing within the tray"
+msgstr "حدّد تباعد الأيقونات داخل الحافة"
+
+msgid "Position in tray"
+msgstr "اختر موقع الحافة"
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr "عيّن موضع ظهور حافة الأيقونة ضمن حافة جنوم"
+
+msgid "Order in tray"
+msgstr "حدد ترتيب الظهور في الحافة"
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr "عيّن موضع ظهور حافة الأيقونة بين الحواف الأخرى"
+
+msgid "Custom icons"
+msgstr "فعّل الأيقونات المخصصة"
+
+msgid "Replace any icons with custom icons from themes"
+msgstr "بدّل أي أيقونة بأيقونة مخصصة من السمات"
+
+msgid "Bluetooth Battery Meter"
+msgstr "مقياس بطارية البلوتوث"
+
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d مُتصل"
+msgstr[1] "%d مُتصل"
+msgstr[2] "%d مُتصل"
+msgstr[3] "%d مُتصل"
+msgstr[4] "%d مُتصل"
+msgstr[5] "%d مُتصل"
+
+msgid "Expand submenu"
+msgstr "عرض القائمة الفرعية"
+
+msgid "Disconnect"
+msgstr "قطع الاتصال"
+
+msgid "Connect"
+msgstr "توصيل"
+
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "فصل %s"
+
+#, javascript-format
+msgid "Connect to %s"
+msgstr "ربط مع %s"
+
+msgid "Pin to panel"
+msgstr "التثبيت في اللوحة"
+
+msgid "Device settings"
+msgstr "اعدادات الجهاز"
+
+msgid "Collapse submenu"
+msgstr "اخفاء القائمة الفرعية"
+
+msgid "Battery Status:"
+msgstr "حالة البطارية:"
+
+msgid "Reported"
+msgstr ""
+
+msgid "Not Available"
+msgstr "غير متوفر"
+
+msgid "Reported from Battery Service (BAS)"
+msgstr ""
+
+msgid "Reported from BudsLink app"
+msgstr ""
+
+msgid "Icon"
+msgstr "أيقونة"
+
+msgid "Select Icon"
+msgstr "اختيار الأيقونة"
+
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "اختر الايقونة التي ستستخدم للمؤشر والقائمة البسيطة"
+
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+
+msgid "Icon can be configured in the BudsLink app"
+msgstr "يمكن اعداد الايقونة في تطبيق BudsLink"
+
+msgid "Open the BudsLink app to change the icon"
+msgstr "افتح تطبيق BudsLink لتغيير الايقونة"
+
+msgid "Quick Menu"
+msgstr "القائمة المختزلة"
+
+msgid "Display Battery Level"
+msgstr "اظهار نسبة البطارية"
+
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "اظهار نسبة البطارية في قائمة البلوتوث المختزلة"
+
+msgid "Indicator"
+msgstr "مؤشر"
+
+msgid "Configure Indicator"
+msgstr "اعداد المؤشر"
+
+msgid "Choose how the indicator should behave"
+msgstr "اختر كيف يتصرف المؤشر"
+
+msgid "Do not show Icon"
+msgstr "لا تظهر الايقونة"
+
+msgid "Show Icon without Battery level"
+msgstr "اظهر الايقونة دون نسبة البطارية"
+
+msgid "Show Icon with Battery Level"
+msgstr "اظهر الايقونة مع نسبة البطارية"
+
+msgid "Hide Icon"
+msgstr "اخفاء الايقونة"
+
+msgid "Show Icon"
+msgstr "اظهار الايقونة"
+
+msgid "Configure device."
+msgstr "ضبط الجهاز."
+
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr "احذف معلومات الجهاز: يتاح هذا الزر بعد فصل الجهاز"
+
+msgid "(Removed)"
+msgstr "(محذوف)"
+
+msgid "(Paired)"
+msgstr "(موصل)"
+
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+
+msgid "Currently supported earbuds and headbands are:"
+msgstr "السماعات المدعومة حاليا هي:"
+
+msgid "AirPods"
+msgstr "AirPods"
+
+msgid "Beats"
+msgstr "Beats"
+
+msgid "Sony"
+msgstr "Sony"
+
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+msgid "Bose"
+msgstr "Bose"
+
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+msgid "Installed"
+msgstr "مثبت"
+
+msgid "Update Extension"
+msgstr "تحديث الملحق"
+
+msgid "Update BudsLink"
+msgstr "تحديثBudsLink"
+
+msgid "Not Installed"
+msgstr "غير مثبت"
+
+msgid "Refresh"
+msgstr "تحديث"
+
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "تعيين لون ل%d-%d%%"
+
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "ضبط لون لمستوى البطارية من%d-%d%%"
+
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"لا تعطي بعض اجهزة البلوتوث مستوى البطارية الا بعد تفعيل خواص Bluez's "
+"التجريبية في النظام. تفقد <a href=\"%s\">Readme</a> للتفاصيل."
+
+msgid "Alias"
+msgstr "اسم مستعار"
+
+msgid "Device Alias"
+msgstr "اسم الجهاز المستعار"
+
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr "حذف معلومات الجهاز: يتاح الزر بعد فصل الاجهزة المشغلة"
+
+msgid "(Offline)"
+msgstr "(مفصول)"
+
+msgid "(Online)"
+msgstr "(متصل)"
+
+msgid "GNU General Public License, version 3 or later"
+msgstr ""
+
+#, javascript-format
+msgid "© %s %s"
+msgstr "© %s %s"
+
+#, javascript-format
+msgid ""
+"This application comes with absolutely no warranty. See the <a "
+"href=\"%s\">%s</a> for details."
+msgstr ""
+"لا يأتي مع التطبيق اي ضمان. تفقد <a href=\"%s\">%s</a> لمعرفة التفاصيل."
+
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "مؤشر واحد. زر اللوحة. القائمة المختزلة. فن الالبوم"
+
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "مؤشرات متعددة, شعار البطارية الداذرية المصغر"
+
+msgid "Icon "
+msgstr "أيقونة "
+
+msgid "Battery 1 Icon"
+msgstr "ايقونة البطارية 1"
+
+msgid "Battery 2 Icon"
+msgstr "ايقونة البطارية 2"
+
+msgid "Battery 3 Icon"
+msgstr "ايقونة البطارية 3"
+
+msgid "Battery Service (BAS)"
+msgstr "خدمات البطارية (BAS)"
+
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "يتاح الزر بعد ايقاف وضع %s"
+
+msgid "UPower"
+msgstr "UPower"
+
+msgid "Enable UPower Devices"
+msgstr "تفعيل خدماتUPower"
+
+msgid "Enable indicator for UPower devices"
+msgstr "تفعيل المؤشر لاجهزة UPower"
+
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+
+msgid "Configuration by Device"
+msgstr "الضبط حسب الجهاز"
+
+msgid "Note: General settings override device-specific settings"
+msgstr "ملاحظة: الاعدادت العامة تلغي اعدادت الجهاز المختصة"
+
+msgid "No compatible device found!"
+msgstr "لم يعثر على جهاز ملائم!"
+
+msgid "Battery Widget Settings"
+msgstr "اعدادات شعار البطارية المصغر"
+
+msgid "Indicator Widget Settings"
+msgstr "اعدادت شعار المؤشر المصغر"
+
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr ""
+
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+
+msgid "Display battery percentage as text"
+msgstr "اظهار نسبة البطارية كنص"
+
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr "اظهار نسبة البطارية بجانب ايقونة جهاز البلوتوث"
+
+msgid "Battery Level Indicator Type"
+msgstr "نوع مؤشر مستوى البطارية"
+
+msgid "Dots offer better visibility"
+msgstr ""
+
+msgid "Battery Bar Position"
+msgstr ""
+
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr ""
+
+msgid "Device Icon Size"
+msgstr "حجم ايقونة الجهاز"
+
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+
+msgid "Battery Indicator Color Scheme"
+msgstr ""
+
+msgid "Choose color scheme for level bar/dots"
+msgstr ""
+
+msgid "Circle Widget Settings"
+msgstr ""
+
+msgid "Circle Widget Color Scheme"
+msgstr ""
+
+msgid "Choose color scheme for battery circle widget"
+msgstr ""
+
+msgid "Battery Level Bar"
+msgstr ""
+
+msgid "Battery Level Dot"
+msgstr ""
+
+msgid "Below"
+msgstr ""
+
+msgid "Symbolic"
+msgstr ""
+
+msgid "Colored"
+msgstr ""
+
+msgid "Customized"
+msgstr ""
+
+msgid "Device"
+msgstr "الجهاز"
+
+msgid "No Bluetooth device paired!"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Read me"
+msgstr ""
+
+msgid "Report an Issue"
+msgstr ""
+
+msgid "Translations"
+msgstr ""
+
+msgid "View sources on Github"
+msgstr ""
+
+msgid "Legal"
+msgstr ""
+
+msgid "Weblate"
+msgstr "Weblate"
+
+msgid "Online Tutorials"
+msgstr ""
+
+msgid "Note!"
+msgstr ""
+
+msgid "Quick Menu Settings"
+msgstr ""
+
+msgid "Modify Bluetooth device menu"
+msgstr ""
+
+msgid "Add battery information and device controls to the menu"
+msgstr ""
+
+msgid "Enable popup submenu widget mode"
+msgstr ""
+
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+
+msgid "Show battery icon for Bluetooth devices"
+msgstr ""
+
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+
+msgid "Show Bluetooth device battery percentage"
+msgstr ""
+
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr ""
+
+msgid "Display battery level icon before text"
+msgstr ""
+
+msgid "Swaps position of battery level icon and percentage text"
+msgstr ""
+
+msgid "Sort By History"
+msgstr ""
+
+msgid "Sort devices by connection history"
+msgstr ""
+
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+
+msgid "Bluetooth System Indicator Settings"
+msgstr ""
+
+msgid "Bluetooth Connection Status Indicator"
+msgstr ""
+
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+
+msgid "Battery Indicator Settings"
+msgstr ""
+
+msgid "Choose Indicator mode"
+msgstr ""
+
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+
+msgid "Panel Button Mode"
+msgstr ""
+
+msgid "Panel button indicator mode."
+msgstr ""
+
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+
+msgid "Indicator Settings"
+msgstr ""
+
+msgid "Show Multiple Battery Indicators per Device"
+msgstr ""
+
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+
+msgid "Show Popup on Hover"
+msgstr ""
+
+msgid "Show Detailed Info on Hover"
+msgstr ""
+
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+
+msgid "Hover Activation Delay"
+msgstr ""
+
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+
+msgid "Tooltips"
+msgstr ""
+
+msgid "Enable tooltips"
+msgstr ""
+
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr ""
+
+msgid "Default Behaviour"
+msgstr ""
+
+msgid "Hide Always"
+msgstr ""
+
+msgid "Hide Conditionally"
+msgstr ""
+
+msgid "Off"
+msgstr "غير مفعّل"
+
+msgid "System Tray"
+msgstr ""
+
+msgid "Panel Button"
+msgstr ""
+
+msgid "BudsLink Companion"
+msgstr "رفيق BudsLink"
+
+msgid "Enable BudsLink integration"
+msgstr ""
+
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+
+msgid "Hide from Background Apps"
+msgstr ""
+
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr ""
+
+msgid "Installation Status"
+msgstr ""
+
+msgid "BudsLink Installation Status"
+msgstr ""
+
+msgid "BudsLink on Flathub"
+msgstr ""
+
+msgid "BudsLink Documentation"
+msgstr ""
+
+msgid "Experimental"
+msgstr ""
+
+msgid "Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Enable GATT Battery Service Reporting"
+msgstr ""
+
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+
+msgid "No compatible device paired!"
+msgstr ""

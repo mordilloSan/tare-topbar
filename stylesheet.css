@@ -1,0 +1,19 @@
+/*
+ * Tare Topbar.
+ *
+ * The build adds the stylesheet of the Bluetooth battery levels (src/bluetooth/stylesheet.css)
+ * below this one.
+ */
+
+/*
+ * The see-through bar. The colour is on the box that holds the bar, set from the settings
+ * (src/modules/TransparencyModule.js), so the bar itself has to be clear: on the desktop,
+ * where the theme makes it solid, and in the overview.
+ */
+#panel.tare-topbar-see-through,
+#panel.tare-topbar-see-through:overview {
+    background-color: transparent;
+    background-gradient-direction: none;
+    box-shadow: none;
+}
+
