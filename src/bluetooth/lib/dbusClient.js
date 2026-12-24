@@ -94,6 +94,15 @@ const Device = GObject.registerClass({
             console.log(e);
         }
     }
+
+    // Tare Topbar: neither the proxy nor the data handler is an actor, so the shell does not
+    // let go of them by itself. Without this, every device BudsLink ever announced stayed
+    // in memory and went on reading its state updates.
+    destroy() {
+        this._proxy?.disconnectObject(this);
+        this._proxy = null;
+        this.dataHandler?.disconnectObject(this);
+    }
 });
 
 export const DbusClient = GObject.registerClass({
@@ -111,6 +120,9 @@ export const DbusClient = GObject.registerClass({
     _init() {
         super._init();
         this._managerProxy = null;
+        // Tare Topbar: the devices are kept here so that they can be destroyed.
+        this._devices = new Map();
+        this._destroyed = false;
         this._watchId = 0;
         this._watchId = Gio.bus_watch_name(
             Gio.BusType.SESSION,
@@ -134,6 +146,10 @@ export const DbusClient = GObject.registerClass({
                 -1,
                 null
             );
+            // Tare Topbar: destroy() may have run while the call was on its way. The timer
+            // would then call a destroyed client every two minutes for good.
+            if (this._destroyed)
+                return;
             if (!this._heartbeatId) {
                 this._heartbeatId = GLib.timeout_add_seconds(
                     GLib.PRIORITY_DEFAULT,
@@ -213,6 +229,7 @@ export const DbusClient = GObject.registerClass({
                 if (signal === 'DeviceRemoved') {
                     const [path] = params.deepUnpack();
                     this.emit('device-removed', path);
+                    this._destroyDevice(path);
                 }
             }, this);
         } catch (e) {
@@ -226,6 +243,7 @@ export const DbusClient = GObject.registerClass({
             this._managerProxy = null;
         }
         this.emit('service-vanished');
+        this._destroyDevices();
     }
 
     async _syncDevices() {
@@ -248,10 +266,30 @@ export const DbusClient = GObject.registerClass({
     async _addDevice(path) {
         const device = new Device(path);
         await device.init();
+        // Tare Topbar: nobody is listening any more if destroy() ran meanwhile.
+        if (this._destroyed) {
+            device.destroy();
+            return;
+        }
+        this._destroyDevice(path);
+        this._devices.set(path, device);
         this.emit('device-added', path, device);
     }
 
+    _destroyDevice(path) {
+        this._devices.get(path)?.destroy();
+        this._devices.delete(path);
+    }
+
+    _destroyDevices() {
+        this._devices.forEach(device => device.destroy());
+        this._devices.clear();
+    }
+
     destroy() {
+        this._destroyed = true;
+        this._destroyDevices();
+
         if (this._heartbeatId) {
             GLib.source_remove(this._heartbeatId);
             this._heartbeatId = 0;

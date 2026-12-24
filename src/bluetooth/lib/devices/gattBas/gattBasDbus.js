@@ -120,6 +120,11 @@ export class GattBasDbus {
                         BLUEZ_BUS_NAME, path, BLUEZ_GATT_CHARACTERISTIC, null
                     );
 
+                    // Tare Topbar: destroy() may have run while the scan waited for BlueZ.
+                    // What is subscribed to from here on would never be let go of.
+                    if (this._destroyed)
+                        return;
+
                     const sigId =
                     proxy.connect('g-properties-changed', this._onPropertiesChanged.bind(this));
 
@@ -239,6 +244,7 @@ export class GattBasDbus {
 
     destroy() {
         this._log.info(`Destroying GattBasDevice for${this._devicePath}`);
+        this._destroyed = true;
         for (const info of Object.values(this._charInfo)) {
             if (info.sigId)
                 info.proxy.disconnect(info.sigId);

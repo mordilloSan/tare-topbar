@@ -638,6 +638,11 @@ export const BluetoothBatteryMeter = GObject.registerClass({
 
     _isBudsLinkInstalled() {
         const app = this._appSystem.lookup_app('io.github.maniacx.BudsLink.desktop');
+        // Tare Topbar: the device manager is made again only when BudsLink came or went.
+        // Upstream did it on every change of the list of installed apps, and the new manager
+        // knew nothing about the devices until something else asked for a sync.
+        if (this.isBudsLinkInstalled === !!app)
+            return;
         this.isBudsLinkInstalled = !!app;
         this._setEnhancedDeviceMode();
     }

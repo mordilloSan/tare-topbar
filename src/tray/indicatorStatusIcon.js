@@ -60,6 +60,13 @@ export function addIconToPanel(statusIcon) {
     Main.panel.addToStatusArea(indicatorId, statusIcon, 1,
         settings.get_string('tray-pos'));
 
+    // Tare Topbar: the handler below calls this function again. Without the check, each
+    // change of the position added one more handler for every handler there was, so the
+    // icon was put in the bar 1, 2, 4, 8... times.
+    if (statusIcon._trayPosConnected)
+        return;
+    statusIcon._trayPosConnected = true;
+
     Util.connectSmart(settings, 'changed::tray-pos', statusIcon, () =>
         addIconToPanel(statusIcon));
 }

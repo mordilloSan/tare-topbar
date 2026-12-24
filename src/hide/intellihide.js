@@ -153,6 +153,12 @@ export class Intellihide extends Signals.EventEmitter {
     }
 
     _windowCreated(display, metaWindow) {
+        // Tare Topbar: while intellihide is off, a new window gets no
+        // handlers. They ran on every move and resize of the window only to
+        // find that there was nothing to do. enable() adds them for every
+        // window there is.
+        if (!this._isEnabled)
+            return;
         this._addWindowSignals(metaWindow.get_compositor_private());
     }
 
