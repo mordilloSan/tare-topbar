@@ -14,6 +14,7 @@ export const OnHoverMenu = GObject.registerClass({
     _init(box, settings, gIcon, path, alias, widgetInfo, dataHandler) {
         super._init();
         this._box = box;
+        this._settings = settings;
         this._menu = new PopupMenu.PopupMenu(this._box, 0.0, St.Side.BOTTOM, 0);
         Main.uiGroup.add_child(this._menu.actor);
         this._menuManager = new PopupMenu.PopupMenuManager(this._box);
@@ -106,6 +107,11 @@ export const OnHoverMenu = GObject.registerClass({
 
         if (this._menuManager && this._menu)
             this._menuManager.removeMenu(this._menu);
+
+        // Tare Topbar: neither of these is an actor, so the shell does not let go of them
+        // when this object goes, and every hover menu ever made would stay in memory.
+        this._settings.disconnectObject(this);
+        this._menu.disconnectObject(this);
 
         if (this._menu.actor) {
             Main.uiGroup.remove_child(this._menu.actor);

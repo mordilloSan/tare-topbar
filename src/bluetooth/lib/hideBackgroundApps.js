@@ -9,7 +9,9 @@ export const HideBackgroundApps = GObject.registerClass({
     _init() {
         super._init();
 
-        this._idleTimerId = GLib.idle_add(GLib.PRIORITY_LOW, () => {
+        // Tare Topbar: a timer and not an idle source, which would keep one processor busy
+        // for as long as the wait lasts.
+        this._idleTimerId = GLib.timeout_add(GLib.PRIORITY_LOW, 100, () => {
             if (!Main.panel.statusArea.quickSettings._backgroundApps?.quickSettingsItems?.[0])
                 return GLib.SOURCE_CONTINUE;
 

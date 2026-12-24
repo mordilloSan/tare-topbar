@@ -9,3 +9,15 @@ Copied from https://github.com/maniacx/Bluetooth-Battery-Meter by `tools/vendor.
 
 The files in this folder are upstream's. Change them only to fix something that cannot wait
 for upstream, and say so here, because the next `tools/vendor.sh bluetooth` overwrites them.
+
+## Local changes
+
+Make these again after the next `tools/vendor.sh bluetooth`, unless upstream has them by then.
+Each one has a comment that starts with "Tare Topbar:" in the code.
+
+- `lib/widgets/onHoverMenu.js`: `destroy()` disconnects its handlers from the settings and from
+  the menu. Without that, every hover menu ever made stays in memory until the shell restarts,
+  and one is made each time a device connects, the screen unlocks or a setting changes.
+- `lib/bluetoothToggle.js` and `lib/hideBackgroundApps.js`: the wait for the Quick Settings
+  item is a 100 ms timer and not an idle source. The idle source kept one processor fully busy
+  until the item appeared, and for good on a shell where it never does.

@@ -30,7 +30,9 @@ export const BluetoothBatteryMeter = GObject.registerClass({
         this.extPath = extensionPath;
         this._extuuid = extuuid;
 
-        this._idleTimerId = GLib.idle_add(GLib.PRIORITY_LOW, () => {
+        // Tare Topbar: a timer and not an idle source, which would keep one processor busy
+        // for as long as the wait lasts.
+        this._idleTimerId = GLib.timeout_add(GLib.PRIORITY_LOW, 100, () => {
             if (!Main.panel.statusArea.quickSettings._bluetooth?.quickSettingsItems?.[0]
                     ?._box?.get_first_child()?.get_stage())
                 return GLib.SOURCE_CONTINUE;
