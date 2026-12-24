@@ -12,7 +12,9 @@ import {
 } from './PrefsWidgets.js';
 
 
-const BACKGROUND_KEYS = ['background-style', 'background-color', 'background-opacity', 'corner-radius'];
+const BACKGROUND_KEYS = [
+    'background-style', 'match-background', 'background-color', 'background-opacity', 'corner-radius',
+];
 const STYLES = () => [
     { name: _('Groups'), value: 'groups', hint: _('The bar is clear, with a background behind each group of items') },
     { name: _('Whole Bar'), value: 'bar', hint: _('The bar is tinted from edge to edge') },
@@ -40,8 +42,11 @@ export function buildAppearancePage(window, settings) {
     };
     onSettingChanged(settings, 'background-style', syncStyleHint);
     syncStyleHint();
-    addColorRow(backgroundGroup, settings, 'background-color', _('Colour'),
+    addSwitchRow(backgroundGroup, settings, 'match-background', _('Match What Is Behind'),
+        _('The background takes the main colour of the window or wallpaper behind it'));
+    const colorRow = addColorRow(backgroundGroup, settings, 'background-color', _('Colour'),
         _('Black suits most wallpapers'));
+    showWhen(colorRow, settings, ['match-background'], () => !settings.get_boolean('match-background'));
     addSliderRow(backgroundGroup, settings, 'background-opacity', _('Opacity'),
         _('0% shows only the wallpaper, 100% is a solid colour'), OPACITY_RANGE, fmt.percent);
     const radiusRow = addSliderRow(backgroundGroup, settings, 'corner-radius', _('Corner Radius'),

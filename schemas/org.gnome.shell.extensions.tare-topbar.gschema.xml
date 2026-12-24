@@ -53,6 +53,11 @@
       <summary>How solid the background is, in percent</summary>
       <description>0 shows only the wallpaper, 100 is a solid colour.</description>
     </key>
+    <key name="match-background" type="b">
+      <default>false</default>
+      <summary>Take the colour from what is behind the bar</summary>
+      <description>Each background takes the main colour of the window or wallpaper behind it, in place of the chosen colour. The opacity still applies. To find the colour, one row of pixels of the screen is read when windows move or change.</description>
+    </key>
     <key name="keep-look-in-overview" type="b">
       <default>true</default>
       <summary>Look the same in the overview</summary>

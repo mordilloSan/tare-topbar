@@ -27,7 +27,7 @@ It works on the top bar GNOME draws, which is on the primary monitor.
 
 | Part | What you get | Where it comes from |
 | --- | --- | --- |
-| **See-through bar** | The bar is clear, with a rounded background behind each group of items: left, centre and right. Or the whole bar is tinted. You choose the colour, the opacity and the corners. The bar looks the same in the overview, and can fill up while a window reaches it. | New code. The idea is <a href="https://github.com/esorio/transparent-topbar">Transparent Topbar</a>'s. |
+| **See-through bar** | The bar is clear, with a rounded background behind each group of items: left, centre and right. Or the whole bar is tinted. You choose the colour, the opacity and the corners, or let each background take the main colour of the window or wallpaper behind it. The bar looks the same in the overview, and can fill up while a window reaches it. | New code. The idea is <a href="https://github.com/esorio/transparent-topbar">Transparent Topbar</a>'s. |
 | **Hiding** | The bar slides away and comes back at the screen edge, in the overview or with a shortcut. It can stay until a window needs the space. | <a href="https://gitlab.gnome.org/tuxor1337/hidetopbar">Hide Top Bar</a> |
 | **Tray** | Tray icons of apps: AppIndicator, KStatusNotifierItem and legacy X11 icons. | <a href="https://github.com/ubuntu/gnome-shell-extension-appindicator">AppIndicator and KStatusNotifierItem Support</a> |
 | **Bluetooth** | Battery levels of headphones, mice and keyboards, in the bar and in Quick Settings. | <a href="https://github.com/maniacx/Bluetooth-Battery-Meter">Bluetooth Battery Meter</a> |

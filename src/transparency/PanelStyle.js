@@ -43,21 +43,109 @@ export function groupCss(hexColor, opacityPercent, cornerRadius) {
 }
 
 // How the bar should look now: null to leave the bar to the theme, or
-//   { bar, groups }: the CSS for the whole bar and for each group of items. Either can be
-//   null, which means nothing is drawn there and the wallpaper shows.
+//   { bar, groups, darkText }
+//   bar: the CSS for the whole bar, or null: nothing is drawn there and the wallpaper shows.
+//   groups: the CSS for the three groups of items (left, centre, right), or null.
+//   darkText: for each group, whether its text and icons must be dark to be read.
 //
-//   style 'groups': the bar is clear and each group of items (left, centre, right) has a pill.
+//   style 'groups': the bar is clear and each group of items has a pill.
 //   style 'bar': the whole bar is tinted.
 //   inOverview with keepLookInOverview off: the theme's overview bar.
 //   a window reaches the bar, with solidUnderWindows on: the whole bar at the "solid"
 //   opacity. In the overview the shell hides the windows, so none counts there.
+//   matchBehind: the colour is not the chosen one but the one read from the screen, in
+//   behind: { bar, groups: [left, centre, right] }, each '#rrggbb' or null when not read yet.
 export function panelLook({
     style, color, opacity, solidOpacity, cornerRadius,
     solidUnderWindows, keepLookInOverview, inOverview, windowReaches,
+    matchBehind = false, behind = null,
 }) {
     if (inOverview && !keepLookInOverview) return null;
-    if (solidUnderWindows && windowReaches && !inOverview)
-        return { bar: backgroundCss(color, solidOpacity), groups: null };
-    if (style === 'bar') return { bar: backgroundCss(color, opacity), groups: null };
-    return { bar: null, groups: groupCss(color, opacity, cornerRadius) };
+
+    const read = matchBehind ? behind : null;
+    const colorOf = found => found ?? color;
+    const darkOf = found => Boolean(found) && isLightColor(found);
+    const wholeBar = barOpacity => {
+        const found = read?.bar ?? null;
+        return {
+            bar: backgroundCss(colorOf(found), barOpacity),
+            groups: null,
+            darkText: GROUPS.map(() => darkOf(found)),
+        };
+    };
+
+    if (solidUnderWindows && windowReaches && !inOverview) return wholeBar(solidOpacity);
+    if (style === 'bar') return wholeBar(opacity);
+
+    const found = GROUPS.map(index => read?.groups?.[index] ?? null);
+    return {
+        bar: null,
+        groups: found.map(one => groupCss(colorOf(one), opacity, cornerRadius)),
+        darkText: found.map(darkOf),
+    };
+}
+
+// The three groups of items in the bar: left, centre, right.
+const GROUPS = [0, 1, 2];
+
+// The main colour of a picture, as '#rrggbb', or of its columns from "from" up to "to".
+// picture is { pixels, width, height, rowstride, channels }, as GdkPixbuf gives it.
+//
+// Colours that are almost the same (a gradient, the grain of a photo) count as one: they
+// are sorted into 16 steps of red, green and blue, and the fullest of those wins. What
+// comes back is the average of the colours in it, so a flat colour comes back exactly.
+const STEP_BITS = 4;
+const STEPS = 1 << STEP_BITS;
+
+export function dominantColor(picture, from = 0, to = picture.width) {
+    const { pixels, width, height, rowstride, channels } = picture;
+    const first = Math.max(0, Math.floor(from));
+    const last = Math.min(width, Math.ceil(to));
+    if (first >= last || height < 1) return null;
+
+    const counts = new Uint32Array(STEPS ** 3);
+    const sums = new Float64Array(STEPS ** 3 * 3);
+    const shift = 8 - STEP_BITS;
+    let best = 0;
+
+    for (let y = 0; y < height; y++) {
+        let offset = y * rowstride + first * channels;
+        for (let x = first; x < last; x++, offset += channels) {
+            const red = pixels[offset], green = pixels[offset + 1], blue = pixels[offset + 2];
+            const step = ((red >> shift) << (2 * STEP_BITS)) | ((green >> shift) << STEP_BITS) | (blue >> shift);
+            sums[step * 3] += red;
+            sums[step * 3 + 1] += green;
+            sums[step * 3 + 2] += blue;
+            if (++counts[step] > counts[best]) best = step;
+        }
+    }
+
+    const hex = sum => Math.round(sum / counts[best]).toString(16).padStart(2, '0');
+    return `#${hex(sums[best * 3])}${hex(sums[best * 3 + 1])}${hex(sums[best * 3 + 2])}`;
+}
+
+// White text is hard to read on a light background. How light a colour is to the eye is
+// its "relative luminance" (WCAG), from 0 for black to 1 for white. Above this, dark text
+// reads better; mid colours, such as GNOME's blue, keep white.
+const LIGHT_ABOVE = 0.3;
+
+export function isLightColor(hexColor) {
+    const match = HEX_COLOR.exec(hexColor ?? '');
+    if (!match) return false;
+    const [red, green, blue] = match.slice(1).map(part => {
+        const value = parseInt(part, 16) / 255;
+        return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+    });
+    return 0.2126 * red + 0.7152 * green + 0.0722 * blue > LIGHT_ABOVE;
+}
+
+// Which row of the screen to read the colours from. The bar's own colour must not be in
+// it, or the bar would end up matching itself.
+//   The bar clear and in its place: the row at its top edge. The groups' pills stop short
+//   of it (GROUP_MARGIN), so it shows exactly what is behind the bar.
+//   The whole bar filled, or the bar sliding in or out: the first row below where the bar
+//   rests, which the bar never covers.
+// barTop is where the bar rests, in screen pixels.
+export function sampleRow({ barTop, barHeight, barAtHome, barFilled }) {
+    return barAtHome && !barFilled ? barTop + 1 : barTop + barHeight + 1;
 }
