@@ -119,8 +119,8 @@ msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Нивои батерије Блутут уређаја. Аутори: maniacx и доприносиоци"
 
 # Machine translation, not reviewed.
-msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
-msgstr "Скривање траке. Аутори: Thomas Vogt, Mathieu Bidon и доприносиоци"
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "Скривање траке. Аутори: Thomas Vogt, Mathieu Lutfy и доприносиоци"
 
 # Machine translation, not reviewed.
 msgid "The idea of the see-through bar. By Enrico Sorio"

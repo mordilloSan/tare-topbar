@@ -672,8 +672,8 @@ msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Bluetooth のバッテリー残量。作者: maniacx と貢献者"
 
 # Machine translation, not reviewed.
-msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
-msgstr "バーの非表示。作者: Thomas Vogt、Mathieu Bidon と貢献者"
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "バーの非表示。作者: Thomas Vogt、Mathieu Lutfy と貢献者"
 
 # Machine translation, not reviewed.
 msgid "The idea of the see-through bar. By Enrico Sorio"

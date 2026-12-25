@@ -778,8 +778,8 @@ msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Bluetooth-Akkustände. Von maniacx und Mitwirkenden"
 
 # Machine translation, not reviewed.
-msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
-msgstr "Ausblenden der Leiste. Von Thomas Vogt, Mathieu Bidon und Mitwirkenden"
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "Ausblenden der Leiste. Von Thomas Vogt, Mathieu Lutfy und Mitwirkenden"
 
 # Machine translation, not reviewed.
 msgid "The idea of the see-through bar. By Enrico Sorio"

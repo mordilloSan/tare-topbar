@@ -598,8 +598,8 @@ msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Mức pin Bluetooth. Của maniacx và những người đóng góp"
 
 # Machine translation, not reviewed.
-msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
-msgstr "Ẩn thanh. Của Thomas Vogt, Mathieu Bidon và những người đóng góp"
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "Ẩn thanh. Của Thomas Vogt, Mathieu Lutfy và những người đóng góp"
 
 # Machine translation, not reviewed.
 msgid "The idea of the see-through bar. By Enrico Sorio"

@@ -38,7 +38,7 @@ const CREDITS = () => [
     },
     {
         title: 'Hide Top Bar',
-        subtitle: _('Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors'),
+        subtitle: _('Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors'),
         url: 'https://gitlab.gnome.org/tuxor1337/hidetopbar',
     },
     {

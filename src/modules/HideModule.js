@@ -2,7 +2,7 @@
 // Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
 //
 // Starts and stops hiding the bar. This does what extension.js does in Hide Top Bar
-// (GPL-3.0-or-later, Thomas Vogt and Mathieu Bidon), whose code is in src/hide as upstream
+// (GPL-3.0-or-later, Thomas Vogt and Mathieu Lutfy), whose code is in src/hide as upstream
 // wrote it.
 
 import { PanelVisibilityManager } from '../hide/panelVisibilityManager.js';

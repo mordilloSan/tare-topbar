@@ -12,17 +12,49 @@ AppIndicator and KStatusNotifierItem Support          src/tray
   Copyright (C) the authors listed in src/tray/AUTHORS.md, Jonas Kümmerlin first among them.
   GNU General Public License, version 2 or later (src/tray/LICENSE). Used here under
   version 3.
+  Its settings are in schemas/org.gnome.shell.extensions.tare-topbar.tray.gschema.xml.
 
 Bluetooth Battery Meter                               src/bluetooth
   https://github.com/maniacx/Bluetooth-Battery-Meter
   Copyright (C) maniacx and contributors.
   GNU General Public License, version 3 or later (src/bluetooth/LICENSE).
+  Its settings are in schemas/org.gnome.shell.extensions.tare-topbar.bluetooth.gschema.xml.
+  Its stylesheet, src/bluetooth/stylesheet.css, is also the lower part of the stylesheet.css
+  that the build makes; the upper part is Tare Topbar's own.
+
+  Two of its sources are credited in its files:
+
+  Battery Indicator Icon
+    https://github.com/Deminder/battery-indicator-icon
+    Copyright (C) 2023 Deminder. GNU General Public License, version 3 or later.
+    lib/widgets/circleBatteryIconWidget.js and lib/widgets/indicatorIconWidget.js credit its
+    src/modules/drawicon.js. A few lines of the drawing are the same; the rest is Bluetooth
+    Battery Meter's.
+
+  A script by Genteure
+    https://github.com/maniacx/Bluetooth-Battery-Meter/issues/21#issuecomment-2267584302
+    lib/devices/gattBas/gattBasDbus.js credits it for the way to read more than one battery
+    from a device. The script was posted without a licence. The file takes the same steps and
+    has the same names for some constants, but its code is written anew.
 
 Hide Top Bar                                          src/hide
   https://gitlab.gnome.org/tuxor1337/hidetopbar
-  Copyright (C) Thomas Vogt, Mathieu Bidon and contributors. desktopIconsIntegration.js is
-  Copyright (C) 2021 Sergio Costas.
+  Copyright 2020 Thomas Vogt, as its files say. Its README names Thomas Vogt (2013-2026),
+  Mathieu Lutfy (2012-2013) and Philip Witte (2012).
   GNU General Public License, version 3 or later (src/hide/COPYING.txt).
+  Its settings are in schemas/org.gnome.shell.extensions.tare-topbar.hide.gschema.xml.
+
+  Two of its files come from elsewhere:
+
+  Dash to Dock                                        src/hide/intellihide.js
+    https://github.com/micheleg/dash-to-dock
+    Copyright (C) Michele Gaio and contributors.
+    GNU General Public License, version 2 or later. Used here under version 3.
+    Hide Top Bar took the code with minor changes, which are under its own licence.
+
+  Desktop icons integration                           src/hide/desktopIconsIntegration.js
+    Copyright (C) 2021 Sergio Costas.
+    1-clause BSD license. The full text is at the top of the file.
 
 Transparent Topbar                                    src/modules/TransparencyModule.js
   https://github.com/esorio/transparent-topbar
@@ -37,5 +69,8 @@ Dhruva, by way of Tare Dock                           src/prefs
   ShortcutRow.js, AboutPage.js) and tests/lib/assert.js.
 
 Each folder under src/ that holds another project's files has an UPSTREAM.md that names the
-exact commit they were copied from. The translations in po/ are those projects' too, merged
-by tools/merge-translations.sh; the translators are named at the top of each file.
+exact commit they were copied from and lists what Tare Topbar changed. In the three schema
+files above, only the name, the path and the translation domain are changed.
+
+The translations in po/ are those projects' too, merged by tools/merge-translations.sh; the
+translators are named at the top of each file.
