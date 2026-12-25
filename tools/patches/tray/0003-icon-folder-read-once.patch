@@ -1,0 +1,19 @@
+- `appIndicator.js`: `_getIconData()` gives an item's icon theme its folder only when the
+  folder changed. Upstream compared a list with the folders in it, which never matches, so
+  the theme read the folder again for every icon it had not shown yet.
+
+diff --git a/src/tray/appIndicator.js b/src/tray/appIndicator.js
+--- a/src/tray/appIndicator.js
++++ b/src/tray/appIndicator.js
+@@ -1365,7 +1365,10 @@ class AppIndicatorsIconActor extends St.Icon {
+             } else {
+                 const currentSearchPath = this._iconTheme.get_search_path();
+ 
+-                if (!currentSearchPath.includes(newSearchPath))
++                // Tare Topbar: upstream looked for the list itself among the folders, which
++                // is never there, and so gave the theme its folders again, and made it read
++                // them again, for every icon it had not shown yet.
++                if (!currentSearchPath.includes(themePath))
+                     this._iconTheme.set_search_path(newSearchPath);
+             }
+ 

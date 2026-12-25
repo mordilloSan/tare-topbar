@@ -101,6 +101,16 @@ const GROUPS = [0, 1, 2];
 // comes back is the average of the colours in it, so a flat colour comes back exactly.
 const STEP_BITS = 4;
 const STEPS = 1 << STEP_BITS;
+const SHIFT = 8 - STEP_BITS;
+
+// How many pixels each step holds. The screen is read several times a second while a window
+// moves, and each reading asks for four colours, so this is made once, the first time a
+// colour is asked for, and used again every time after.
+let counts = null;
+
+function stepOf(red, green, blue) {
+    return ((red >> SHIFT) << (2 * STEP_BITS)) | ((green >> SHIFT) << STEP_BITS) | (blue >> SHIFT);
+}
 
 export function dominantColor(picture, from = 0, to = picture.width) {
     const { pixels, width, height, channels } = picture;
@@ -108,22 +118,29 @@ export function dominantColor(picture, from = 0, to = picture.width) {
     const last = Math.min(width, Math.ceil(to));
     if (first >= last || height < 1) return null;
 
-    const counts = new Uint32Array(STEPS ** 3);
-    const sums = new Float64Array(STEPS ** 3 * 3);
-    const shift = 8 - STEP_BITS;
-    let best = 0;
+    counts ??= new Uint32Array(STEPS ** 3);
+    counts.fill(0);
+    const start = first * channels;
+    const end = last * channels;
 
-    for (let x = first, offset = first * channels; x < last; x++, offset += channels) {
-        const red = pixels[offset], green = pixels[offset + 1], blue = pixels[offset + 2];
-        const step = ((red >> shift) << (2 * STEP_BITS)) | ((green >> shift) << STEP_BITS) | (blue >> shift);
-        sums[step * 3] += red;
-        sums[step * 3 + 1] += green;
-        sums[step * 3 + 2] += blue;
+    let best = 0;
+    for (let offset = start; offset < end; offset += channels) {
+        const step = stepOf(pixels[offset], pixels[offset + 1], pixels[offset + 2]);
         if (++counts[step] > counts[best]) best = step;
     }
 
+    // The pixels are gone over again to add up the colours of the fullest step. Adding up
+    // every step on the way would take a second, larger array.
+    let red = 0, green = 0, blue = 0;
+    for (let offset = start; offset < end; offset += channels) {
+        if (stepOf(pixels[offset], pixels[offset + 1], pixels[offset + 2]) !== best) continue;
+        red += pixels[offset];
+        green += pixels[offset + 1];
+        blue += pixels[offset + 2];
+    }
+
     const hex = sum => Math.round(sum / counts[best]).toString(16).padStart(2, '0');
-    return `#${hex(sums[best * 3])}${hex(sums[best * 3 + 1])}${hex(sums[best * 3 + 2])}`;
+    return `#${hex(red)}${hex(green)}${hex(blue)}`;
 }
 
 // White text is hard to read on a light background. How light a colour is to the eye is

@@ -197,6 +197,40 @@ test('dominantColor: columns outside the picture are left out, and no columns gi
     assertEqual(dominantColor(strip, 7, 9), null);
 });
 
+// The screen is read several times a second while a window moves, and each reading asks for
+// four colours. The space the pixels are counted in is made once and used again.
+test('dominantColor: after the first time, it makes no arrays to count in', () => {
+    const strip = picture([[GREY, GREY, WHITE, RED]]);
+    dominantColor(strip);
+
+    const kinds = ['Uint8Array', 'Uint16Array', 'Uint32Array', 'Float32Array', 'Float64Array'];
+    const real = kinds.map(kind => globalThis[kind]);
+    let made = 0;
+    kinds.forEach((kind, index) => {
+        globalThis[kind] = new Proxy(real[index], {
+            construct(target, args) {
+                made++;
+                return new target(...args);
+            },
+        });
+    });
+    try {
+        dominantColor(strip);
+        dominantColor(strip, 1, 3);
+    } finally {
+        kinds.forEach((kind, index) => {
+            globalThis[kind] = real[index];
+        });
+    }
+    assertEqual(made, 0);
+});
+
+test('dominantColor: what one picture held does not count in the next', () => {
+    assertEqual(dominantColor(picture([[WHITE, WHITE, WHITE, WHITE, WHITE]])), '#ffffff');
+    assertEqual(dominantColor(picture([[GREY, GREY, WHITE]])), '#222226');
+    assertEqual(dominantColor(picture([[RED, GREY, WHITE]]), 0, 1), '#e01b24');
+});
+
 test('isLightColor: light backgrounds need dark text, dark and mid ones keep white', () => {
     assertTrue(isLightColor('#ffffff'));
     assertTrue(isLightColor('#ebebed'));

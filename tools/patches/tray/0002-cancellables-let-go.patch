@@ -1,0 +1,48 @@
+- `appIndicator.js`: a cancellable made for one refresh of an item's properties, or for one
+  icon being loaded, lets go of the item's cancellable when it is done. Without that, each one
+  stayed in memory until the item left the tray: four for every change of an item's icon.
+
+diff --git a/src/tray/appIndicator.js b/src/tray/appIndicator.js
+--- a/src/tray/appIndicator.js
++++ b/src/tray/appIndicator.js
+@@ -313,6 +313,10 @@ class AppIndicatorProxy extends DBusProxy {
+                 this._cancellables.delete(cancellableName);
+                 throw e;
+             }
++        } finally {
++            // Tare Topbar: nothing waits on this cancellable any more, so it lets go of the
++            // item's. Without this, one for every refresh stayed until the item left the tray.
++            cancellable._disconnectFromParent();
+         }
+     }
+ 
+@@ -346,6 +350,10 @@ class AppIndicatorProxy extends DBusProxy {
+                 delete this._changedProperties[propertyName];
+                 throw e;
+             }
++        } finally {
++            // Tare Topbar: as in refreshAllProperties(). An item that changes its icon asks
++            // for four properties each time, and each one left its cancellable behind.
++            cancellable._disconnectFromParent();
+         }
+     }
+ 
+@@ -1171,6 +1179,9 @@ class AppIndicatorsIconActor extends St.Icon {
+                 iconScaling, cancellable);
+         } finally {
+             this._cleanupIconLoadingCancellable(iconType, loadingId);
++            // Tare Topbar: the icon is loaded, so its cancellable lets go of the icon's.
++            // Without this, one for every icon loaded stayed until the item left the tray.
++            cancellable._disconnectFromParent();
+         }
+         if (gicon)
+             gicon = this._iconCache.add(id, gicon);
+@@ -1430,6 +1441,8 @@ class AppIndicatorsIconActor extends St.Icon {
+             throw e;
+         } finally {
+             this._cleanupIconLoadingCancellable(iconType, id);
++            // Tare Topbar: as in _cacheOrCreateIconByName().
++            cancellable._disconnectFromParent();
+         }
+     }
+ 

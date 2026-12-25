@@ -162,6 +162,10 @@ To fix something in upstream's code, change it in `src/`, mark the change with a
 
 `tools/merge-translations.sh` merges the three projects' translations into `po/`. Text that only Tare Topbar has is translated there too. Those translations were made by a machine and carry the comment `Machine translation, not reviewed.`: when you correct one, remove its comment.
 
+## Use of AI
+
+AI tools are used to develop Tare Topbar. They help write its code, tests and documentation, and they made the translations of the text that only Tare Topbar has. Those translations carry the comment `Machine translation, not reviewed.` in `po/` until a person corrects them.
+
 ## Credits
 
 Tare Topbar joins the work of these projects. Their authors keep the copyright of their work; none of them supports Tare Topbar, so report its problems here.

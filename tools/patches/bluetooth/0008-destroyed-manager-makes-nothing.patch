@@ -1,0 +1,29 @@
+- `lib/enhancedDeviceSupportManager.js`: a manager that is being destroyed makes no new
+  devices. `destroy()` syncs the toggle for each device it destroys, and the sync gave a
+  device that was still connected a new GATT device or a new BudsLink client, which nothing
+  destroyed: one more each time a setting of those devices changed.
+
+diff --git a/src/bluetooth/lib/enhancedDeviceSupportManager.js b/src/bluetooth/lib/enhancedDeviceSupportManager.js
+--- a/src/bluetooth/lib/enhancedDeviceSupportManager.js
++++ b/src/bluetooth/lib/enhancedDeviceSupportManager.js
+@@ -112,6 +112,12 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
+     }
+ 
+     updateEnhancedDevicesInstance() {
++        // Tare Topbar: destroy() destroys each device and syncs the toggle, and the sync ends
++        // here. Without this, a device that is still connected got a new GATT device or a new
++        // BudsLink client in place of the one just destroyed, which nothing destroyed again.
++        if (this._destroyed)
++            return;
++
+         for (const [path, deviceProps] of this._deviceMap.entries()) {
+             if (deviceProps.type && deviceProps.connected && !deviceProps.enhancedDevice) {
+                 if (deviceProps.type === DeviceTypeBudsLink ||
+@@ -229,6 +235,7 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
+     }
+ 
+     destroy() {
++        this._destroyed = true;
+         this._destroyDbusClient();
+ 
+         const paths = Array.from(this._deviceMap.keys());

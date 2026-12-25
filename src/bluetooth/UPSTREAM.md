@@ -40,3 +40,7 @@ starts with "Tare Topbar:".
   heartbeat timer on a client that was destroyed while the call was on its way.
 - `lib/bluetoothToggle.js`: `_isBudsLinkInstalled()` makes the device manager again only when
   BudsLink was installed or removed, and not on every change of the list of installed apps.
+- `lib/enhancedDeviceSupportManager.js`: a manager that is being destroyed makes no new
+  devices. `destroy()` syncs the toggle for each device it destroys, and the sync gave a
+  device that was still connected a new GATT device or a new BudsLink client, which nothing
+  destroyed: one more each time a setting of those devices changed.
