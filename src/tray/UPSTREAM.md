@@ -19,3 +19,9 @@ starts with "Tare Topbar:".
 - `indicatorStatusIcon.js`: `addIconToPanel()` connects its handler for the position setting
   once for each icon. The handler calls the function again, so each change of the position
   doubled the handlers, and the icon was put in the bar 1, 2, 4, 8... times.
+- `appIndicator.js`: a cancellable made for one refresh of an item's properties, or for one
+  icon being loaded, lets go of the item's cancellable when it is done. Without that, each one
+  stayed in memory until the item left the tray: four for every change of an item's icon.
+- `appIndicator.js`: `_getIconData()` gives an item's icon theme its folder only when the
+  folder changed. Upstream compared a list with the folders in it, which never matches, so
+  the theme read the folder again for every icon it had not shown yet.

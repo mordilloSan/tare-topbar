@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # The fixes Tare Topbar keeps for the Bluetooth part (tools/patches/bluetooth): nothing made
-# for a device stays in memory once it is destroyed, the wait at start-up does not keep a
-# processor busy, and BlueZ is asked about devices without waiting for it.
+# for a device stays in memory once it is destroyed, a device manager that is destroyed makes
+# nothing new, the wait at start-up does not keep a processor busy, and BlueZ is asked about
+# devices without waiting for it.
 #
 # Needs a shell built with Bluetooth. It reads the properties of the devices paired on this
 # machine and connects to none; BudsLink is a stand-in on this session's own bus.
@@ -32,11 +33,14 @@ expect "Bluetooth part started" "$(shell_eval "Boolean($METER._bluetoothToggle)"
 in_shell hover-menus.js
 in_shell gatt-devices.js
 in_shell gatt-scan.js
+in_shell manager-destroy.js
 sleep 3
 expect "hover menus" "$(shell_eval 'global._hoverDone')" '"made and destroyed 20"'
 expect "GATT devices" "$(shell_eval 'global._gattDone')" '"made and destroyed 10, D-Bus helpers not shut down: 0"'
 expect "GATT scan destroyed while it waited for BlueZ" "$(shell_eval 'global._gattScan')" \
 	'"{\"handlersLeftAfterDestroyDuringScan\":0,\"notificationsStartedAfterDestroy\":0,\"subscribedWhenLeftAlone\":1,\"handlersLeftAfterNormalDestroy\":0}"'
+expect "device manager destroyed with devices connected" "$(shell_eval 'global._managerDestroy')" \
+	'"{\"madeWhileAlive\":true,\"devicesMadeWhileDestroyed\":0,\"clientMadeWhileDestroyed\":false}"'
 
 gjs -m "$HERE/helpers/budslink-service.js" "$REPO" &
 budslink=$!

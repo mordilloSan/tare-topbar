@@ -313,6 +313,10 @@ class AppIndicatorProxy extends DBusProxy {
                 this._cancellables.delete(cancellableName);
                 throw e;
             }
+        } finally {
+            // Tare Topbar: nothing waits on this cancellable any more, so it lets go of the
+            // item's. Without this, one for every refresh stayed until the item left the tray.
+            cancellable._disconnectFromParent();
         }
     }
 
@@ -346,6 +350,10 @@ class AppIndicatorProxy extends DBusProxy {
                 delete this._changedProperties[propertyName];
                 throw e;
             }
+        } finally {
+            // Tare Topbar: as in refreshAllProperties(). An item that changes its icon asks
+            // for four properties each time, and each one left its cancellable behind.
+            cancellable._disconnectFromParent();
         }
     }
 
@@ -1171,6 +1179,9 @@ class AppIndicatorsIconActor extends St.Icon {
                 iconScaling, cancellable);
         } finally {
             this._cleanupIconLoadingCancellable(iconType, loadingId);
+            // Tare Topbar: the icon is loaded, so its cancellable lets go of the icon's.
+            // Without this, one for every icon loaded stayed until the item left the tray.
+            cancellable._disconnectFromParent();
         }
         if (gicon)
             gicon = this._iconCache.add(id, gicon);
@@ -1354,7 +1365,10 @@ class AppIndicatorsIconActor extends St.Icon {
             } else {
                 const currentSearchPath = this._iconTheme.get_search_path();
 
-                if (!currentSearchPath.includes(newSearchPath))
+                // Tare Topbar: upstream looked for the list itself among the folders, which
+                // is never there, and so gave the theme its folders again, and made it read
+                // them again, for every icon it had not shown yet.
+                if (!currentSearchPath.includes(themePath))
                     this._iconTheme.set_search_path(newSearchPath);
             }
 
@@ -1430,6 +1444,8 @@ class AppIndicatorsIconActor extends St.Icon {
             throw e;
         } finally {
             this._cleanupIconLoadingCancellable(iconType, id);
+            // Tare Topbar: as in _cacheOrCreateIconByName().
+            cancellable._disconnectFromParent();
         }
     }
 
