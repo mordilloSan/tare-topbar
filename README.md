@@ -19,6 +19,10 @@ Four top-bar extensions joined into one, with one settings window.</p>
 
 </div>
 
+> **Tare Topbar is unofficial and is maintained on its own.** The authors of the extensions it joins did not make it and do not support it. Please report problems with it <a href="https://github.com/mordilloSan/tare-topbar/issues">here</a>, not to them.
+>
+> Tare Topbar was developed with the help of generative AI. See <a href="#use-of-ai">Use of AI</a>.
+
 Tare Topbar makes the GNOME top bar see-through, hides it when it is in the way, shows the tray icons of your apps and tells you how much battery your Bluetooth devices have left. Each of the four is a part you can switch off.
 
 It works on the top bar GNOME draws, which is on the primary monitor.
@@ -44,9 +48,30 @@ Settings are not carried over from those extensions. Tare Topbar keeps its own, 
 
 Tare Dock in Panel mode takes the top bar's contents into the dock, tray icons included. Tare Topbar's tray is what puts them there, so it replaces AppIndicator for the dock too.
 
+## How it differs from the extensions it joins
+
+The see-through bar is new code. The other three parts are the code of their projects, copied into `src/hide`, `src/tray` and `src/bluetooth` as their authors wrote it. The `UPSTREAM.md` in each of those folders names the commit the code was copied from.
+
+Tare Topbar adds two things to that code:
+
+- **One extension:** the four parts share one extension ID and one settings window, and keep their settings under one path. Each part starts and stops by itself, and waits while the extension it replaces is on.
+- **Fixes:** where the copied code kept memory it no longer needed, or did work for nothing, Tare Topbar fixes it. Each fix is a patch in `tools/patches/`, and "Local changes" in the folder's `UPSTREAM.md` says what it is for.
+
+Two kinds of test check a change. The unit tests (`make test`) check the code that needs no desktop. The scenarios (`make try`) run the extension in a GNOME Shell of its own and check what it does there, the fixes to the copied code included.
+
 ## Installation
 
 Tare Topbar needs GNOME Shell 46 or newer.
+
+### Before you install
+
+Please read and understand what Tare Topbar changes before you install it. Its code was written with generative AI and has been tested on few machines. It runs inside GNOME Shell, the program that draws your desktop, so a fault in it can disturb your whole session.
+
+The <a href="https://github.com/mordilloSan/tare-topbar/commits/main">commits</a> say what each change does and why. If the desktop misbehaves after you turn Tare Topbar on, turn it off from a terminal:
+
+```bash
+gnome-extensions disable tare-topbar@tare-os
+```
 
 ### From the source code
 
@@ -91,6 +116,39 @@ journalctl -f -o cat /usr/bin/gnome-shell
 
 </details>
 <br>
+
+## Reporting problems
+
+Please report problems with Tare Topbar, and ask about it, in its <a href="https://github.com/mordilloSan/tare-topbar/issues">issue tracker</a>. Please don't take them to the projects under <a href="#credits">Credits</a>: their authors have nothing to do with Tare Topbar.
+
+Say which GNOME Shell you have (`gnome-shell --version`), which part the problem is in and which other extensions are on. The shell's log helps. Run this after the problem happened:
+
+```bash
+journalctl -b -o cat /usr/bin/gnome-shell
+```
+
+### Security problems
+
+Please don't report a security problem in a public issue. Use GitHub's <a href="https://github.com/mordilloSan/tare-topbar/security/advisories/new">private vulnerability reporting</a>, so that only the maintainer sees the report until a fixed release is out. <a href="SECURITY.md">SECURITY.md</a> says what to put in it.
+
+## Memory
+
+Tare Topbar runs inside GNOME Shell, so the memory it uses is part of the shell's. This is what turning it on added, in three runs each:
+
+| | JavaScript memory | Private memory |
+| --- | --- | --- |
+| GNOME Shell with no extensions | 9.2 MB | 117 MB |
+| Tare Topbar adds | 0.8 MB | 0.7 to 1.2 MB |
+| Tare Topbar and <a href="https://github.com/tare-OS/tare-dock">Tare Dock</a> together add | 3.1 to 3.2 MB | 6.7 to 8.3 MB |
+
+Most of Tare Topbar's share is its code, which the shell loads whether a part is on or off. Tray icons, Bluetooth devices and open windows add to it.
+
+Two things keep it small:
+
+- A part that is turned off lets go of everything it made. Each part was turned off and on 25 times, and the shell's JavaScript memory was within 0.03 MB of what it was before.
+- The fixes to the copied code (see <a href="#how-it-differs-from-the-extensions-it-joins">How it differs</a>) remove what grew with use. One example: a tray icon that changed often left four small objects behind for each change, until its app quit.
+
+How it was measured: on 2026-12-25, at commit `188507b`, with GNOME Shell 51.0 and GJS 1.90.1, in a headless session of 1280 by 720 with the settings of a fresh install, the earbud connections (BudsLink) off, one Bluetooth mouse connected, no tray icons and no windows. JavaScript memory is what GJS reports for the shell (`System.dumpMemoryInfo`: its heap and what it allocated for it); private memory is `Private_Clean` plus `Private_Dirty` in `/proc/PID/smaps_rollup`. Both were read after a garbage collection, before the extension was turned on and 20 seconds after. Pictures kept on the graphics card are not counted.
 
 ## Development
 
@@ -165,6 +223,12 @@ To fix something in upstream's code, change it in `src/`, mark the change with a
 ## Use of AI
 
 AI tools are used to develop Tare Topbar. They help write its code, tests and documentation, and they made the translations of the text that only Tare Topbar has. Those translations carry the comment `Machine translation, not reviewed.` in `po/` until a person corrects them.
+
+Some projects do not accept work made with AI. So please don't take Tare Topbar's code, its fixes or its analysis to the projects under <a href="#credits">Credits</a> as they are. If something here is useful to one of them, check it yourself and write it up in your own words.
+
+## Maintainers
+
+Tare Topbar is maintained by <a href="https://github.com/mordilloSan">@mordilloSan</a>. The authors of the projects under <a href="#credits">Credits</a> are not involved in it.
 
 ## Credits
 
