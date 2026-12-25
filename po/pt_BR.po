@@ -1,0 +1,1117 @@
+# Brazilian Portuguese translation for AppIndicatorExtension.
+# Traduções em português brasileiro para o pacote AppIndicatorExtension.
+# Copyright (C) 2019 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Rafael Fontenelle <rafaelff@gnome.org>, 2019.
+# Cristiano Fraga G. Nunes <cfgnunes@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-05-06 21:44+0200\n"
+"PO-Revision-Date: 2026-09-25 18:05-0300\n"
+"Last-Translator: Cristiano Fraga G. Nunes <cfgnunes@gmail.com>\n"
+"Language-Team: Brazilian Portuguese <gnome-pt_br-list@gnome.org>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.6\n"
+
+msgid "General"
+msgstr "Geral"
+
+msgid "Enable Legacy Tray Icons support"
+msgstr "Ativar suporte a ícones de bandeja legados"
+
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Adiciona ícones de bandeja legados do X11 à área do painel"
+
+msgid "Compact Mode"
+msgstr "Modo compacto"
+
+msgid "Puts tray indicators closer together"
+msgstr "Aproxima os indicadores da bandeja"
+
+msgid "Reduces the Spacing Between Indicators"
+msgstr "Reduz o espaçamento entre os indicadores"
+
+msgid "Opacity"
+msgstr "Opacidade"
+
+msgid "Desaturation"
+msgstr "Dessaturação"
+
+msgid "Brightness"
+msgstr "Brilho"
+
+msgid "Contrast"
+msgstr "Contraste"
+
+msgid "Icon Size"
+msgstr "Tamanho do ícone"
+
+msgid "Center"
+msgstr "Centro"
+
+msgid "Left"
+msgstr "Esquerda"
+
+msgid "Right"
+msgstr "Direita"
+
+msgid "Tray Horizontal Alignment"
+msgstr "Alinhamento horizontal da bandeja"
+
+msgid "Custom Icons"
+msgstr "Ícones personalizados"
+
+msgid "Indicator ID"
+msgstr "ID do indicador"
+
+msgid "Icon Name"
+msgstr "Nome do ícone"
+
+msgid "Attention Icon Name"
+msgstr "Nome do ícone de atenção"
+
+msgid "Enable legacy tray icons support"
+msgstr "Ativar suporte a ícones de bandeja legados"
+
+msgid "Saturation"
+msgstr "Saturação"
+
+msgid "Icon size"
+msgstr "Tamanho do ícone"
+
+msgid "Icon size in pixel"
+msgstr "Tamanho do ícone em pixels"
+
+msgid "Icon spacing"
+msgstr "Espaçamento do ícone"
+
+msgid "Icon spacing within the tray"
+msgstr "Espaçamento do ícone na bandeja"
+
+msgid "Position in tray"
+msgstr "Posição na bandeja"
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr "Define onde a bandeja de ícones deve aparecer na bandeja do GNOME"
+
+msgid "Order in tray"
+msgstr "Ordem na bandeja"
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr "Define onde a bandeja de ícones deve aparecer entre as outras bandejas"
+
+msgid "Custom icons"
+msgstr "Ícones personalizados"
+
+msgid "Replace any icons with custom icons from themes"
+msgstr "Substitui ícones por ícones personalizados dos temas"
+
+msgid "Bluetooth Battery Meter"
+msgstr "Medidor de Bateria Bluetooth"
+
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d conectado"
+msgstr[1] "%d Conectados"
+
+msgid "Expand submenu"
+msgstr "Expandir submenu"
+
+msgid "Disconnect"
+msgstr "Desconectar"
+
+msgid "Connect"
+msgstr "Conectar"
+
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "Desconectar %s"
+
+#, javascript-format
+msgid "Connect to %s"
+msgstr "Conectar a %s"
+
+msgid "Pin to panel"
+msgstr "Fixar ao painel"
+
+msgid "Device settings"
+msgstr "Configurações do dispositivo"
+
+msgid "Collapse submenu"
+msgstr "Recolher submenu"
+
+msgid "Battery Status:"
+msgstr "Estado da Bateria:"
+
+msgid "Reported"
+msgstr "Reportado"
+
+msgid "Not Available"
+msgstr "Não Disponível"
+
+msgid "Reported from Battery Service (BAS)"
+msgstr ""
+
+msgid "Reported from BudsLink app"
+msgstr ""
+
+msgid "Icon"
+msgstr "Ícone"
+
+msgid "Select Icon"
+msgstr "Selecionar Ícone"
+
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Selecione o ícone usado para o indicador e menu rápido"
+
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+
+msgid "Icon can be configured in the BudsLink app"
+msgstr ""
+
+msgid "Open the BudsLink app to change the icon"
+msgstr "Abrir o BudsLink para trocar o ícone"
+
+msgid "Quick Menu"
+msgstr "Menu Rápido"
+
+msgid "Display Battery Level"
+msgstr "Exibir o Nível da Bateria"
+
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Exibir o nível da bateria no painel no menu rápido do Bluetooth"
+
+msgid "Indicator"
+msgstr "Indicador"
+
+msgid "Configure Indicator"
+msgstr "Configurar Indicador"
+
+msgid "Choose how the indicator should behave"
+msgstr "Escolha o comportamento do indicador"
+
+msgid "Do not show Icon"
+msgstr "Não exibir o ícone"
+
+msgid "Show Icon without Battery level"
+msgstr "Exibir o ícone sem o nível da Bateria"
+
+msgid "Show Icon with Battery Level"
+msgstr "Exibir o ícone com o nível da Bateria"
+
+msgid "Hide Icon"
+msgstr "Esconder o ícone"
+
+msgid "Show Icon"
+msgstr "Exibir ícone"
+
+msgid "Configure device."
+msgstr "Configurar dispositivo."
+
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Deletar informação do dispositivo: O botão estará disponível após "
+"desemparelhar o dispositivo"
+
+msgid "(Removed)"
+msgstr "(Removido)"
+
+msgid "(Paired)"
+msgstr "(Pareado)"
+
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+"Instale o BudsLink do Flathub para monitorar novéis de bateria de múltiplos "
+"dispositivos e acessar controles avançados como controlador de ruído, "
+"equalizador, e gestões quando suportado pelo dispositivo"
+
+msgid "Currently supported earbuds and headbands are:"
+msgstr "Os fones de ouvidos e headphones compatíveis no momento são:"
+
+msgid "AirPods"
+msgstr "AirPods"
+
+msgid "Beats"
+msgstr "Beats"
+
+msgid "Sony"
+msgstr "Sony"
+
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+msgid "Bose"
+msgstr "Bose"
+
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+msgid "Installed"
+msgstr ""
+
+msgid "Update Extension"
+msgstr "Atualizar Extensão"
+
+msgid "Update BudsLink"
+msgstr "Atualizar o BudsLink"
+
+msgid "Not Installed"
+msgstr "Não instalado"
+
+msgid "Refresh"
+msgstr "Recarregar"
+
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Definir cor para %d – %d%%"
+
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Definir cor para o nível da bateria na faixa de %d – %d%%"
+
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"Certos dispositivos não informam o nível da bateria até que as funções "
+"experimentais Bluez sejam ativadas. Verifique <a href=\"%s\">Leia-me</a> "
+"para mais detalhes."
+
+msgid "Alias"
+msgstr "Alias"
+
+msgid "Device Alias"
+msgstr "Alias do dispositivo"
+
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr ""
+"Excluir informações do dispositivo: O botão fica disponível após a remoção "
+"do dispositivo upower"
+
+msgid "(Offline)"
+msgstr "(Offline)"
+
+msgid "(Online)"
+msgstr "(Online)"
+
+msgid "GNU General Public License, version 3 or later"
+msgstr "Licença Pública Geral GNU, versão 3 ou posterior"
+
+#, javascript-format
+msgid "© %s %s"
+msgstr "© %s %s"
+
+#, javascript-format
+msgid ""
+"This application comes with absolutely no warranty. See the <a "
+"href=\"%s\">%s</a> for details."
+msgstr ""
+"Este aplicativo vem sem absolutamente nenhuma garantia. Consulte a <a "
+"href=\"%s\">%s</a> para mais detalhes."
+
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Indicador Único, Botão do Painel, Menu Rápido, Arte do Álbum"
+
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Múltiplos Indicadores, Widgets Circulares de Bateria"
+
+msgid "Icon "
+msgstr "Ícone "
+
+msgid "Battery 1 Icon"
+msgstr "Ícone da bateria 1"
+
+msgid "Battery 2 Icon"
+msgstr "Ícone da bateria 2"
+
+msgid "Battery 3 Icon"
+msgstr "Ícone da bateria 3"
+
+msgid "Battery Service (BAS)"
+msgstr "Serviço de Bateria (BAS)"
+
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "O botão fica disponível após desativar o modo %s"
+
+msgid "UPower"
+msgstr "UPower"
+
+msgid "Enable UPower Devices"
+msgstr "Habilitar Dispositivos UPower"
+
+msgid "Enable indicator for UPower devices"
+msgstr "Habilitar indicador para dispositivos UPower"
+
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Certos dispositivos UPower, como mouse sem fio 2.4GHz, teclado etc., podem "
+"relatar níveis de bateria se suportados pelo kernel ou por drivers de "
+"terceiros. Ative esta opção para exibir o status da bateria deles na bandeja "
+"do sistema."
+
+msgid "Configuration by Device"
+msgstr "Configurações por Dispositivo"
+
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+"Aviso: Configurações gerais anulam configurações específicas do dispositivo"
+
+msgid "No compatible device found!"
+msgstr "Nenhum dispositivo compatível encontrado!"
+
+msgid "Battery Widget Settings"
+msgstr "Configurações do Widget de Bateria"
+
+msgid "Indicator Widget Settings"
+msgstr "Configurações do Widget Indicador"
+
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+"Configurações do Widget de Indicador de Bateria disponíveis apenas para o "
+"modo Bandeja do Sistema ou modo Botão do Painel com múltiplos indicadores"
+
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr "Mostrar apenas ícone (Ocultar Barra/Pontos)"
+
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+"Oculta o indicador de nível de bateria no ícone. Combine com porcentagem de "
+"texto para informações da bateria"
+
+msgid "Display battery percentage as text"
+msgstr "Exibir a porcentagem da bateria como texto"
+
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr ""
+"Exibir a porcentagem da bateria ao lado do ícone do dispositivo Bluetooth"
+
+msgid "Battery Level Indicator Type"
+msgstr "Tipo do Indicador de Nível de Bateria"
+
+msgid "Dots offer better visibility"
+msgstr "Pontos oferecem uma melhor visibilidade"
+
+msgid "Battery Bar Position"
+msgstr "Posição da Barra de Bateria"
+
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr ""
+"Escolha onde exibir a barra de bateria em relação ao ícone do dispositivo"
+
+msgid "Device Icon Size"
+msgstr "Tamanho do Ícone do Dispositivo"
+
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+"Ajuste o tamanho do ícone do dispositivo exibido acima do indicador de nível "
+"de bateria"
+
+msgid "Battery Indicator Color Scheme"
+msgstr "Esquema de Cores do Indicador de Bateria"
+
+msgid "Choose color scheme for level bar/dots"
+msgstr "Escolha o esquema de cores para a barra de nível/pontos"
+
+msgid "Circle Widget Settings"
+msgstr "Configurações do Widget Circular"
+
+msgid "Circle Widget Color Scheme"
+msgstr "Esquema de cores do Widget Circular"
+
+msgid "Choose color scheme for battery circle widget"
+msgstr "Escolha o esquema de cores para o widget de bateria"
+
+msgid "Battery Level Bar"
+msgstr "Barra de Nível da Bateria"
+
+msgid "Battery Level Dot"
+msgstr "Ponto do Nível de Bateria"
+
+msgid "Below"
+msgstr "Abaixo"
+
+msgid "Symbolic"
+msgstr "Simbólico"
+
+msgid "Colored"
+msgstr "Colorido"
+
+msgid "Customized"
+msgstr "Personalizado"
+
+msgid "Device"
+msgstr "Dispositivo"
+
+msgid "No Bluetooth device paired!"
+msgstr "Nenhum dispositivo Bluetooth pareado!"
+
+msgid "About"
+msgstr "Sobre"
+
+msgid "Read me"
+msgstr "Leia-me"
+
+msgid "Report an Issue"
+msgstr "Reportar um problema"
+
+msgid "Translations"
+msgstr "Traduções"
+
+msgid "View sources on Github"
+msgstr "Ver código-fonte"
+
+msgid "Legal"
+msgstr "Aviso legal"
+
+msgid "Weblate"
+msgstr "Weblate"
+
+msgid "Online Tutorials"
+msgstr "Tutoriais Online"
+
+msgid "Note!"
+msgstr "Observação!"
+
+msgid "Quick Menu Settings"
+msgstr "Configurações do Menu Rápido"
+
+msgid "Modify Bluetooth device menu"
+msgstr ""
+
+msgid "Add battery information and device controls to the menu"
+msgstr "Adicionar informações de bateria e controles do dispositivo no menu"
+
+msgid "Enable popup submenu widget mode"
+msgstr "Habilitar modo widget de submenu pop-up"
+
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Adiciona um submenu que exibe os níveis de bateria e outros controles (ANC) "
+"se disponíveis"
+
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Exibir o ícone da bateria para dispositivos Bluetooth"
+
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+"Exibir um ícone no menu pop-up para o npivel de bateria de Dispositivos "
+"Bluetooth"
+
+msgid "Show Bluetooth device battery percentage"
+msgstr "Mostrar porcentagem de bateria do dispositivo Bluetooth"
+
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr ""
+"Exibe a porcentagem do nível da bateria do dispositivo Bluetooth em texto"
+
+msgid "Display battery level icon before text"
+msgstr "Exibir ícone de nível de bateria antes do texto"
+
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Troca a posição do ícone do nível da bateria e do texto percentual"
+
+msgid "Sort By History"
+msgstr "Ordenar Pelo Histórico"
+
+msgid "Sort devices by connection history"
+msgstr "Ordenar dispositivos pelo histórico de conexão"
+
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Habilita a ordem pelo histórico de conexão, ou desabilita a ordem pelo "
+"estado de conexão e nome"
+
+msgid "Bluetooth System Indicator Settings"
+msgstr "Configurações do Indicador do Sistema Bluetooth"
+
+msgid "Bluetooth Connection Status Indicator"
+msgstr "Indicador do Estado da Conexão Bluetooth"
+
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+"Ocultar condicionalmente: Exibir apenas quando nenhum outro indicador "
+"Bluetooth estiver presente"
+
+msgid "Battery Indicator Settings"
+msgstr "Configurações do Indicador de Bateria"
+
+msgid "Choose Indicator mode"
+msgstr "Escolha o modo do Indicador"
+
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+"Desligado: Sem indicador de bateria.\n"
+"Indicador do Sistema: Ícone de bateria na barra superior.\n"
+"Botão do Painel: Ícone de bateria com menu."
+
+msgid "Panel Button Mode"
+msgstr "Modo Botão no Painel"
+
+msgid "Panel button indicator mode."
+msgstr "Modo do indicador do botão do painel."
+
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+"Ligado: Mostrar um dispositivo selecionado. Desligado: Mostrar todos os "
+"dispositivos"
+
+msgid "Indicator Settings"
+msgstr "Configurações do indicador"
+
+msgid "Show Multiple Battery Indicators per Device"
+msgstr "Mostrar Múltiplos Indicadores de Bateria por Dispositivo"
+
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+"Para dispositivos com múltiplas baterias, quando ativada, mostra um "
+"indicador separado para cada bateria. Quando desativada, mostra um único "
+"indicador representando o nível mais crítico (mais baixo) da bateria do "
+"dispositivo."
+
+msgid "Show Popup on Hover"
+msgstr "Mostrar Pop-up ao Passar o Mouse"
+
+msgid "Show Detailed Info on Hover"
+msgstr "Mostrar Informações Detalhadas ao Passar o Mouse"
+
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"Exibe um pop-up com informações e controles da bateria quando o ponteiro do "
+"mouse paira sobre o indicador por um período de tempo personalizado"
+
+msgid "Hover Activation Delay"
+msgstr "Atraso de Ativação ao Passar o Mouse"
+
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+"Especifique o número de segundos que o mouse deve passar sobre o indicador "
+"antes que as informações detalhadas sejam exibidas."
+
+msgid "Tooltips"
+msgstr "Dicas"
+
+msgid "Enable tooltips"
+msgstr "Habilitar dicas"
+
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr "Mostrar dicas ao passar o mouse sobre botões sem rótulo"
+
+msgid "Default Behaviour"
+msgstr "Comportamento Padrão"
+
+msgid "Hide Always"
+msgstr "Ocultar Sempre"
+
+msgid "Hide Conditionally"
+msgstr "Ocultar Condicionalmente"
+
+msgid "Off"
+msgstr "Desligado"
+
+msgid "System Tray"
+msgstr "Bandeja do Sistema"
+
+msgid "Panel Button"
+msgstr "Botão no Painel"
+
+# Machine translation, not reviewed.
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+msgid "Enable BudsLink integration"
+msgstr "Ativar integração BudsLink"
+
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+
+msgid "Hide from Background Apps"
+msgstr ""
+
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr ""
+
+msgid "Installation Status"
+msgstr "Status da Instalação"
+
+msgid "BudsLink Installation Status"
+msgstr "Status da Instalação do BudsLink"
+
+msgid "BudsLink on Flathub"
+msgstr "BudsLink no Flathub"
+
+msgid "BudsLink Documentation"
+msgstr "Documentação do BudsLink"
+
+msgid "Experimental"
+msgstr "Experimental"
+
+msgid "Battery Service (BAS) Settings"
+msgstr "Configurações do Serviço de Bateria (BAS)"
+
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Habilitar Relatórios do Serviço de Bateria GATT"
+
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+"Exibir níveis de bateria para dispositivos Bluetooth usando o Serviço de "
+"Bateria GATT (BAS)."
+
+msgid "No compatible device paired!"
+msgstr "Não há dispositivos compatíveis pareados!"
+
+msgid "Sensitivity"
+msgstr "Sensibilidade"
+
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Mostrar o painel quando o mouse aproximar da borda da tela"
+
+msgid "In the above case, also show panel when fullscreen"
+msgstr "No caso acima, também mostrar o painel quando em tela cheia"
+
+msgid "Show panel in overview"
+msgstr "Mostrar o painel em visão geral"
+
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Manter o canto responsivo, mesmo quando oculto"
+
+msgid "In the above case show overview, too"
+msgstr "No caso acima, também mostrar o panorama de atividades"
+
+msgid "Keep round corners when top bar is hidden"
+msgstr "Manter os cantos arredondados, mesmo quando oculto"
+
+msgid "Pressure barrier's threshold:"
+msgstr "Limiar da barreira de pressão:"
+
+msgid "Pressure barrier's timeout:"
+msgstr "Tempo limite da barreira de pressão:"
+
+msgid "Animation"
+msgstr "Animação"
+
+msgid "Slide animation time when entering/leaving overview:"
+msgstr "Tempo de animação ao entrar/sair do panorama de atividades:"
+
+msgid "Slide animation time when mouse approaches edge of the screen:"
+msgstr "Tempo de animação quando o mouse se aproximar da borda da tela:"
+
+msgid "Keyboard shortcuts"
+msgstr "Atalhos do teclado"
+
+msgid ""
+"Key that triggers the bar to be shown (press backspace to deactivate the "
+"shortcut):"
+msgstr "Atalho para mostrar o painel:"
+
+msgid ""
+"Delay before the bar rehides after key press (a value of 0 disables the "
+"rehiding):"
+msgstr "Tempo até a barra ocultar após pressionar o atalho:"
+
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Pressionar o atalho novamente oculta o painel"
+
+msgid "Intellihide"
+msgstr "Ação inteligente"
+
+msgid "Only hide panel when a window takes the space"
+msgstr "Somente ocultar quando a janela ocupar o espaço"
+
+msgid "Only when the active window takes the space"
+msgstr "Somente ocultar quando a janela ativa ocupar o espaço"
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Ícones da bandeja. Por Jonas Kümmerlin, Marco Trevisan e muitos outros "
+"autores"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Níveis de bateria Bluetooth. Por maniacx e colaboradores"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Ocultação da barra. Por Thomas Vogt, Mathieu Bidon e colaboradores"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "A ideia da barra transparente. Por Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr ""
+"Os elementos desta janela de configurações, vindos do Tare Dock. Por NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Links"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "Repositório no GitHub"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Créditos"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "O Tare Topbar reúne o trabalho destes projetos em uma única extensão"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Aviso legal"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"O Tare Topbar é um projeto independente de código aberto. Os projetos acima "
+"não oferecem suporte a ele: relate os problemas do Tare Topbar ao Tare "
+"Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Uma barra superior transparente que se oculta, com ícones da bandeja e "
+"níveis de bateria Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Grupos"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "A barra é transparente, com um fundo atrás de cada grupo de itens"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Barra inteira"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "A barra é colorida de ponta a ponta"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Aparência"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Barra superior transparente"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr ""
+"O papel de parede aparece através da barra, atrás dos itens ou atrás da "
+"barra inteira"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Fundo"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Atrás de"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Combinar com o que está atrás"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr ""
+"O fundo assume a cor principal da janela ou do papel de parede que está atrás"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Cor"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Preto combina com a maioria dos papéis de parede"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% mostra apenas o papel de parede, 100% é uma cor sólida"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Raio dos cantos"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Janelas"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Preencher a barra junto às janelas"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Quando uma janela alcança a barra, como uma janela maximizada"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Opacidade junto às janelas"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Visão geral"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Mesma aparência na visão geral"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr ""
+"Desligado: a visão geral mostra a barra do jeito que o GNOME a desenha ali"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Níveis de bateria no menu Bluetooth das configurações rápidas"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Níveis de bateria na barra"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Forma, tamanho e cores dos ícones de bateria"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Escolha o ícone de cada dispositivo pareado, ou deixe algum de fora"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Mouses, teclados e controles que informam a bateria ao sistema"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Dispositivos que informam a bateria por Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Fones com um nível para cada fone e para o estojo"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Níveis de bateria Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Veja quanta bateria resta no seu fone, mouse ou teclado"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Dispositivos"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Permanece"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Ocultação"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Ocultar a barra superior"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "A barra desliza para fora e cede o espaço às suas janelas"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Quando a barra sai do caminho"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Desligado: a barra fica sempre oculta"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Borda da tela"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "O que traz a barra de volta"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Pressão na borda"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Com que força o ponteiro precisa empurrar a borda"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Tempo de pressão"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "A pressão precisa acontecer dentro deste tempo"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Para temas que desenham cantos de tela arredondados sob a barra"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Deslize na borda da tela"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Deslize para a visão geral"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Mostrar a barra"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Uma combinação de teclas que traz a barra de volta"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Oculta-se de novo após"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Desligar"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s ainda está ligada"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Ela faz o mesmo trabalho, então esta parte do Tare Topbar espera até que "
+"você a desligue"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Redefinir tudo neste grupo"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Definir atalho"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Pressione uma combinação de teclas, p. ex. Super+Alt+T\n"
+"Esc cancela, Backspace limpa"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Nenhum"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Remover atalho"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Automático"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Bandeja"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Ícones da bandeja"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "Aplicativos que continuam em segundo plano mostram seu ícone na barra"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Ícones"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Aparência dos ícones"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% deixa todos os ícones cinza"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Dar outro ícone a um aplicativo da bandeja"

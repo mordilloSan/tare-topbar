@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Tare Topbar's own settings: which parts are on, and how the bar looks.
+
+  The parts that come from other projects keep their settings in a schema each, next to this
+  file: .tray, .hide and .bluetooth. tools/vendor.sh writes those from upstream's.
+-->
+<schemalist gettext-domain="tare-topbar@tare-os">
+  <schema id="org.gnome.shell.extensions.tare-topbar" path="/org/gnome/shell/extensions/tare-topbar/">
+    <key name="transparency-enabled" type="b">
+      <default>true</default>
+      <summary>See-through top bar</summary>
+      <description>Replace the top bar's solid background with a colour you can see through.</description>
+    </key>
+    <key name="hide-enabled" type="b">
+      <default>true</default>
+      <summary>Hide the top bar</summary>
+      <description>Slide the top bar off the screen until the pointer reaches the top edge.</description>
+    </key>
+    <key name="tray-enabled" type="b">
+      <default>true</default>
+      <summary>Tray icons</summary>
+      <description>Show the tray icons of apps (AppIndicator, KStatusNotifierItem and legacy X11 icons).</description>
+    </key>
+    <key name="bluetooth-enabled" type="b">
+      <default>true</default>
+      <summary>Bluetooth battery levels</summary>
+      <description>Show how much battery connected Bluetooth devices have left.</description>
+    </key>
+
+    <key name="background-style" type="s">
+      <choices>
+        <choice value="groups"/>
+        <choice value="bar"/>
+      </choices>
+      <default>'groups'</default>
+      <summary>Where the colour goes</summary>
+      <description>'groups': the bar is clear, and each group of items (left, centre, right) has a rounded background. 'bar': the whole bar is tinted.</description>
+    </key>
+    <key name="corner-radius" type="i">
+      <range min="0" max="32"/>
+      <default>16</default>
+      <summary>How round the corners of each group's background are, in pixels</summary>
+    </key>
+    <key name="background-color" type="s">
+      <default>'#000000'</default>
+      <summary>Colour of the background</summary>
+      <description>As #rrggbb.</description>
+    </key>
+    <key name="background-opacity" type="i">
+      <range min="0" max="100"/>
+      <default>35</default>
+      <summary>How solid the background is, in percent</summary>
+      <description>0 shows only the wallpaper, 100 is a solid colour.</description>
+    </key>
+    <key name="match-background" type="b">
+      <default>false</default>
+      <summary>Take the colour from what is behind the bar</summary>
+      <description>Each background takes the main colour of the window or wallpaper behind it, in place of the chosen colour. The opacity still applies. To find the colour, one row of pixels of the screen is read when windows move or change.</description>
+    </key>
+    <key name="keep-look-in-overview" type="b">
+      <default>true</default>
+      <summary>Look the same in the overview</summary>
+      <description>Off: the overview shows the bar the way GNOME draws it there.</description>
+    </key>
+    <key name="solid-under-windows" type="b">
+      <default>false</default>
+      <summary>Turn more solid when a window reaches the bar</summary>
+    </key>
+    <key name="solid-opacity" type="i">
+      <range min="0" max="100"/>
+      <default>100</default>
+      <summary>How solid the top bar is while a window reaches it, in percent</summary>
+    </key>
+  </schema>
+</schemalist>

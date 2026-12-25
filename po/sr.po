@@ -1,0 +1,553 @@
+# Serbian translation for AppIndicatorExtension.
+# Copyright (C) 2017 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Xabre <Xabre@archlinux.info>, 2017.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-09-27 20:43+0200\n"
+"PO-Revision-Date: 2017-09-16 13:28+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: sr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.0.3\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Opacity (min: 0, max: 255)"
+msgstr "Прозирност (мин: 0, макс: 255)"
+
+msgid "Desaturation (min: 0.0, max: 1.0)"
+msgstr "Одсићење (мин: 0,0, макс: 1,0)"
+
+msgid "Brightness (min: -1.0, max: 1.0)"
+msgstr "Светлина  (мин: -1,0, макс: 1,0)"
+
+msgid "Contrast (min: -1.0, max: 1.0)"
+msgstr "Контраст (мин: -1,0, макс: 1,0)"
+
+msgid "Icon size (min: 0, max: 96)"
+msgstr "Величина икона (мин: 0, макс: 96)"
+
+msgid "Tray horizontal alignment"
+msgstr "Хоризонтални положај касете"
+
+msgid "Center"
+msgstr "центар"
+
+msgid "Left"
+msgstr "лево"
+
+msgid "Right"
+msgstr "десно"
+
+msgid "Indicator ID"
+msgstr ""
+
+msgid "Icon Name"
+msgstr ""
+
+msgid "Attention Icon Name"
+msgstr ""
+
+msgid "Preferences"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Custom Icons"
+msgstr "Прилагођене иконице"
+
+msgid "Saturation"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Brightness"
+msgstr "Осветљеност"
+
+# Machine translation, not reviewed.
+msgid "Contrast"
+msgstr "Контраст"
+
+# Machine translation, not reviewed.
+msgid "Opacity"
+msgstr "Непровидност"
+
+msgid "Icon size"
+msgstr ""
+
+#, fuzzy
+msgid "Icon size in pixel"
+msgstr "Величина икона (мин: 0, макс: 96)"
+
+msgid "Icon spacing"
+msgstr ""
+
+msgid "Icon spacing within the tray"
+msgstr ""
+
+msgid "Position in tray"
+msgstr ""
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr ""
+
+msgid "Order in tray"
+msgstr ""
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr ""
+
+msgid "Custom icons"
+msgstr ""
+
+msgid "Replace any icons with custom icons from themes"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Иконице у системској касети. Аутори: Jonas Kümmerlin, Marco Trevisan и многи "
+"други"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Нивои батерије Блутут уређаја. Аутори: maniacx и доприносиоци"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Скривање траке. Аутори: Thomas Vogt, Mathieu Bidon и доприносиоци"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Идеја провидне траке. Аутор: Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr ""
+"Елементи овог прозора подешавања, преузети преко Tare Dock. Аутор: NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Везе"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "GitHub ризница"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Заслуге"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar спаја рад ових пројеката у једно проширење"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Одрицање одговорности"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar је независан пројекат отвореног кода. Горе наведени пројекти га "
+"не подржавају: проблеме са Tare Topbar пријавите пројекту Tare Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Провидна горња трака која се скрива, са иконицама у системској касети и "
+"нивоима батерије Блутут уређаја"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Групе"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "Трака је провидна, са позадином иза сваке групе ставки"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Цела трака"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "Трака је обојена од ивице до ивице"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Изглед"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Провидна горња трака"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "Тапет се види иза ставки или иза целе траке"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Позадина"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Иза"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Усклади са оним што је иза"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "Позадина преузима главну боју прозора или тапета иза ње"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Боја"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Црна одговара већини тапета"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% приказује само тапет, 100% је пуна боја"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Полупречник углова"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Прозори"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Попуни траку уз прозоре"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Када прозор досегне траку, на пример увећан"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Непровидност уз прозоре"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Преглед"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Исти изглед у прегледу"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Искључено: преглед приказује траку онако како је Гном тамо исцртава"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Нивои батерије у Блутут изборнику брзих подешавања"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Нивои батерије на траци"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Облик, величина и боје иконица батерије"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Изаберите иконицу сваког упареног уређаја или изоставите неки"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Мишеви, тастатуре и контролери који систему јављају стање батерије"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Уређаји који јављају стање батерије преко Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Слушалице са нивоом за сваку слушалицу и кутијицу"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Блутут"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Нивои батерије Блутут уређаја"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr ""
+"Погледајте колико је батерије преостало слушалицама, мишу или тастатури"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Уређаји"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Остаје"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Скривање"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Сакриј горњу траку"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "Трака клизне у страну и препушта свој простор прозорима"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Када се трака склања с пута"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Искључено: трака је увек скривена"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Ивица екрана"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Шта враћа траку"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Притисак на ивицу"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Колико јако показивач мора да гура ивицу"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Време притиска"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "Притисак мора да се догоди у оквиру овог времена"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "За теме које испод траке исцртавају заобљене углове екрана"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Клизање на ивици екрана"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Клизање за преглед"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Прикажи траку"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Комбинација тастера која враћа траку"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Поново се скрива након"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Искључи"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s је и даље укључено"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr "Ради исти посао, па овај део Tare Topbar чека док га не искључите"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Врати све у овој групи"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Постави пречицу"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Притисните комбинацију тастера, нпр. Super+Alt+T\n"
+"Esc отказује, Backspace брише"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Ништа"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Уклони пречицу"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Аутоматски"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Касета"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Иконице у системској касети"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "Програми који раде у позадини приказују своју иконицу на траци"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Иконице"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Изглед иконица"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% чини све иконице сивим"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Дајте другу иконицу програму у системској касети"
+
+# Machine translation, not reviewed.
+msgid "About"
+msgstr "Инфо"
+
+# Machine translation, not reviewed.
+msgid "Quick Menu"
+msgstr "Брзи изборник"
+
+# Machine translation, not reviewed.
+msgid "Indicator"
+msgstr "Показатељ"
+
+# Machine translation, not reviewed.
+msgid "Battery Widget Settings"
+msgstr "Подешавања елемента батерије"
+
+# Machine translation, not reviewed.
+msgid "Device"
+msgstr "Уређај"
+
+# Machine translation, not reviewed.
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+msgid "Battery Service (BAS)"
+msgstr "Услуга батерије (BAS)"
+
+# Machine translation, not reviewed.
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Сакриј траку само када прозор заузима њен простор"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Само када активни прозор заузима простор"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Прикажи траку када се миш приближи ивици екрана"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "У том случају прикажи траку и преко целог екрана"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "У том случају прикажи и преглед"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Задржи врући угао осетљивим и када је трака скривена"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Прикажи траку у прегледу"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Задржи заобљене углове када је горња трака скривена"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Анимација"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Пречице тастатуре"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Поновни притисак на пречицу скрива траку"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Водоравно поравнање системске касете"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Сажети режим"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Приближава иконице у системској касети једну другој"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Омогући подршку за старије иконице системске касете"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Додаје старије X11 иконице на траку"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Величина иконица"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Смањење засићености"
+
+#~ msgid "Spacing between icons (min: 0, max: 20)"
+#~ msgstr "Размак између икона (мин: 0, макс: 20)"
+
+#~ msgid "Tray offset"
+#~ msgstr "Одступ касете"

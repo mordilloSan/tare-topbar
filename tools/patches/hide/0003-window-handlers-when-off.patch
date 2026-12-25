@@ -1,0 +1,19 @@
+- `intellihide.js`: `_windowCreated()` adds no handlers while intellihide is off. They ran on
+  every move and resize of every window only to return at once.
+
+diff --git a/src/hide/intellihide.js b/src/hide/intellihide.js
+--- a/src/hide/intellihide.js
++++ b/src/hide/intellihide.js
+@@ -153,6 +153,12 @@ export class Intellihide extends Signals.EventEmitter {
+     }
+ 
+     _windowCreated(display, metaWindow) {
++        // Tare Topbar: while intellihide is off, a new window gets no
++        // handlers. They ran on every move and resize of the window only to
++        // find that there was nothing to do. enable() adds them for every
++        // window there is.
++        if (!this._isEnabled)
++            return;
+         this._addWindowSignals(metaWindow.get_compositor_private());
+     }
+ 

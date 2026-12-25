@@ -1,0 +1,530 @@
+# Georgian translation for AppIndicatorExtension.
+# Copyright (C) 2025 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Ekaterine Papava <papava.e@gtu.ge>, 2025.
+# Temuri Doghonadze <temuri.doghonadze@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-05-06 21:44+0200\n"
+"PO-Revision-Date: 2025-08-26 06:12+0200\n"
+"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
+"Language-Team: Georgian <(nothing)>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.7\n"
+
+msgid "General"
+msgstr "ზოგადი"
+
+msgid "Enable Legacy Tray Icons support"
+msgstr "მოძველებული სისტემური კუთხის ხატულების მხარდაჭერა"
+
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "X11-ის მოძველებული სისტემური კუთხის ხატულების დამატება პანელის არეში"
+
+msgid "Opacity"
+msgstr "გაუმჭირვალობა"
+
+msgid "Desaturation"
+msgstr "გაუჯერებლობა"
+
+msgid "Brightness"
+msgstr "სიკაშკაშე"
+
+msgid "Contrast"
+msgstr "კონტრასტი"
+
+msgid "Icon Size"
+msgstr "ხატულების ზომა"
+
+msgid "Center"
+msgstr "ცენტრი"
+
+msgid "Left"
+msgstr "მარცხენა"
+
+msgid "Right"
+msgstr "მარჯვენა"
+
+msgid "Tray Horizontal Alignment"
+msgstr "პანელის ჰორიზონტალური სწორება"
+
+msgid "Custom Icons"
+msgstr "ხატულების ხელით მითითება"
+
+msgid "Indicator ID"
+msgstr "ინდიკატორის ID"
+
+msgid "Icon Name"
+msgstr "ხატულას სახელი"
+
+msgid "Attention Icon Name"
+msgstr "საყურადღებო ხატულის სახელი"
+
+msgid "Enable legacy tray icons support"
+msgstr "მოძველებული სისტემური კუთხის ხატულების მხარდაჭერის ჩართვა"
+
+msgid "Saturation"
+msgstr "გაჯერებულობა"
+
+msgid "Icon size"
+msgstr "ხატულას ზომა"
+
+msgid "Icon size in pixel"
+msgstr "ხატულას ზომა პიქსელებში"
+
+msgid "Icon spacing"
+msgstr "ადგილი ხატულებს შორის"
+
+msgid "Icon spacing within the tray"
+msgstr "ადგილი ხატულებს შორის სისტემურ კუთხეში"
+
+msgid "Position in tray"
+msgstr "მდებარეობა სისტემურ კუთხეში"
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr ""
+"დააყენეთ, სად უნდა გამოჩნდეს ხატულების სისტემური კუთხე GNOME-ის პანელზე"
+
+msgid "Order in tray"
+msgstr "მიმდევრობა სისტემურ კუთხეში"
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr "დააყენეთ, სად უნდა გამოჩნდეს ხატულების სისტემური კუთხე სხვა პანელებზე"
+
+msgid "Custom icons"
+msgstr "ხატულების ხელით მითითება"
+
+msgid "Replace any icons with custom icons from themes"
+msgstr "ყველა ხატულას შეცვლა მორგებული ხატულებით თემებიდან"
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"სისტემური კუთხის ხატულები. ავტორები: Jonas Kümmerlin, Marco Trevisan და "
+"მრავალი სხვა"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr ""
+"Bluetooth მოწყობილობების ელემენტის დონეები. ავტორები: maniacx და მონაწილეები"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "ზოლის დამალვა. ავტორები: Thomas Vogt, Mathieu Bidon და მონაწილეები"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "გამჭვირვალე ზოლის იდეა. ავტორი: Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr ""
+"პარამეტრების ამ ფანჯრის ელემენტები, Tare Dock-ის გავლით. ავტორი: NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "ბმულები"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "GitHub-ის რეპოზიტორია"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "მადლობები"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar ამ პროექტების ნამუშევარს ერთ გაფართოებაში აერთიანებს"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "პასუხისმგებლობის უარყოფა"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar დამოუკიდებელი, ღია კოდის პროექტია. ზემოთ ჩამოთვლილი პროექტები "
+"მას მხარს არ უჭერენ: Tare Topbar-ის პრობლემების შესახებ Tare Topbar-ს "
+"შეატყობინეთ."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"გამჭვირვალე ზედა ზოლი, რომელიც იმალება, სისტემური კუთხის ხატულებითა და "
+"Bluetooth მოწყობილობების ელემენტის დონეებით"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "ჯგუფები"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "ზოლი გამჭვირვალეა, ელემენტების თითოეული ჯგუფის უკან კი ფონია"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "მთელი ზოლი"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "ზოლი კიდიდან კიდემდეა შეფერილი"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "იერსახე"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "გამჭვირვალე ზედა ზოლი"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "ეკრანის ფონი ჩანს ელემენტების ან მთელი ზოლის უკან"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "ფონი"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "რის უკან"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "უკან მდებარესთან მორგება"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "ფონი იღებს მის უკან მდებარე ფანჯრის ან ეკრანის ფონის მთავარ ფერს"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "ფერი"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "შავი ეკრანის ფონების უმეტესობას უხდება"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% მხოლოდ ეკრანის ფონს აჩვენებს, 100% მთლიანი ფერია"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "კუთხეების რადიუსი"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "ფანჯრები"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "ზოლის შევსება ფანჯრებთან"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "როცა ფანჯარა ზოლს აღწევს, მაგალითად გადიდებული ფანჯარა"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "გაუმჭვირვალობა ფანჯრებთან"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "მიმოხილვა"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "იგივე იერსახე მიმოხილვაში"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "გამორთული: მიმოხილვა ზოლს ისე აჩვენებს, როგორც მას იქ GNOME ხატავს"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "ელემენტის დონეები სწრაფი პარამეტრების Bluetooth მენიუში"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "ელემენტის დონეები ზოლზე"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "ელემენტის ხატულების ფორმა, ზომა და ფერები"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr ""
+"აირჩიეთ თითოეული დაწყვილებული მოწყობილობის ხატულა, ან გამოტოვეთ რომელიმე"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr ""
+"თაგვები, კლავიატურები და კონტროლერები, რომლებიც სისტემას ელემენტის დონეს "
+"ატყობინებენ"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr ""
+"მოწყობილობები, რომლებიც ელემენტის დონეს Bluetooth Low Energy-ით იტყობინებიან"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr ""
+"ყურსასმენები, რომლებსაც ცალკე დონე აქვს თითოეული ყურსასმენისა და ყუთისთვის"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Bluetooth მოწყობილობების ელემენტის დონეები"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "ნახეთ, რამდენი მუხტი დარჩა თქვენს ყურსასმენებს, თაგვს ან კლავიატურას"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "მოწყობილობები"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "რჩება"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "დამალვა"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "ზედა ზოლის დამალვა"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "ზოლი გასრიალდება და თავის ადგილს თქვენს ფანჯრებს უთმობს"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "როდის გადგება ზოლი გზიდან"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "გამორთული: ზოლი ყოველთვის დამალულია"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "ეკრანის კიდე"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "რა აბრუნებს ზოლს"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "კიდეზე მიწოლა"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "რამდენად ძლიერად უნდა მიაწვეს მაჩვენებელი კიდეს"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "მიწოლის დრო"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "მიწოლა ამ დროის განმავლობაში უნდა მოხდეს"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "თემებისთვის, რომლებიც ზოლის ქვეშ ეკრანის მომრგვალებულ კუთხეებს ხატავენ"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "სრიალი ეკრანის კიდესთან"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "სრიალი მიმოხილვისთვის"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "ზოლის ჩვენება"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "კლავიშთა კომბინაცია, რომელიც ზოლს აბრუნებს"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "კვლავ იმალება შემდეგი დროის გასვლისას"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "გამორთვა"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s ჯერ კიდევ ჩართულია"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"ის იმავე საქმეს აკეთებს, ამიტომ Tare Topbar-ის ეს ნაწილი მის გამორთვამდე "
+"იცდის"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "ამ ჯგუფში ყველაფრის ჩამოყრა"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "მალსახმობის დაყენება"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"დააჭირეთ კლავიშთა კომბინაციას, მაგ. Super+Alt+T\n"
+"Esc აუქმებს, Backspace ასუფთავებს"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "არცერთი"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "მალსახმობის წაშლა"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "ავტომატური"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "ხატულები"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "სისტემური კუთხის ხატულები"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "ფონურად მომუშავე აპლიკაციები თავიანთ ხატულას ზოლზე აჩვენებენ"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "ხატულები"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "ხატულების იერსახე"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% ყველა ხატულას ნაცრისფერს ხდის"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "მიანიჭეთ აპლიკაციის სისტემური კუთხის ხატულას სხვა ხატულა"
+
+# Machine translation, not reviewed.
+msgid "About"
+msgstr "შესახებ"
+
+# Machine translation, not reviewed.
+msgid "Quick Menu"
+msgstr "სწრაფი მენიუ"
+
+# Machine translation, not reviewed.
+msgid "Indicator"
+msgstr "ინდიკატორი"
+
+# Machine translation, not reviewed.
+msgid "Battery Widget Settings"
+msgstr "ელემენტის ვიჯეტის პარამეტრები"
+
+# Machine translation, not reviewed.
+msgid "Device"
+msgstr "მოწყობილობა"
+
+# Machine translation, not reviewed.
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+msgid "Battery Service (BAS)"
+msgstr "ელემენტის სერვისი (BAS)"
+
+# Machine translation, not reviewed.
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "ზოლის დამალვა, მხოლოდ როცა ფანჯარა მის ადგილს იკავებს"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "მხოლოდ როცა აქტიური ფანჯარა იკავებს ადგილს"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "ზოლის ჩვენება, როცა თაგვი ეკრანის კიდეს უახლოვდება"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "ამ შემთხვევაში ზოლის ჩვენება სრულ ეკრანზეც"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "ამ შემთხვევაში მიმოხილვის ჩვენებაც"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "აქტიური კუთხის მგრძნობელობის შენარჩუნება დამალულ მდგომარეობაშიც"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "ზოლის ჩვენება მიმოხილვაში"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "მომრგვალებული კუთხეების შენარჩუნება, როცა ზედა ზოლი დამალულია"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "ანიმაცია"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "კლავიატურის მალსახმობები"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "მალსახმობის ხელახლა დაჭერა ზოლს კვლავ მალავს"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "კომპაქტური რეჟიმი"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "სისტემური კუთხის ხატულებს ერთმანეთთან უფრო ახლოს ათავსებს"

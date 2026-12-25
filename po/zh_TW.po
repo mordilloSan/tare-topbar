@@ -1,0 +1,1060 @@
+# Chinese (Traditional) translation for AppIndicatorExtension.
+# Copyright (C) 2024 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Peter Dave Hello <hsu@peterdavehello.org>, 2024.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-03-07 02:36+0100\n"
+"PO-Revision-Date: 2024-04-16 15:17+0800\n"
+"Last-Translator: Peter Dave Hello <hsu@peterdavehello.org>\n"
+"Language-Team: Chinese (traditional)\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Enable Legacy Tray Icons support"
+msgstr "啟用舊版系統工具列圖示支援"
+
+msgid "Opacity (min: 0, max: 255)"
+msgstr "不透明度（最小：0，最大：255）"
+
+msgid "Desaturation (min: 0.0, max: 1.0)"
+msgstr "色彩飽和度下降（最小：0.0，最大：1.0）"
+
+msgid "Brightness (min: -1.0, max: 1.0)"
+msgstr "亮度（最小：-1.0，最大：1.0）"
+
+msgid "Contrast (min: -1.0, max: 1.0)"
+msgstr "對比度（最小：-1.0，最大：1.0）"
+
+msgid "Icon size (min: 0, max: 96)"
+msgstr "圖示大小（最小：0，最大：96）"
+
+msgid "Tray horizontal alignment"
+msgstr "系統工具列水平對齊"
+
+msgid "Center"
+msgstr "置中"
+
+msgid "Left"
+msgstr "靠左"
+
+msgid "Right"
+msgstr "靠右"
+
+msgid "Indicator ID"
+msgstr "指示器識別碼"
+
+msgid "Icon Name"
+msgstr "圖示名稱"
+
+msgid "Attention Icon Name"
+msgstr "注意圖示名稱"
+
+msgid "Preferences"
+msgstr "偏好設定"
+
+msgid "Custom Icons"
+msgstr "自訂圖示"
+
+msgid "Enable legacy tray icons support"
+msgstr "啟用舊版系統工具列圖示支援"
+
+msgid "Saturation"
+msgstr "飽和度"
+
+msgid "Brightness"
+msgstr "亮度"
+
+msgid "Contrast"
+msgstr "對比度"
+
+msgid "Opacity"
+msgstr "不透明度"
+
+msgid "Icon size"
+msgstr "圖示大小"
+
+msgid "Icon size in pixel"
+msgstr "圖示大小（像素）"
+
+msgid "Icon spacing"
+msgstr "圖示間距"
+
+msgid "Icon spacing within the tray"
+msgstr "系統工具列內的圖示間距"
+
+msgid "Position in tray"
+msgstr "系統工具列中的位置"
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr "設定圖示系統工具列在 GNOME 系統工具列中的顯示位置"
+
+msgid "Order in tray"
+msgstr "系統工具列中的排序"
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr "設定圖示系統工具列與其他系統工具列的顯示順序"
+
+msgid "Custom icons"
+msgstr "自訂圖示"
+
+msgid "Replace any icons with custom icons from themes"
+msgstr "用主題中的自訂圖示替換任何圖示"
+
+msgid "Bluetooth Battery Meter"
+msgstr ""
+
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d 個裝置已連線"
+
+msgid "Expand submenu"
+msgstr ""
+
+msgid "Disconnect"
+msgstr "中斷連線"
+
+msgid "Connect"
+msgstr "連線"
+
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "中斷「%s」連線"
+
+#, javascript-format
+msgid "Connect to %s"
+msgstr "連線至「%s」"
+
+msgid "Pin to panel"
+msgstr ""
+
+msgid "Device settings"
+msgstr ""
+
+msgid "Collapse submenu"
+msgstr ""
+
+msgid "Battery Status:"
+msgstr "電池狀態："
+
+msgid "Reported"
+msgstr "已回報"
+
+msgid "Not Available"
+msgstr "無法使用"
+
+msgid "Reported from Battery Service (BAS)"
+msgstr ""
+
+msgid "Reported from BudsLink app"
+msgstr ""
+
+msgid "Icon"
+msgstr "圖示"
+
+msgid "Select Icon"
+msgstr "選擇圖示"
+
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "選擇用於指示器和快速選單的圖示"
+
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+
+msgid "Icon can be configured in the BudsLink app"
+msgstr ""
+
+msgid "Open the BudsLink app to change the icon"
+msgstr ""
+
+msgid "Quick Menu"
+msgstr "快速選單"
+
+msgid "Display Battery Level"
+msgstr "顯示電池電量"
+
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "在藍牙面板快速選單中顯示電池電量"
+
+msgid "Indicator"
+msgstr "指示器"
+
+msgid "Configure Indicator"
+msgstr "設定指示器"
+
+msgid "Choose how the indicator should behave"
+msgstr "選擇指示器的顯示方式"
+
+msgid "Do not show Icon"
+msgstr "不顯示圖示"
+
+msgid "Show Icon without Battery level"
+msgstr "顯示圖示但不顯示電量"
+
+msgid "Show Icon with Battery Level"
+msgstr "顯示圖示並顯示電量"
+
+msgid "Hide Icon"
+msgstr "隱藏圖示"
+
+msgid "Show Icon"
+msgstr "顯示圖示"
+
+msgid "Configure device."
+msgstr "設定裝置。"
+
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr "刪除裝置資訊：取消配對裝置後此按鈕即可使用"
+
+msgid "(Removed)"
+msgstr "（已移除）"
+
+msgid "(Paired)"
+msgstr "（已配對）"
+
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+
+msgid "Currently supported earbuds and headbands are:"
+msgstr ""
+
+msgid "AirPods"
+msgstr "AirPods"
+
+msgid "Beats"
+msgstr "Beats"
+
+msgid "Sony"
+msgstr "Sony"
+
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+msgid "Bose"
+msgstr "Bose"
+
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+msgid "Installed"
+msgstr ""
+
+msgid "Update Extension"
+msgstr ""
+
+msgid "Update BudsLink"
+msgstr ""
+
+msgid "Not Installed"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "指定 %d – %d%% 的顏色"
+
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "設定電池電量範圍 %d – %d%% 的顏色"
+
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"某些藍牙裝置需要啟用系統中的 Bluez 實驗性功能才能回報電池電量。請參閱<a "
+"href=\"%s\">說明文件</a>瞭解詳情。"
+
+msgid "Alias"
+msgstr ""
+
+msgid "Device Alias"
+msgstr ""
+
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr ""
+
+msgid "(Offline)"
+msgstr ""
+
+msgid "(Online)"
+msgstr ""
+
+msgid "GNU General Public License, version 3 or later"
+msgstr "GNU 通用公眾授權條款第 3 版或更新的版本"
+
+#, javascript-format
+msgid "© %s %s"
+msgstr "© %s %s"
+
+#, javascript-format
+msgid ""
+"This application comes with absolutely no warranty. See the <a "
+"href=\"%s\">%s</a> for details."
+msgstr ""
+"本應用程式完全不提供任何擔保責任。如需更多資訊，請參閱<a href=\"%s\">%s</a>。"
+
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr ""
+
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr ""
+
+msgid "Icon "
+msgstr "圖示 "
+
+msgid "Battery 1 Icon"
+msgstr ""
+
+msgid "Battery 2 Icon"
+msgstr ""
+
+msgid "Battery 3 Icon"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Battery Service (BAS)"
+msgstr "電池服務 (BAS)"
+
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr ""
+
+msgid "UPower"
+msgstr "UPower"
+
+msgid "Enable UPower Devices"
+msgstr ""
+
+msgid "Enable indicator for UPower devices"
+msgstr ""
+
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+
+msgid "Configuration by Device"
+msgstr ""
+
+msgid "Note: General settings override device-specific settings"
+msgstr "注意：一般設定會覆寫個別裝置設定"
+
+msgid "No compatible device found!"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Battery Widget Settings"
+msgstr "電池小工具設定"
+
+msgid "Indicator Widget Settings"
+msgstr "指示器小工具設定"
+
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr ""
+
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+
+msgid "Display battery percentage as text"
+msgstr "以文字顯示電池電量百分比"
+
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr "在藍牙裝置圖示旁顯示電池電量百分比"
+
+msgid "Battery Level Indicator Type"
+msgstr "電池電量指示器類型"
+
+msgid "Dots offer better visibility"
+msgstr "圓點提供較佳的可見度"
+
+msgid "Battery Bar Position"
+msgstr ""
+
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr ""
+
+msgid "Device Icon Size"
+msgstr ""
+
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+
+msgid "Battery Indicator Color Scheme"
+msgstr "電池指示器配色方案"
+
+msgid "Choose color scheme for level bar/dots"
+msgstr "選擇電量條/圓點的配色方案"
+
+msgid "Circle Widget Settings"
+msgstr ""
+
+msgid "Circle Widget Color Scheme"
+msgstr ""
+
+msgid "Choose color scheme for battery circle widget"
+msgstr ""
+
+msgid "Battery Level Bar"
+msgstr "電池電量條"
+
+msgid "Battery Level Dot"
+msgstr "電池電量圓點"
+
+msgid "Below"
+msgstr ""
+
+msgid "Symbolic"
+msgstr "符號"
+
+msgid "Colored"
+msgstr "彩色"
+
+msgid "Customized"
+msgstr "自訂"
+
+msgid "Device"
+msgstr "裝置"
+
+msgid "No Bluetooth device paired!"
+msgstr "尚未配對藍牙裝置！"
+
+msgid "About"
+msgstr "關於"
+
+msgid "Read me"
+msgstr "讀我"
+
+msgid "Report an Issue"
+msgstr "回報問題"
+
+msgid "Translations"
+msgstr "翻譯"
+
+msgid "View sources on Github"
+msgstr "在 GitHub 上檢視原始碼"
+
+msgid "Legal"
+msgstr "法律聲明"
+
+msgid "Weblate"
+msgstr "Weblate"
+
+msgid "Online Tutorials"
+msgstr "線上教學"
+
+msgid "Note!"
+msgstr "注意！"
+
+msgid "Quick Menu Settings"
+msgstr "快速選單設定"
+
+msgid "Modify Bluetooth device menu"
+msgstr ""
+
+msgid "Add battery information and device controls to the menu"
+msgstr ""
+
+msgid "Enable popup submenu widget mode"
+msgstr ""
+
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+
+msgid "Show battery icon for Bluetooth devices"
+msgstr "顯示藍牙裝置的電池圖示"
+
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr "在彈出式選單中顯示藍牙裝置的電池電量圖示"
+
+msgid "Show Bluetooth device battery percentage"
+msgstr "顯示藍牙裝置電池百分比"
+
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "以文字顯示藍牙裝置電池電量百分比"
+
+msgid "Display battery level icon before text"
+msgstr "在文字前顯示電池電量圖示"
+
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "交換電池電量圖示與百分比文字的位置"
+
+msgid "Sort By History"
+msgstr ""
+
+msgid "Sort devices by connection history"
+msgstr "依連線歷史記錄排序裝置"
+
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr "啟用此選項可依連線歷史記錄排序裝置，停用則依連線狀態和別名排序"
+
+msgid "Bluetooth System Indicator Settings"
+msgstr ""
+
+msgid "Bluetooth Connection Status Indicator"
+msgstr "藍牙連線狀態指示器"
+
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr "條件式隱藏：僅在沒有其他藍牙相關指示器時才顯示"
+
+msgid "Battery Indicator Settings"
+msgstr ""
+
+msgid "Choose Indicator mode"
+msgstr ""
+
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+
+msgid "Panel Button Mode"
+msgstr ""
+
+msgid "Panel button indicator mode."
+msgstr ""
+
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+
+msgid "Indicator Settings"
+msgstr "指示器設定"
+
+msgid "Show Multiple Battery Indicators per Device"
+msgstr ""
+
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+
+msgid "Show Popup on Hover"
+msgstr ""
+
+msgid "Show Detailed Info on Hover"
+msgstr ""
+
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+
+msgid "Hover Activation Delay"
+msgstr ""
+
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+
+msgid "Tooltips"
+msgstr ""
+
+msgid "Enable tooltips"
+msgstr ""
+
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr ""
+
+msgid "Default Behaviour"
+msgstr "預設行為"
+
+msgid "Hide Always"
+msgstr "永遠隱藏"
+
+msgid "Hide Conditionally"
+msgstr "條件式隱藏"
+
+msgid "Off"
+msgstr ""
+
+msgid "System Tray"
+msgstr ""
+
+msgid "Panel Button"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+msgid "Enable BudsLink integration"
+msgstr ""
+
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+
+msgid "Hide from Background Apps"
+msgstr ""
+
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr ""
+
+msgid "Installation Status"
+msgstr ""
+
+msgid "BudsLink Installation Status"
+msgstr ""
+
+msgid "BudsLink on Flathub"
+msgstr ""
+
+msgid "BudsLink Documentation"
+msgstr ""
+
+msgid "Experimental"
+msgstr ""
+
+msgid "Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Enable GATT Battery Service Reporting"
+msgstr ""
+
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+
+msgid "No compatible device paired!"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr "系統匣圖示。作者：Jonas Kümmerlin、Marco Trevisan 及眾多其他作者"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "藍牙電量。作者：maniacx 及貢獻者"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "隱藏面板。作者：Thomas Vogt、Mathieu Bidon 及貢獻者"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "透明面板的構想。作者：Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "此設定視窗的元件（來自 Tare Dock）。作者：NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "連結"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "GitHub 儲存庫"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "致謝"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar 將這些專案的成果合併為一個擴充套件"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "免責聲明"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar 是獨立的開放原始碼專案。上述專案不為其提供支援：請將 Tare Topbar "
+"的問題回報給 Tare Topbar。"
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr "可自動隱藏的透明頂端列，附有系統匣圖示與藍牙電量"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "群組"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "面板透明，每組項目後方各有一塊背景"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "整個面板"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "面板從一端到另一端都上色"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "外觀"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "透明頂端列"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "桌布會從項目後方或整個面板後方透出來"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "背景"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "背景範圍"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "配合後方內容"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "背景採用其後方視窗或桌布的主要色彩"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "色彩"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "黑色適合大多數桌布"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% 只顯示桌布，100% 為純色"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "圓角半徑"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "視窗"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "視窗靠近時填滿面板"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "當視窗觸及面板時，例如最大化的視窗"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "視窗靠近時的不透明度"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "活動概覽"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "在活動概覽中維持相同外觀"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "關閉：活動概覽會以 GNOME 的預設樣式顯示面板"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "在快速設定的藍牙選單中顯示電量"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "在面板中顯示電量"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "電池圖示的形狀、大小與色彩"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "為每個已配對的裝置選擇圖示，或排除某個裝置"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "會向系統回報電量的滑鼠、鍵盤與控制器"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "透過 Bluetooth Low Energy 回報電量的裝置"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "可分別顯示每只耳機與充電盒電量的耳機"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "藍牙"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "藍牙電量"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "查看耳機、滑鼠或鍵盤還剩多少電量"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "裝置"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "保持顯示"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "隱藏"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "隱藏頂端列"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "面板會滑出螢幕，把空間讓給視窗"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "面板何時讓開"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "關閉：面板一律隱藏"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "螢幕邊緣"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "如何喚回面板"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "邊緣推力"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "指標需要用多大力道推向邊緣"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "邊緣推動時間"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "必須在此時間內完成推動"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "適用於在面板下方繪製螢幕圓角的主題"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "在螢幕邊緣滑動"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "活動概覽的滑動"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "顯示面板"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "用來喚回面板的組合鍵"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "再次隱藏前的等待時間"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "將其關閉"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s 仍為開啟狀態"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr "它的作用相同，因此 Tare Topbar 的這個部分會等到您將其關閉後才啟用"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "重設此群組中的所有設定"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "設定快捷鍵"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"請按下組合鍵，例如 Super+Alt+T\n"
+"按 Esc 取消，按 Backspace 清除"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "無"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "移除快捷鍵"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "自動"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "系統匣"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "系統匣圖示"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "在背景持續執行的應用程式會在面板中顯示圖示"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "圖示"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "圖示外觀"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% 會讓所有圖示變成灰色"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "為應用程式的系統匣圖示換一個圖示"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "僅在視窗占用空間時隱藏面板"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "僅在使用中的視窗占用空間時"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "滑鼠靠近螢幕邊緣時顯示面板"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "在上述情況下，全螢幕時也顯示面板"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "在上述情況下，同時顯示活動概覽"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "即使面板隱藏，仍保持熱區角落有效"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "在活動概覽中顯示面板"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "頂端列隱藏時保留圓角"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "動畫"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "鍵盤快捷鍵"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "再次按下快捷鍵會隱藏面板"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "系統匣水平對齊"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "緊湊模式"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "讓系統匣指示器排列得更緊密"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "將舊式 X11 系統匣圖示加入面板"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "圖示大小"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "降低飽和度"

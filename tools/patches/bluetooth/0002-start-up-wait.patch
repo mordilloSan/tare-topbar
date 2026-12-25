@@ -1,0 +1,32 @@
+- `lib/bluetoothToggle.js` and `lib/hideBackgroundApps.js`: the wait for the Quick Settings
+  item is a 100 ms timer and not an idle source. The idle source kept one processor fully busy
+  until the item appeared, and for good on a shell where it never does.
+
+diff --git a/src/bluetooth/lib/bluetoothToggle.js b/src/bluetooth/lib/bluetoothToggle.js
+--- a/src/bluetooth/lib/bluetoothToggle.js
++++ b/src/bluetooth/lib/bluetoothToggle.js
+@@ -30,7 +30,9 @@ export const BluetoothBatteryMeter = GObject.registerClass({
+         this.extPath = extensionPath;
+         this._extuuid = extuuid;
+ 
+-        this._idleTimerId = GLib.idle_add(GLib.PRIORITY_LOW, () => {
++        // Tare Topbar: a timer and not an idle source, which would keep one processor busy
++        // for as long as the wait lasts.
++        this._idleTimerId = GLib.timeout_add(GLib.PRIORITY_LOW, 100, () => {
+             if (!Main.panel.statusArea.quickSettings._bluetooth?.quickSettingsItems?.[0]
+                     ?._box?.get_first_child()?.get_stage())
+                 return GLib.SOURCE_CONTINUE;
+diff --git a/src/bluetooth/lib/hideBackgroundApps.js b/src/bluetooth/lib/hideBackgroundApps.js
+--- a/src/bluetooth/lib/hideBackgroundApps.js
++++ b/src/bluetooth/lib/hideBackgroundApps.js
+@@ -9,7 +9,9 @@ export const HideBackgroundApps = GObject.registerClass({
+     _init() {
+         super._init();
+ 
+-        this._idleTimerId = GLib.idle_add(GLib.PRIORITY_LOW, () => {
++        // Tare Topbar: a timer and not an idle source, which would keep one processor busy
++        // for as long as the wait lasts.
++        this._idleTimerId = GLib.timeout_add(GLib.PRIORITY_LOW, 100, () => {
+             if (!Main.panel.statusArea.quickSettings._backgroundApps?.quickSettingsItems?.[0])
+                 return GLib.SOURCE_CONTINUE;
+ 

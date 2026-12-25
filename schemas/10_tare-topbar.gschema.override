@@ -1,0 +1,20 @@
+# Tare Topbar defaults: how a fresh install behaves.
+#
+# The .tray, .hide and .bluetooth schema files next to this one keep upstream's keys and
+# defaults as upstream wrote them, so that tools/vendor.sh can replace them. What Tare wants
+# different goes here. These are the values Tare OS gave the four separate extensions.
+
+[org.gnome.shell.extensions.tare-topbar.hide]
+enable-active-window=false
+enable-intellihide=false
+hot-corner=true
+keep-round-corners=true
+mouse-sensitive=true
+
+[org.gnome.shell.extensions.tare-topbar.bluetooth]
+circle-widget-color=0
+enable-battery-level-text=true
+enable-companion=true
+enable-multi-indicator-mode=true
+hide-bluetooth-indicator=2
+swap-icon-text=true

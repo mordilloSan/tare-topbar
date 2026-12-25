@@ -1,0 +1,19 @@
+- `lib/devices/gattBas/gattBasDevices.js`: `destroy()` destroys its `GattBasDbus` and
+  disconnects its handler from the settings. Without that, every Bluetooth LE device that was
+  ever connected keeps its D-Bus proxies and stays in memory until the shell restarts.
+
+diff --git a/src/bluetooth/lib/devices/gattBas/gattBasDevices.js b/src/bluetooth/lib/devices/gattBas/gattBasDevices.js
+--- a/src/bluetooth/lib/devices/gattBas/gattBasDevices.js
++++ b/src/bluetooth/lib/devices/gattBas/gattBasDevices.js
+@@ -181,6 +183,11 @@ export const GattBasDevices = GObject.registerClass({
+             this._bluezDeviceProxy.disconnect(this._bluezSignalId);
+         this._bluezSignalId = null;
+         this._bluezDeviceProxy = null;
++        // Tare Topbar: without these two, every device that was ever connected keeps its
++        // D-Bus proxies and its settings handler, and stays in memory with them.
++        this._gattBasDbus?.destroy();
++        this._gattBasDbus = null;
++        this._settings.disconnectObject(this);
+         this.dataHandler = null;
+         this._battInfoRecieved = false;
+     }

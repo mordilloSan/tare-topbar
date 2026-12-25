@@ -1,0 +1,25 @@
+# Build output (make install, make pack)
+build/
+
+# Compressed Builds & Extension Packages
+*.zip
+*.shell-extension.zip
+*.tar.gz
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Editor Settings
+.vscode/
+.idea/
+
+# Python & Environment Cache (used in scripts)
+__pycache__/
+*.py[cod]
+
+# Temporary & Swap Files
+*~
+*.bak
+*.swp
+*.swo

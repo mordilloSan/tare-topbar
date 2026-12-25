@@ -1,0 +1,1073 @@
+# Copyright (C) 2010 THE gnome-shell'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-shell package.
+#
+# Andika Triwidada <andika@gmail.com>, 2010-2014, 2017, 2022, 2023.
+# Dirgita <dirgitadevina@yahoo.co.id>, 2011, 2012, 2014.
+# Wibiharto <wibinem@yahoo.com>, 2011.
+# Kukuh Syafaat <kukuhsyafaat@gnome.org>, 2017-2023.
+# Sucipto <sucipto@pm.me>, 2020.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-01 20:40-0600\n"
+"PO-Revision-Date: 2026-09-15 08:01+0000\n"
+"Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
+"Language-Team: Indonesian <https://hosted.weblate.org/projects/budslink/"
+"bluetooth-battery-meter/id/>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.10.dev0\n"
+"X-DamnedLies-Scope: partial\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+
+msgid "Bluetooth Battery Meter"
+msgstr "Pengukur Baterai Bluetooth"
+
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d Terhubung"
+
+msgid "Expand submenu"
+msgstr "Perluas submenu"
+
+msgid "Disconnect"
+msgstr "Putuskan sambungan"
+
+msgid "Connect"
+msgstr "Sambungkan"
+
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "Putuskan sambungan %s"
+
+#, javascript-format
+msgid "Connect to %s"
+msgstr "Sambungkan ke %s"
+
+msgid "Pin to panel"
+msgstr "Sematkan ke panel"
+
+msgid "Device settings"
+msgstr "Pengaturan perangkat"
+
+msgid "Collapse submenu"
+msgstr "Ciutkan submenu"
+
+msgid "Battery Status:"
+msgstr "Status Baterai:"
+
+msgid "Reported"
+msgstr "Dilaporkan"
+
+msgid "Not Available"
+msgstr "Tidak Tersedia"
+
+msgid "Reported from Battery Service (BAS)"
+msgstr ""
+
+msgid "Reported from BudsLink app"
+msgstr ""
+
+msgid "Icon"
+msgstr "Ikon"
+
+msgid "Select Icon"
+msgstr "Pilih Ikon"
+
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Pilih ikon yang digunakan untuk indikator dan menu cepat"
+
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+
+msgid "Icon can be configured in the BudsLink app"
+msgstr ""
+
+msgid "Open the BudsLink app to change the icon"
+msgstr ""
+
+msgid "Quick Menu"
+msgstr "Menu Cepat"
+
+msgid "Display Battery Level"
+msgstr "Tampilkan Tingkat Baterai"
+
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Tampilkan tingkat baterai pada menu cepat panel Bluetooth"
+
+msgid "Indicator"
+msgstr "Indikator"
+
+msgid "Configure Indicator"
+msgstr "Konfigurasikan Indikator"
+
+msgid "Choose how the indicator should behave"
+msgstr "Pilih cara kerja indikator"
+
+msgid "Do not show Icon"
+msgstr "Jangan tampilkan Ikon"
+
+msgid "Show Icon without Battery level"
+msgstr "Tampilkan Ikon tanpa tingkat baterai"
+
+msgid "Show Icon with Battery Level"
+msgstr "Tampilkan Ikon dengan Tingkat Baterai"
+
+msgid "Hide Icon"
+msgstr "Sembunyikan Ikon"
+
+msgid "Show Icon"
+msgstr "Tampilkan Ikon"
+
+msgid "Configure device."
+msgstr "Konfigurasikan perangkat."
+
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Hapus informasi perangkat: Tombol tersedia setelah perangkat dilepas "
+"pemasangannya"
+
+msgid "(Removed)"
+msgstr "(Dihapus)"
+
+msgid "(Paired)"
+msgstr "(Dipasangkan)"
+
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+"Instal BudsLink dari Flathub untuk memantau tingkat baterai beberapa "
+"perangkat dan mengakses kontrol lanjutan seperti kontrol kebisingan, "
+"ekualiser, dan gestur, jika didukung oleh perangkat"
+
+msgid "Currently supported earbuds and headbands are:"
+msgstr "Earbud dan headphone yang saat ini didukung adalah:"
+
+msgid "AirPods"
+msgstr "AirPods"
+
+msgid "Beats"
+msgstr "Beats"
+
+msgid "Sony"
+msgstr "Sony"
+
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+msgid "Bose"
+msgstr "Bose"
+
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+msgid "Installed"
+msgstr "Terinstal"
+
+msgid "Update Extension"
+msgstr "Perbarui Ekstensi"
+
+msgid "Update BudsLink"
+msgstr "Perbarui BudsLink"
+
+msgid "Not Installed"
+msgstr "Belum Terinstal"
+
+msgid "Refresh"
+msgstr "Segarkan"
+
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Tetapkan warna untuk %d – %d%%"
+
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Atur warna untuk rentang tingkat baterai %d – %d%%"
+
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"Perangkat Bluetooth tertentu tidak melaporkan tingkat baterai hingga fitur "
+"eksperimental BlueZ diaktifkan pada sistem. Lihat <a href=\"%s\">Readme</a> "
+"untuk detail."
+
+msgid "Alias"
+msgstr "Alias"
+
+msgid "Device Alias"
+msgstr "Alias Perangkat"
+
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr ""
+"Hapus informasi perangkat: Tombol tersedia setelah perangkat UPower dihapus"
+
+msgid "(Offline)"
+msgstr "(Offline)"
+
+msgid "(Online)"
+msgstr "(Online)"
+
+msgid "GNU General Public License, version 3 or later"
+msgstr "GNU General Public License, versi 3 atau yang lebih baru"
+
+#, javascript-format
+msgid "© %s %s"
+msgstr "© %s %s"
+
+#, javascript-format
+msgid ""
+"This application comes with absolutely no warranty. See the <a "
+"href=\"%s\">%s</a> for details."
+msgstr ""
+"Aplikasi ini hadir tanpa jaminan apa pun. Lihat <a href=\"%s\">%s</a> untuk "
+"detail."
+
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Indikator Tunggal, Tombol Panel, Menu Cepat, Seni Album"
+
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Beberapa Indikator, Widget Baterai Melingkar"
+
+msgid "Icon "
+msgstr "Ikon "
+
+msgid "Battery 1 Icon"
+msgstr "Ikon Baterai 1"
+
+msgid "Battery 2 Icon"
+msgstr "Ikon Baterai 2"
+
+msgid "Battery 3 Icon"
+msgstr "Ikon Baterai 3"
+
+msgid "Battery Service (BAS)"
+msgstr "Layanan Baterai (BAS)"
+
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "Tombol tersedia setelah menonaktifkan mode %s"
+
+msgid "UPower"
+msgstr "UPower"
+
+msgid "Enable UPower Devices"
+msgstr "Aktifkan Perangkat UPower"
+
+msgid "Enable indicator for UPower devices"
+msgstr "Aktifkan indikator untuk perangkat UPower"
+
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Perangkat UPower tertentu, seperti mouse, papan ketik nirkabel 2,4 GHz, dan "
+"sebagainya, dapat melaporkan tingkat baterai jika didukung oleh kernel atau "
+"driver pihak ketiga. Aktifkan opsi ini untuk menampilkan status baterainya "
+"di baki sistem GNOME."
+
+msgid "Configuration by Device"
+msgstr "Konfigurasi Berdasarkan Perangkat"
+
+msgid "Note: General settings override device-specific settings"
+msgstr "Catatan: Pengaturan umum mengesampingkan pengaturan khusus perangkat"
+
+msgid "No compatible device found!"
+msgstr "Tidak ada perangkat yang kompatibel ditemukan!"
+
+msgid "Battery Widget Settings"
+msgstr "Pengaturan Widget Baterai"
+
+msgid "Indicator Widget Settings"
+msgstr "Pengaturan Widget Indikator"
+
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+"Pengaturan Widget Baterai Indikator hanya tersedia untuk mode Baki Sistem "
+"atau mode Tombol Panel dengan beberapa indikator"
+
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr "Tampilkan ikon saja (Sembunyikan Bilah/Titik)"
+
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+"Menyembunyikan indikator tingkat baterai pada ikon. Padukan dengan "
+"persentase teks untuk informasi baterai"
+
+msgid "Display battery percentage as text"
+msgstr "Tampilkan persentase baterai sebagai teks"
+
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr "Menampilkan persentase baterai di samping ikon perangkat Bluetooth"
+
+msgid "Battery Level Indicator Type"
+msgstr "Jenis Indikator Tingkat Baterai"
+
+msgid "Dots offer better visibility"
+msgstr "Titik memberikan visibilitas yang lebih baik"
+
+msgid "Battery Bar Position"
+msgstr "Posisi Bilah Baterai"
+
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr "Pilih lokasi tampilan bilah baterai relatif terhadap ikon perangkat"
+
+msgid "Device Icon Size"
+msgstr "Ukuran Ikon Perangkat"
+
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+"Sesuaikan ukuran ikon perangkat yang ditampilkan di atas indikator tingkat "
+"baterai"
+
+msgid "Battery Indicator Color Scheme"
+msgstr "Skema Warna Indikator Baterai"
+
+msgid "Choose color scheme for level bar/dots"
+msgstr "Pilih skema warna untuk bilah/titik tingkat baterai"
+
+msgid "Circle Widget Settings"
+msgstr "Pengaturan Widget Lingkaran"
+
+msgid "Circle Widget Color Scheme"
+msgstr "Skema Warna Widget Lingkaran"
+
+msgid "Choose color scheme for battery circle widget"
+msgstr "Pilih skema warna untuk widget lingkaran baterai"
+
+msgid "Battery Level Bar"
+msgstr "Bilah Tingkat Baterai"
+
+msgid "Battery Level Dot"
+msgstr "Titik Tingkat Baterai"
+
+msgid "Left"
+msgstr "Kiri"
+
+msgid "Right"
+msgstr "Kanan"
+
+msgid "Below"
+msgstr "Di Bawah"
+
+msgid "Symbolic"
+msgstr "Simbolik"
+
+msgid "Colored"
+msgstr "Berwarna"
+
+msgid "Customized"
+msgstr "Disesuaikan"
+
+msgid "Device"
+msgstr "Perangkat"
+
+msgid "No Bluetooth device paired!"
+msgstr "Tidak ada perangkat Bluetooth yang dipasangkan!"
+
+msgid "About"
+msgstr "Tentang"
+
+msgid "Read me"
+msgstr "Baca Saya"
+
+msgid "Report an Issue"
+msgstr "Laporkan Masalah"
+
+msgid "Translations"
+msgstr "Terjemahan"
+
+msgid "View sources on Github"
+msgstr "Lihat kode sumber di GitHub"
+
+msgid "Legal"
+msgstr "Legal"
+
+msgid "Weblate"
+msgstr "Weblate"
+
+msgid "Online Tutorials"
+msgstr "Tutorial Daring"
+
+msgid "Note!"
+msgstr "Catatan!"
+
+msgid "Quick Menu Settings"
+msgstr "Pengaturan Menu Cepat"
+
+msgid "Modify Bluetooth device menu"
+msgstr "Ubah menu perangkat Bluetooth"
+
+msgid "Add battery information and device controls to the menu"
+msgstr "Tambahkan informasi baterai dan kontrol perangkat ke menu"
+
+msgid "Enable popup submenu widget mode"
+msgstr "Aktifkan mode widget submenu pop-up"
+
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Menambahkan submenu yang menampilkan tingkat baterai dan kontrol lainnya "
+"(ANC) jika tersedia"
+
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Tampilkan ikon baterai untuk perangkat Bluetooth"
+
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+"Menampilkan ikon pada menu pop-up untuk tingkat baterai perangkat Bluetooth"
+
+msgid "Show Bluetooth device battery percentage"
+msgstr "Tampilkan persentase baterai perangkat Bluetooth"
+
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr ""
+"Menampilkan persentase tingkat baterai perangkat Bluetooth dalam bentuk teks"
+
+msgid "Display battery level icon before text"
+msgstr "Tampilkan ikon tingkat baterai sebelum teks"
+
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Menukar posisi ikon tingkat baterai dan teks persentase"
+
+msgid "Sort By History"
+msgstr "Urutkan Berdasarkan Riwayat"
+
+msgid "Sort devices by connection history"
+msgstr "Urutkan perangkat berdasarkan riwayat koneksi"
+
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Aktifkan untuk mengurutkan perangkat berdasarkan riwayat koneksi, atau "
+"nonaktifkan untuk mengurutkannya berdasarkan status koneksi dan alias"
+
+msgid "Bluetooth System Indicator Settings"
+msgstr "Pengaturan Indikator Sistem Bluetooth"
+
+msgid "Bluetooth Connection Status Indicator"
+msgstr "Indikator Status Koneksi Bluetooth"
+
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+"Sembunyikan secara kondisional: Ditampilkan hanya ketika tidak ada indikator "
+"lain yang terkait dengan Bluetooth"
+
+msgid "Battery Indicator Settings"
+msgstr "Pengaturan Indikator Baterai"
+
+msgid "Choose Indicator mode"
+msgstr "Pilih mode Indikator"
+
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+"Nonaktif: Tidak ada indikator baterai.\n"
+"Indikator Sistem: Ikon baterai di bilah atas.\n"
+"Tombol Panel: Ikon baterai dengan menu."
+
+msgid "Panel Button Mode"
+msgstr "Mode Tombol Panel"
+
+msgid "Panel button indicator mode."
+msgstr "Mode indikator tombol panel."
+
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+"Aktif: Tampilkan satu perangkat yang dipilih. Nonaktif: Tampilkan semua "
+"perangkat"
+
+msgid "Indicator Settings"
+msgstr "Pengaturan Indikator"
+
+msgid "Show Multiple Battery Indicators per Device"
+msgstr "Tampilkan Beberapa Indikator Baterai per Perangkat"
+
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+"Untuk perangkat dengan beberapa baterai, jika diaktifkan, tampilkan "
+"indikator terpisah untuk setiap baterai. Jika dinonaktifkan, tampilkan satu "
+"indikator yang mewakili tingkat baterai perangkat yang paling kritis "
+"(terendah)."
+
+msgid "Show Popup on Hover"
+msgstr "Tampilkan Pop-up saat Disorot"
+
+msgid "Show Detailed Info on Hover"
+msgstr "Tampilkan Informasi Rinci saat Disorot"
+
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"Menampilkan pop-up berisi informasi dan kontrol baterai ketika penunjuk "
+"tetikus berada di atas indikator selama jeda waktu yang ditentukan"
+
+msgid "Hover Activation Delay"
+msgstr "Jeda Aktivasi saat Disorot"
+
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+"Tentukan jumlah detik penunjuk tetikus harus berada di atas indikator "
+"sebelum informasi rinci ditampilkan."
+
+msgid "Tooltips"
+msgstr "Tooltip"
+
+msgid "Enable tooltips"
+msgstr "Aktifkan tooltip"
+
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr "Tampilkan tooltip saat menyorot tombol tanpa label"
+
+msgid "Default Behaviour"
+msgstr "Perilaku Default"
+
+msgid "Hide Always"
+msgstr "Selalu Sembunyikan"
+
+msgid "Hide Conditionally"
+msgstr "Sembunyikan Secara Kondisional"
+
+msgid "Off"
+msgstr "Nonaktif"
+
+msgid "System Tray"
+msgstr "Baki Sistem"
+
+msgid "Panel Button"
+msgstr "Tombol Panel"
+
+msgid "BudsLink Companion"
+msgstr "Pendamping BudsLink"
+
+msgid "Enable BudsLink integration"
+msgstr "Aktifkan integrasi BudsLink"
+
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"Berfungsi sebagai pendamping aplikasi BudsLink, yang berjalan di latar "
+"belakang untuk menyediakan fitur tambahan bagi headphone dan earbud yang "
+"didukung"
+
+msgid "Hide from Background Apps"
+msgstr "Sembunyikan dari Aplikasi Latar Belakang"
+
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "Sembunyikan BudsLink dari daftar Aplikasi Latar Belakang GNOME"
+
+msgid "Installation Status"
+msgstr "Status Instalasi"
+
+msgid "BudsLink Installation Status"
+msgstr "Status Instalasi BudsLink"
+
+msgid "BudsLink on Flathub"
+msgstr "BudsLink di Flathub"
+
+msgid "BudsLink Documentation"
+msgstr "Dokumentasi BudsLink"
+
+msgid "Experimental"
+msgstr "Eksperimental"
+
+msgid "Battery Service (BAS) Settings"
+msgstr "Pengaturan Layanan Baterai (BAS)"
+
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Aktifkan Pelaporan Layanan Baterai GATT"
+
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+"Tampilkan tingkat baterai untuk perangkat Bluetooth menggunakan GATT Battery "
+"Service (BAS)."
+
+msgid "No compatible device paired!"
+msgstr "Tidak ada perangkat yang kompatibel dipasangkan!"
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Ikon baki. Oleh Jonas Kümmerlin, Marco Trevisan, dan banyak penulis lainnya"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Tingkat baterai Bluetooth. Oleh maniacx dan para kontributor"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr ""
+"Penyembunyian bilah. Oleh Thomas Vogt, Mathieu Bidon, dan para kontributor"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Gagasan bilah tembus pandang. Oleh Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "Elemen jendela pengaturan ini, melalui Tare Dock. Oleh NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Tautan"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "Repositori GitHub"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Kredit"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr ""
+"Tare Topbar menggabungkan karya proyek-proyek ini menjadi satu ekstensi"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Penafian"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar adalah proyek sumber terbuka yang independen. Proyek-proyek di "
+"atas tidak memberikan dukungan untuknya: laporkan masalah Tare Topbar ke "
+"Tare Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Bilah atas tembus pandang yang bersembunyi, dengan ikon baki dan tingkat "
+"baterai Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Grup"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "Bilahnya bening, dengan latar di belakang setiap grup butir"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Seluruh Bilah"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "Bilah diwarnai dari tepi ke tepi"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Tampilan"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Bilah Atas Tembus Pandang"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "Gambar latar terlihat di belakang butir atau di belakang seluruh bilah"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Latar Belakang"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Di Belakang"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Sesuaikan dengan yang Ada di Belakang"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "Latar mengambil warna utama jendela atau gambar latar di belakangnya"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Warna"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Hitam cocok dengan sebagian besar gambar latar"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% hanya menampilkan gambar latar, 100% adalah warna solid"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Radius Sudut"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Jendela"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Isi Bilah di Dekat Jendela"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr ""
+"Saat sebuah jendela mencapai bilah, misalnya jendela yang dimaksimalkan"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Opasitas di Dekat Jendela"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Ringkasan"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Tampilan Sama di Ringkasan"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Mati: ringkasan menampilkan bilah seperti yang digambar GNOME di sana"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Tingkat baterai di menu Bluetooth pada Pengaturan Cepat"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Tingkat baterai di bilah"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Bentuk, ukuran, dan warna ikon baterai"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr ""
+"Pilih ikon setiap perangkat yang dipasangkan, atau kecualikan salah satunya"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr ""
+"Tetikus, papan ketik, dan pengontrol yang melaporkan baterainya ke sistem"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Perangkat yang melaporkan baterainya melalui Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Earbud dengan tingkat untuk setiap earbud dan wadahnya"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Tingkat Baterai Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Lihat sisa baterai headphone, tetikus, atau papan ketik Anda"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Perangkat"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Tetap"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Sembunyi"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Sembunyikan Bilah Atas"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "Bilah bergeser pergi dan memberikan ruangnya kepada jendela Anda"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Kapan bilah menyingkir"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Mati: bilah selalu tersembunyi"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Tepi Layar"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Apa yang memunculkan bilah kembali"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Dorongan Tepi"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Seberapa kuat penunjuk harus mendorong tepi layar"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Waktu Dorongan Tepi"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "Dorongan harus terjadi dalam waktu ini"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Untuk tema yang menggambar sudut layar membulat di bawah bilah"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Geseran di Tepi Layar"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Geseran untuk Ringkasan"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Tampilkan Bilah"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Kombinasi tombol yang memunculkan bilah kembali"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Sembunyi Lagi Setelah"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Matikan"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s masih aktif"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Tugasnya sama, jadi bagian Tare Topbar ini menunggu sampai Anda mematikannya"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Atur ulang semua di grup ini"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Atur Pintasan"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Tekan kombinasi tombol, mis. Super+Alt+T\n"
+"Esc membatalkan, Backspace menghapus"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Tidak ada"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Hapus pintasan"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Otomatis"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Baki"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Ikon Baki"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr ""
+"Aplikasi yang tetap berjalan di latar belakang menampilkan ikonnya di bilah"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Ikon"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Tampilan Ikon"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% membuat semua ikon abu-abu"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Beri ikon lain untuk ikon baki sebuah aplikasi"
+
+# Machine translation, not reviewed.
+msgid "Opacity"
+msgstr "Opasitas"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Sembunyikan bilah hanya saat jendela memakai ruangnya"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Hanya saat jendela aktif memakai ruangnya"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Tampilkan bilah saat tetikus mendekati tepi layar"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "Dalam hal itu, tampilkan bilah juga saat layar penuh"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "Dalam hal itu, tampilkan juga ringkasan"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Biarkan sudut aktif tetap peka, bahkan saat bilah tersembunyi"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Tampilkan bilah di ringkasan"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Pertahankan sudut membulat saat bilah atas tersembunyi"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Animasi"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Pintasan papan ketik"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Menekan pintasan lagi akan menyembunyikan bilah"
+
+# Machine translation, not reviewed.
+msgid "Center"
+msgstr "Tengah"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Perataan Horizontal Baki"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Mode Ringkas"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Merapatkan jarak antarindikator baki"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Aktifkan dukungan ikon baki lama"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Menambahkan ikon baki X11 lama ke bilah"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Ukuran Ikon"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Desaturasi"
+
+# Machine translation, not reviewed.
+msgid "Brightness"
+msgstr "Kecerahan"
+
+# Machine translation, not reviewed.
+msgid "Contrast"
+msgstr "Kontras"
+
+# Machine translation, not reviewed.
+msgid "Custom Icons"
+msgstr "Ikon Khusus"
+
+#~ msgid "Reported from enhanced device service"
+#~ msgstr "Dilaporkan dari layanan perangkat yang ditingkatkan"
+
+#~ msgid "This is an enhanced device"
+#~ msgstr "Ini adalah perangkat yang ditingkatkan"
+
+#~ msgid ""
+#~ "Icon selection if available are in Enhanced device per device settings"
+#~ msgstr ""
+#~ "Pilihan ikon, jika tersedia, berada pada pengaturan per perangkat untuk "
+#~ "perangkat yang ditingkatkan"

@@ -1,0 +1,137 @@
+- `lib/bluezDeviceProxy.js`, `lib/enhancedDeviceSupportManager.js`, `lib/bluetoothToggle.js`
+  and `lib/devices/gattBas/gattBasDevices.js`: the manager keeps one BlueZ proxy for each
+  device and makes it without waiting for BlueZ. Upstream made a new one for every paired
+  device on every sync, and the shell stood still until BlueZ had answered each of them. The
+  toggle makes the item of a device once its proxy is ready (`isDeviceKnown`), and the GATT
+  device takes the manager's proxy and does not make its own.
+
+diff --git a/src/bluetooth/lib/bluetoothToggle.js b/src/bluetooth/lib/bluetoothToggle.js
+--- a/src/bluetooth/lib/bluetoothToggle.js
++++ b/src/bluetooth/lib/bluetoothToggle.js
+@@ -482,6 +484,12 @@ export const BluetoothBatteryMeter = GObject.registerClass({
+                 continue;
+             }
+ 
++            // Tare Topbar: what kind of device this is comes from BlueZ, which is asked
++            // without waiting for the answer. The manager syncs again when the answer is
++            // there, and the item is made then.
++            if (this.enhancedDeviceManager && !this.enhancedDeviceManager.isDeviceKnown(path))
++                continue;
++
+             const enhancedDeviceProps = this.enhancedDeviceManager?.onDeviceSync(
+                 path, dev.connected, dev.icon, dev.alias);
+ 
+diff --git a/src/bluetooth/lib/bluezDeviceProxy.js b/src/bluetooth/lib/bluezDeviceProxy.js
+--- a/src/bluetooth/lib/bluezDeviceProxy.js
++++ b/src/bluetooth/lib/bluezDeviceProxy.js
+@@ -20,3 +20,9 @@ const BluezDeviceProxy = Gio.DBusProxy.makeProxyWrapper(BluezDeviceInterface);
+ export function getBluezDeviceProxy(path) {
+     return  new BluezDeviceProxy(Gio.DBus.system, 'org.bluez', path);
+ }
++
++// Tare Topbar: the same proxy, made without waiting for BlueZ to answer. Its properties read
++// as empty until onReady is called, and stay empty if BlueZ did not answer.
++export function getBluezDeviceProxyAsync(path, onReady) {
++    return new BluezDeviceProxy(Gio.DBus.system, 'org.bluez', path, onReady);
++}
+diff --git a/src/bluetooth/lib/devices/gattBas/gattBasDevices.js b/src/bluetooth/lib/devices/gattBas/gattBasDevices.js
+--- a/src/bluetooth/lib/devices/gattBas/gattBasDevices.js
++++ b/src/bluetooth/lib/devices/gattBas/gattBasDevices.js
+@@ -18,7 +18,7 @@ export function isGattBas(bluezDeviceProxy) {
+ export const GattBasDevices = GObject.registerClass({
+     GTypeName: 'TareTopbarBluetooth_GattBasDevices',
+ }, class GattBasDevices extends GObject.Object {
+-    _init(settings, devicePath, icon, updateDeviceMapCb) {
++    _init(settings, devicePath, icon, updateDeviceMapCb, bluezDeviceProxy = null) {
+         super._init();
+         this._settings = settings;
+         this._devicePath = devicePath;
+@@ -31,7 +31,9 @@ export const GattBasDevices = GObject.registerClass({
+             updateBatteryProps: this.updateBatteryProps.bind(this),
+         };
+ 
+-        this._bluezDeviceProxy = getBluezDeviceProxy(this._devicePath);
++        // Tare Topbar: the manager hands over the proxy it already has, so that the shell
++        // does not have to wait for BlueZ here.
++        this._bluezDeviceProxy = bluezDeviceProxy ?? getBluezDeviceProxy(this._devicePath);
+         const servicesResolved = this._bluezDeviceProxy.ServicesResolved;
+         if (!servicesResolved) {
+             this._bluezSignalId = this._bluezDeviceProxy.connect(
+diff --git a/src/bluetooth/lib/enhancedDeviceSupportManager.js b/src/bluetooth/lib/enhancedDeviceSupportManager.js
+--- a/src/bluetooth/lib/enhancedDeviceSupportManager.js
++++ b/src/bluetooth/lib/enhancedDeviceSupportManager.js
+@@ -1,7 +1,7 @@
+ 'use strict';
+ import GObject from 'gi://GObject';
+ 
+-import {getBluezDeviceProxy} from './bluezDeviceProxy.js';
++import {getBluezDeviceProxyAsync} from './bluezDeviceProxy.js';
+ import {DbusClient} from './dbusClient.js';
+ import {isBudsLink, DeviceTypeBudsLink} from './devices/budslink/companionDevices.js';
+ import {isGfps, DeviceTypeGfpsLink} from './devices/budslink/gfpsDevice.js';
+@@ -17,6 +17,32 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
+         this._extPath = toggle.extPath;
+         this._deviceMap = new Map();
+         this._companionMap = new Map();
++        this._bluezProxies = new Map();
++    }
++
++    // Tare Topbar: one proxy for each device, made without waiting for BlueZ and then kept.
++    // Upstream made a new one for every device on every sync, and the shell stood still
++    // until BlueZ had answered each of them.
++    _bluezProxy(path) {
++        let entry = this._bluezProxies.get(path);
++        if (!entry) {
++            entry = {ready: false, proxy: null};
++            this._bluezProxies.set(path, entry);
++            entry.proxy = getBluezDeviceProxyAsync(path, () => {
++                if (entry.ready || this._bluezProxies.get(path) !== entry)
++                    return;
++                entry.ready = true;
++                this._toggle.sync();
++            });
++        }
++        return entry;
++    }
++
++    // Tare Topbar: false until BlueZ has said what the device is, or has failed to. The
++    // toggle makes the item of a device only after that, because the kind of item is chosen
++    // when it is made and does not change later.
++    isDeviceKnown(path) {
++        return this._bluezProxy(path).ready;
+     }
+ 
+     updateDeviceMapCb(path, dataHandler, alias = null) {
+@@ -50,7 +76,7 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
+             deviceProps.connected = connected;
+         }
+ 
+-        const bluezDeviceProxy = getBluezDeviceProxy(path);
++        const bluezDeviceProxy = this._bluezProxy(path).proxy;
+ 
+         const deviceModes = [
+             {
+@@ -95,7 +121,7 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
+                 } else if (deviceProps.type === DeviceTypeGattBas) {
+                     deviceProps.enhancedDevice =
+                         new GattBasDevices(this._settings, path, deviceProps.deviceIcon,
+-                            this.updateDeviceMapCb.bind(this));
++                            this.updateDeviceMapCb.bind(this), this._bluezProxy(path).proxy);
+                 }
+             } else if (!deviceProps.connected && deviceProps.enhancedDevice) {
+                 this._destroyEnhancedDevice(path);
+@@ -199,6 +225,7 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
+ 
+         this._destroyEnhancedDevice(path);
+         this._deviceMap.delete(path);
++        this._bluezProxies.delete(path);
+     }
+ 
+     destroy() {
+@@ -207,5 +234,6 @@ export const EnhancedDeviceSupportManager = GObject.registerClass({
+         const paths = Array.from(this._deviceMap.keys());
+         for (const path of paths)
+             this._removedEnhancedDevice(path);
++        this._bluezProxies.clear();
+     }
+ });

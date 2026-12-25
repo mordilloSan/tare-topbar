@@ -1,17 +1,122 @@
-.PHONY: help check test
+# Checks, tests, installs and packs Tare Topbar. Run "make" to list the targets.
+# Needs: glib-compile-schemas and msgfmt (check, build, install, pack), shellcheck and shfmt (check),
+#        gjs (test), zip (pack), gnome-shell (try)
+
+SHELL := bash
+.SHELLFLAGS := -euo pipefail -c
+
+# Also the gettext domain. Both must match metadata.json.
+UUID := tare-topbar@tare-os
+INSTALL_DIR := $(HOME)/.local/share/gnome-shell/extensions/$(UUID)
+
+STAGE := build/$(UUID)
+ZIP := build/$(UUID).zip
+
+# Everything that ships, besides the stylesheet, the schemas and the compiled translations.
+SHIPPED := metadata.json extension.js prefs.js src icons LICENSE NOTICE
+
+# The shell loads one stylesheet. The Bluetooth part brings its own, which the build adds to ours.
+STYLESHEETS := stylesheet.css src/bluetooth/stylesheet.css
+
+SCRIPTS := tools/vendor.sh tools/merge-translations.sh tools/try.sh $(wildcard tools/try/*.sh) \
+	.github/scripts/install-build-tools.sh .github/scripts/stamp-version.sh
+
 .DEFAULT_GOAL := help
+.PHONY: help check test try install uninstall pack clean build
 
-# Read here, before any include, so it names this file even when MAKEFILES loads others.
-THIS_MAKEFILE := $(lastword $(MAKEFILE_LIST))
+# Quiet by default: a target prints what it is doing and a ✓ or ✗ for each step.
+# "make V=1 <target>" also shows every command, and "make V=1 test" names every test.
+ifndef V
+.SILENT:
+endif
 
-# The Check workflow runs make check and make test on every pull request.
-# Replace each recipe below once the project has something to lint or test.
+# Colours only when the output is a terminal, and never when NO_COLOR is set.
+ifdef MAKE_TERMOUT
+ifndef NO_COLOR
+CYAN := \033[1;36m
+GREEN := \033[1;32m
+RED := \033[1;31m
+RESET := \033[0m
+endif
+endif
+
+SAY := printf '%b\n'
+
+# $(call step,<label>,<command>) runs the command, then prints the label with a ✓, or with a ✗ if it failed.
+# The command runs in a subshell so that a failure anywhere in it counts, also inside a loop or an "a && b" list.
+# The label cannot hold a comma or a single quote, and the command cannot hold a comma.
+step = trap 'printf "%b\n" "   $(RED)✗$(RESET) $(1)" >&2' ERR; \
+	( $(2) ); \
+	$(SAY) "   $(GREEN)✓$(RESET) $(1)"
+
+# The package that has a tool, where the two are not named alike.
+package_msgfmt := gettext
+package_glib-compile-schemas := libglib2.0-bin
+
+# need-<tool> stops with the package to install when the tool is missing.
+# A target lists these first, so that a missing tool is reported before any work is done.
+need-%:
+	command -v $* >/dev/null || { $(SAY) "$(RED)❌ $* is not installed: sudo apt install $(or $(package_$*),$*)$(RESET)" >&2; exit 1; }
 
 help: ## List the targets
-	@awk 'BEGIN {FS = ":.*## "} /^[a-zA-Z_-]+:.*## / {printf " %-6s %s\n", $$1, $$2}' $(THIS_MAKEFILE)
+	@awk -F ':.*## ' '/^[a-z]+:.*## / { printf "  make %-10s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
 
-check: ## Lint the code
-	@echo ' Nothing to check yet.'
+check: need-glib-compile-schemas need-msgfmt need-shellcheck need-shfmt ## Check the schemas, the translations and the scripts
+	@$(SAY) "$(CYAN)🔎 Checking...$(RESET)"
+	$(call step,Schemas,glib-compile-schemas --strict --dry-run schemas)
+	$(call step,Translations,for po in po/*.po; do msgfmt --check-format -o /dev/null "$$po"; done)
+	$(call step,Scripts,shellcheck $(SCRIPTS) && shfmt -d $(SCRIPTS))
 
-test: ## Run the tests
-	@echo ' Nothing to test yet.'
+test: need-gjs ## Run the unit tests
+	@$(SAY) "$(CYAN)🧪 Running the unit tests...$(RESET)"
+	$(call step,Unit tests,gjs -m tests/run.js $(if $(V),--verbose))
+
+# What a run printed is kept in build/try, and the facts that failed are shown.
+try_step = $(call step,$(1),mkdir -p build/try && $(2) > build/try/$(1).txt 2>&1 || { grep -E "^(FAIL|try:)" build/try/$(1).txt >&2; exit 1; })
+
+try: need-gnome-shell need-gjs ## Run the extension and the scenarios of tools/try in a GNOME Shell of their own
+	@$(SAY) "$(CYAN)🧪 Trying the extension in a GNOME Shell of its own...$(RESET)"
+	$(call try_step,start,tools/try.sh)
+	$(call try_step,transparency,tools/try.sh tools/try/transparency.sh)
+	$(call try_step,matching,tools/try.sh tools/try/matching.sh)
+	$(call try_step,matching-150,TRY_MONITOR=1920x1080 tools/try.sh tools/try/matching.sh 1.5)
+	$(call try_step,matching-second-screen,TRY_MONITOR="1280x720 1280x720" tools/try.sh tools/try/matching.sh 1 1)
+	$(call try_step,hide,tools/try.sh tools/try/hide.sh)
+	$(call try_step,tray,tools/try.sh tools/try/tray.sh)
+	$(call try_step,bluetooth,tools/try.sh tools/try/bluetooth.sh)
+
+install: need-glib-compile-schemas need-msgfmt build ## Install your local copy into GNOME Shell
+	@$(SAY) "$(CYAN)🚀 Installing to $(INSTALL_DIR)...$(RESET)"
+	$(call step,Compile the schemas,glib-compile-schemas $(STAGE)/schemas)
+	$(call step,Remove the previous install,$(RM) -r "$(INSTALL_DIR)")
+	$(call step,Copy the build,mkdir -p "$(INSTALL_DIR)" && cp -R $(STAGE)/. "$(INSTALL_DIR)/")
+	@$(SAY) "$(GREEN)✅ Installed. Log out and back in to load it.$(RESET)"
+
+uninstall: ## Remove the local install
+	@$(SAY) "$(CYAN)🧹 Uninstalling...$(RESET)"
+	$(call step,Remove $(INSTALL_DIR),$(RM) -r "$(INSTALL_DIR)")
+
+# The schemas are not compiled here: "gnome-extensions install" does that.
+pack: need-zip check test build ## Run the checks and the tests, then build the extension zip in build/
+	@$(SAY) "$(CYAN)📦 Packing $(ZIP)...$(RESET)"
+	$(call step,Remove the previous zip,$(RM) $(ZIP))
+	$(call step,Zip the build,cd $(STAGE) && zip -qr ../$(UUID).zip .)
+	@$(SAY) "$(GREEN)✅ Packed $(ZIP)$(RESET)"
+
+clean: ## Remove build files
+	@$(SAY) "$(CYAN)🧹 Cleaning...$(RESET)"
+	$(call step,Remove build,$(RM) -r build)
+
+# install and pack both start from this. "build" is also a folder, so it must stay in .PHONY.
+build: need-msgfmt ## Collect the files that ship in build/ and compile the translations
+	@$(SAY) "$(CYAN)📦 Building $(STAGE)...$(RESET)"
+	$(call step,Empty the build folder,$(RM) -r $(STAGE) && mkdir -p $(STAGE)/schemas)
+	$(call step,Copy the extension files,cp -R $(SHIPPED) $(STAGE)/)
+	$(call step,Join the stylesheets,cat $(STYLESHEETS) > $(STAGE)/stylesheet.css)
+	$(call step,Copy the schemas,cp schemas/*.gschema.xml schemas/*.gschema.override $(STAGE)/schemas/)
+	$(call step,Compile the translations,for po in po/*.po; do \
+		dir=$(STAGE)/locale/$$(basename "$$po" .po)/LC_MESSAGES; \
+		mkdir -p "$$dir"; \
+		msgfmt "$$po" -o "$$dir/$(UUID).mo"; \
+	done)
+	@$(SAY) "$(GREEN)✅ Built $(STAGE)$(RESET)"

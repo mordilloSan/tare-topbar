@@ -1,0 +1,46 @@
+/*
+ * Tare Topbar.
+ *
+ * The build adds the stylesheet of the Bluetooth battery levels (src/bluetooth/stylesheet.css)
+ * below this one.
+ */
+
+/*
+ * The see-through bar. The colour is on the box that holds the bar, set from the settings
+ * (src/modules/TransparencyModule.js), so the bar itself has to be clear: on the desktop,
+ * where the theme makes it solid, and in the overview.
+ */
+#panel.tare-topbar-see-through,
+#panel.tare-topbar-see-through:overview {
+    background-color: transparent;
+    background-gradient-direction: none;
+    box-shadow: none;
+}
+
+/*
+ * Dark text for a group of items whose background matches something light behind the bar
+ * ("Match What Is Behind"). The class is on the group; the theme's own text is white.
+ */
+#panel .tare-topbar-dark-text .panel-button,
+#panel .tare-topbar-dark-text .panel-button.clock-display,
+#panel:overview .tare-topbar-dark-text .panel-button {
+    color: #222226;
+}
+
+#panel .tare-topbar-dark-text .panel-button:focus,
+#panel .tare-topbar-dark-text .panel-button:hover,
+#panel .tare-topbar-dark-text .panel-button.clock-display:focus .clock,
+#panel .tare-topbar-dark-text .panel-button.clock-display:hover .clock {
+    box-shadow: inset 0 0 0 100px rgba(34, 34, 38, 0.12);
+}
+
+#panel .tare-topbar-dark-text .panel-button:active,
+#panel .tare-topbar-dark-text .panel-button:checked,
+#panel .tare-topbar-dark-text .panel-button.clock-display:active .clock,
+#panel .tare-topbar-dark-text .panel-button.clock-display:checked .clock {
+    box-shadow: inset 0 0 0 100px rgba(34, 34, 38, 0.2);
+}
+
+#panel .tare-topbar-dark-text .panel-button#panelActivities .workspace-dot {
+    background-color: #222226;
+}

@@ -1,0 +1,22 @@
+- `panelVisibilityManager.js`: `_disablePressureBarrier()` also destroys the `PressureBarrier`
+  and disconnects its handler. A new one is made on every change of monitors or of a pressure
+  setting, and the old ones stayed until the extension was turned off.
+
+diff --git a/src/hide/panelVisibilityManager.js b/src/hide/panelVisibilityManager.js
+--- a/src/hide/panelVisibilityManager.js
++++ b/src/hide/panelVisibilityManager.js
+@@ -403,6 +411,14 @@ export class PanelVisibilityManager {
+             this._panelBarrier.destroy();
+             this._panelBarrier = null;
+         }
++
++        // Tare Topbar: _initPressureBarrier() makes a new PressureBarrier each
++        // time. Without this, the old one and its handler stayed until the
++        // extension was turned off, one more for every change of monitors or
++        // of a pressure setting.
++        this._signalsHandler.disconnectWithLabel("panelPressure");
++        this._panelPressure?.destroy();
++        this._panelPressure = null;
+     }
+ 
+     _initPressureBarrier() {

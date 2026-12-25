@@ -1,0 +1,1116 @@
+# Slovak translation for AppIndicatorExtension.
+# Copyright (C) 2022 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Jose Riha <jose1711 gmail com>, 2022.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-09-27 20:43+0200\n"
+"PO-Revision-Date: 2022-04-09 12:26+0200\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.0\n"
+"Last-Translator: Jose Riha <jose1711@gmail.com>\n"
+"Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
+"Language: sk\n"
+
+msgid "Opacity (min: 0, max: 255)"
+msgstr "Krytie (min: 0, max: 255)"
+
+msgid "Desaturation (min: 0.0, max: 1.0)"
+msgstr "Odfarbenie (min: 0.0, max: 1.0)"
+
+msgid "Brightness (min: -1.0, max: 1.0)"
+msgstr "Jas (min: -1.0, max: 1.0)"
+
+msgid "Contrast (min: -1.0, max: 1.0)"
+msgstr "Kontrast (min: -1.0, max: 1.0)"
+
+msgid "Icon size (min: 0, max: 96)"
+msgstr "Veľkosť ikon (min: 0, max: 96)"
+
+msgid "Tray horizontal alignment"
+msgstr "Vodorovné zarovnanie lišty"
+
+msgid "Center"
+msgstr "V strede"
+
+msgid "Left"
+msgstr "Vľavo"
+
+msgid "Right"
+msgstr "Vpravo"
+
+msgid "Indicator ID"
+msgstr "ID"
+
+msgid "Icon Name"
+msgstr "Názov ikony"
+
+msgid "Attention Icon Name"
+msgstr "Názov ikony s upozornením"
+
+msgid "Preferences"
+msgstr "Predvoľby"
+
+msgid "Custom Icons"
+msgstr "Vlastné ikony"
+
+msgid "Saturation"
+msgstr "Sýtosť"
+
+msgid "Brightness"
+msgstr "Jas"
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Opacity"
+msgstr "Krytie"
+
+msgid "Icon size"
+msgstr "Veľkosť ikony"
+
+msgid "Icon size in pixel"
+msgstr "Veľkosť ikony v pixeloch"
+
+msgid "Icon spacing"
+msgstr "Rozstupy medzi ikonami"
+
+msgid "Icon spacing within the tray"
+msgstr "Rozstupy medzi ikonami na lište"
+
+msgid "Position in tray"
+msgstr "Umiestnenie na lište"
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr "Nastavte, kde na lište sa má lišta ikon zobrazovať"
+
+msgid "Order in tray"
+msgstr "Poradie na lište"
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr "Nastavte, kde medzi ostatnými lištami sa má lišta ikon zobrazovať"
+
+msgid "Custom icons"
+msgstr "Vlastné ikony"
+
+msgid "Replace any icons with custom icons from themes"
+msgstr "Nahradiť ľubovoľné ikony vlastnými ikonami z motívov"
+
+msgid "Bluetooth Battery Meter"
+msgstr "Bluetooth Battery Meter"
+
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d pripojený"
+msgstr[1] "%d pripojené"
+msgstr[2] "%d pripojených"
+
+msgid "Expand submenu"
+msgstr "Rozbaliť podponuku"
+
+msgid "Disconnect"
+msgstr "Odpojiť"
+
+msgid "Connect"
+msgstr "Pripojiť"
+
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "Odpojiť %s"
+
+#, javascript-format
+msgid "Connect to %s"
+msgstr "Pripojiť k %s"
+
+msgid "Pin to panel"
+msgstr "Pripnúť na panel"
+
+msgid "Device settings"
+msgstr "Nastavenia zariadenia"
+
+msgid "Collapse submenu"
+msgstr "Zbaliť podponuku"
+
+msgid "Battery Status:"
+msgstr "Stav batérie:"
+
+msgid "Reported"
+msgstr "Nahlásené"
+
+msgid "Not Available"
+msgstr "Nedostupné"
+
+msgid "Reported from Battery Service (BAS)"
+msgstr "Nahlásené zo služby Battery Service (BAS)"
+
+msgid "Reported from BudsLink app"
+msgstr "Nahlásené z aplikácie BudsLink"
+
+msgid "Icon"
+msgstr "Ikona"
+
+msgid "Select Icon"
+msgstr "Vybrať ikonu"
+
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Vyberte ikonu použitú pre indikátor a rýchlu ponuku"
+
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr "Ikona sa dá nastaviť v nastaveniach služby Battery Service (BAS)"
+
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr "Pre zmenu ikony prejdite do nastavení služby Battery Service (BAS)"
+
+msgid "Icon can be configured in the BudsLink app"
+msgstr "Ikona sa dá nastaviť v aplikácii BudsLink"
+
+msgid "Open the BudsLink app to change the icon"
+msgstr "Otvorte aplikáciu BudsLink a zmeňte ikonu"
+
+msgid "Quick Menu"
+msgstr "Rýchla ponuka"
+
+msgid "Display Battery Level"
+msgstr "Zobraziť úroveň batérie"
+
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Zobraziť úroveň batérie v rýchlej ponuke Bluetooth panela"
+
+msgid "Indicator"
+msgstr "Indikátor"
+
+msgid "Configure Indicator"
+msgstr "Nastaviť indikátor"
+
+msgid "Choose how the indicator should behave"
+msgstr "Vyberte, ako sa má indikátor správať"
+
+msgid "Do not show Icon"
+msgstr "Nezobrazovať ikonu"
+
+msgid "Show Icon without Battery level"
+msgstr "Zobraziť ikonu bez úrovne batérie"
+
+msgid "Show Icon with Battery Level"
+msgstr "Zobraziť ikonu s úrovňou batérie"
+
+msgid "Hide Icon"
+msgstr "Skryť ikonu"
+
+msgid "Show Icon"
+msgstr "Zobraziť ikonu"
+
+msgid "Configure device."
+msgstr "Nastaviť zariadenie."
+
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Odstrániť informácie o zariadení: Tlačidlo je k dispozícii po zrušení "
+"spárovania zariadenia"
+
+msgid "(Removed)"
+msgstr "(Odstránené)"
+
+msgid "(Paired)"
+msgstr "(Spárované)"
+
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+"Nainštalujte si aplikáciu BudsLink z Flathubu, aby ste mohli sledovať stav "
+"batérie viacerých zariadení a využívať pokročilé funkcie, ako je regulácia "
+"hluku, ekvalizér a gestá, ak ich dané zariadenie podporuje"
+
+msgid "Currently supported earbuds and headbands are:"
+msgstr "Toto sú v súčasnosti podporované slúchadlá:"
+
+msgid "AirPods"
+msgstr "AirPods"
+
+msgid "Beats"
+msgstr "Beats"
+
+msgid "Sony"
+msgstr "Sony"
+
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy slúchadlá"
+
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+msgid "Bose"
+msgstr "Bose"
+
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+msgid "Installed"
+msgstr "Nainštalované"
+
+msgid "Update Extension"
+msgstr "Aktualizovať rozšírenie"
+
+msgid "Update BudsLink"
+msgstr "Aktualizovať BudsLink"
+
+msgid "Not Installed"
+msgstr "Nenainštalované"
+
+msgid "Refresh"
+msgstr "Obnoviť"
+
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Priradiť farbu pre %d – %d%%"
+
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Nastaviť farbu pre rozsah úrovne batérie %d – %d%%"
+
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"Niektoré Bluetooth zariadenia nehlásia úroveň batérie, kým nie sú v systéme "
+"povolené experimentálne funkcie Bluez. Podrobnosti nájdete v <a "
+"href=\"%s\">dokumentácii</a>."
+
+msgid "Alias"
+msgstr "Alias"
+
+msgid "Device Alias"
+msgstr "Prezývka zariadenia"
+
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr ""
+"Odstrániť informácie o zariadení: Tlačidlo je k dispozícii po odstránení "
+"zariadenia upower"
+
+msgid "(Offline)"
+msgstr "(Offline)"
+
+msgid "(Online)"
+msgstr "(Online)"
+
+msgid "GNU General Public License, version 3 or later"
+msgstr "GNU General Public License, verzia 3 alebo novšia"
+
+#, javascript-format
+msgid "© %s %s"
+msgstr "© %s %s"
+
+#, javascript-format
+msgid ""
+"This application comes with absolutely no warranty. See the <a "
+"href=\"%s\">%s</a> for details."
+msgstr ""
+"Na túto aplikáciu sa nevzťahuje žiadna záruka. Podrobnosti nájdete na "
+"stránke <a href=\"%s\">%s</a>."
+
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Jeden indikátor, Tlačidlo panela, Rýchla ponuka, Obal albumu"
+
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Viaceré indikátory, kruhové miniaplikácie batérie"
+
+msgid "Icon "
+msgstr "Ikona "
+
+msgid "Battery 1 Icon"
+msgstr "Ikona batérie 1"
+
+msgid "Battery 2 Icon"
+msgstr "Ikona batérie 2"
+
+msgid "Battery 3 Icon"
+msgstr "Ikona batérie 3"
+
+msgid "Battery Service (BAS)"
+msgstr "Služba batérie (BAS)"
+
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "Tlačidlo je dostupné po vypnutí režimu %s"
+
+msgid "UPower"
+msgstr "UPower"
+
+msgid "Enable UPower Devices"
+msgstr "Povoliť zariadenia UPower"
+
+msgid "Enable indicator for UPower devices"
+msgstr "Povoliť indikátor pre zariadenia UPower"
+
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Niektoré zariadenia UPower, ako napríklad bezdrôtová myš s frekvenciou 2,4 "
+"GHz, klávesnica atď., môžu hlásiť stav nabitia batérie, ak to podporuje "
+"jadro alebo ovládače tretích strán. Túto možnosť zapnite, ak chcete, aby sa "
+"stav ich batérie zobrazoval v systémovej lište GNOME."
+
+msgid "Configuration by Device"
+msgstr "Nastavenie podľa zariadenia"
+
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+"Poznámka: Všeobecné nastavenia majú prednosť pred nastaveniami špecifickými "
+"pre dané zariadenie"
+
+msgid "No compatible device found!"
+msgstr "Nenašlo sa žiadne kompatibilné zariadenie!"
+
+msgid "Battery Widget Settings"
+msgstr "Nastavenia miniaplikácie batérie"
+
+msgid "Indicator Widget Settings"
+msgstr "Nastavenia miniaplikácie indikátora"
+
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+"Nastavenia miniaplikácie indikátora batérie sú k dispozícii iba v režime "
+"systémovej lišty alebo v režime tlačidla na paneli s viacerými indikátormi"
+
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr "Zobraziť iba ikonu (skryť pruh/bodky)"
+
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+"Skryje indikátor stavu batérie na ikone. V kombinácii s textovým zobrazením "
+"percenta poskytuje informácie o stave batérie"
+
+msgid "Display battery percentage as text"
+msgstr "Zobraziť percento batérie ako text"
+
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr "Zobrazí percento batérie vedľa ikony Bluetooth zariadenia"
+
+msgid "Battery Level Indicator Type"
+msgstr "Typ indikátora úrovne batérie"
+
+msgid "Dots offer better visibility"
+msgstr "Bodky ponúkajú lepšiu viditeľnosť"
+
+msgid "Battery Bar Position"
+msgstr "Pozícia nabíjacieho prúžku batérie"
+
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr "Vyberte, kde sa má zobraziť pruh batérie vzhľadom na ikonu zariadenia"
+
+msgid "Device Icon Size"
+msgstr "Veľkosť ikony zariadenia"
+
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+"Upravte veľkosť ikony zariadenia zobrazenej nad indikátorom úrovne batérie"
+
+msgid "Battery Indicator Color Scheme"
+msgstr "Farebná schéma indikátora batérie"
+
+msgid "Choose color scheme for level bar/dots"
+msgstr "Vyberte farebnú schému pre prúžok/bodky úrovne"
+
+msgid "Circle Widget Settings"
+msgstr "Nastavenia kruhovej miniaplikácie"
+
+msgid "Circle Widget Color Scheme"
+msgstr "Farebná schéma kruhovej miniaplikácie"
+
+msgid "Choose color scheme for battery circle widget"
+msgstr ""
+"Vyberte farebnú schému pre kruhovú miniaplikáciu s indikátorom stavu batérie"
+
+msgid "Battery Level Bar"
+msgstr "Úroveň batérie - Pruh"
+
+msgid "Battery Level Dot"
+msgstr "Úroveň batérie - Bodka"
+
+msgid "Below"
+msgstr "Naspodu"
+
+msgid "Symbolic"
+msgstr "Symbolická"
+
+msgid "Colored"
+msgstr "Farebný"
+
+msgid "Customized"
+msgstr "Prispôsobené"
+
+msgid "Device"
+msgstr "Zariadenie"
+
+msgid "No Bluetooth device paired!"
+msgstr "Nie je spárované žiadne zariadenie Bluetooth!"
+
+msgid "About"
+msgstr "O aplikácii"
+
+msgid "Read me"
+msgstr "Dokumentácia"
+
+msgid "Report an Issue"
+msgstr "Nahlásiť problém"
+
+msgid "Translations"
+msgstr "Preklady"
+
+msgid "View sources on Github"
+msgstr "Zobraziť zdrojové kódy na stránke GitHub"
+
+msgid "Legal"
+msgstr "Právne informácie"
+
+msgid "Weblate"
+msgstr "Weblate"
+
+msgid "Online Tutorials"
+msgstr "Online návody"
+
+msgid "Note!"
+msgstr "Poznámka!"
+
+msgid "Quick Menu Settings"
+msgstr "Nastavenia rýchlej ponuky"
+
+msgid "Modify Bluetooth device menu"
+msgstr "Upraviť ponuku Bluetooth zariadení"
+
+msgid "Add battery information and device controls to the menu"
+msgstr "Pridať do ponuky informácie o batérii a ovládacie prvky zariadenia"
+
+msgid "Enable popup submenu widget mode"
+msgstr "Povoliť režim miniaplikácie s výsuvnou podponukou"
+
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Pridá podponuku, v ktorej sa zobrazujú úrovne nabitia batérie a ďalšie "
+"ovládacie prvky (ANC), ak sú k dispozícii"
+
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Zobraziť ikonu batérie pre zariadenia Bluetooth"
+
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+"Zobrazí ikonu v kontextovom menu, ktorá udáva stav nabitia batérie "
+"zariadenia Bluetooth"
+
+msgid "Show Bluetooth device battery percentage"
+msgstr "Zobraziť percentuálny stav nabitia batérie zariadenia Bluetooth"
+
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr ""
+"Zobrazuje percentuálny stav nabitia batérie zariadenia Bluetooth vo forme "
+"textu"
+
+msgid "Display battery level icon before text"
+msgstr "Zobraziť ikonu stavu batérie pred textom"
+
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Vymení pozíciu ikony stavu batérie a textu s percentuálnym údajom"
+
+msgid "Sort By History"
+msgstr "Zoradiť podľa histórie"
+
+msgid "Sort devices by connection history"
+msgstr "Zoradiť zariadenia podľa histórie pripojení"
+
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Zapnite túto funkciu, ak chcete zariadenia zoradiť podľa histórie pripojení, "
+"alebo ju vypnite, ak chcete zariadenia zoradiť podľa stavu pripojenia a "
+"prezývky"
+
+msgid "Bluetooth System Indicator Settings"
+msgstr "Nastavenia systémového indikátora Bluetooth"
+
+msgid "Bluetooth Connection Status Indicator"
+msgstr "Indikátor stavu pripojenia Bluetooth"
+
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+"Skryť podmienečne: Zobrazí sa len vtedy, ak nie sú prítomné žiadne iné "
+"indikátory súvisiace s Bluetooth"
+
+msgid "Battery Indicator Settings"
+msgstr "Nastavenia indikátora batérie"
+
+msgid "Choose Indicator mode"
+msgstr "Vyberte režim indikátora"
+
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+"Vypnuté: Žiadny indikátor batérie.\n"
+"Systémový indikátor: Ikona batérie v hornom paneli.\n"
+"Tlačidlo panela: Ikona batérie s ponukou."
+
+msgid "Panel Button Mode"
+msgstr "Režim tlačidla panela"
+
+msgid "Panel button indicator mode."
+msgstr "Režim indikátora tlačidla panel."
+
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+"Zapnuté: Zobraziť jedno vybrané zariadenie. Vypnuté: Zobraziť všetky "
+"zariadenia"
+
+msgid "Indicator Settings"
+msgstr "Nastavenia indikátora"
+
+msgid "Show Multiple Battery Indicators per Device"
+msgstr "Zobraziť viacero indikátorov stavu batérie na jedno zariadenie"
+
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+"V prípade zariadení s viacerými batériami sa pri zapnutej funkcii zobrazuje "
+"samostatný indikátor pre každú batériu. Pri vypnutej funkcii sa zobrazuje "
+"jediný indikátor, ktorý znázorňuje najkritickejšiu (najnižšiu) úroveň "
+"nabitia batérie v zariadení."
+
+msgid "Show Popup on Hover"
+msgstr "Zobraziť vyskakovacie okno pri prechode kurzorom"
+
+msgid "Show Detailed Info on Hover"
+msgstr "Zobraziť podrobné informácie po nabehnutí kurzora"
+
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"Po uplynutí nastaveného časového oneskorenia sa po umiestnení kurzora myši "
+"nad indikátorom zobrazí vyskakovacie okienko s informáciami o batérii a "
+"ovládacími prvkami"
+
+msgid "Hover Activation Delay"
+msgstr "Oneskorenie aktivácie pri prechode kurzorom"
+
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+"Určte počet sekúnd, počas ktorých musí myš zostať na indikátore, než sa "
+"zobrazia podrobné informácie."
+
+msgid "Tooltips"
+msgstr "Popisky"
+
+msgid "Enable tooltips"
+msgstr "Povoliť popisky"
+
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr ""
+"Zobrazovať popisky pri prechádzaní kurzorom nad neoznačenými tlačidlami"
+
+msgid "Default Behaviour"
+msgstr "Predvolené správanie"
+
+msgid "Hide Always"
+msgstr "Vždy skryť"
+
+msgid "Hide Conditionally"
+msgstr "Skryť podmienečne"
+
+msgid "Off"
+msgstr "Vypnuté"
+
+msgid "System Tray"
+msgstr "Systémová lišta"
+
+msgid "Panel Button"
+msgstr "Tlačidlo panela"
+
+msgid "BudsLink Companion"
+msgstr "Doplnok BudsLink"
+
+msgid "Enable BudsLink integration"
+msgstr "Povoliť integráciu BudsLink"
+
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"Funguje ako doplnok k aplikácii BudsLink, ktorá beží na pozadí a poskytuje "
+"ďalšie funkcie pre podporované slúchadlá"
+
+msgid "Hide from Background Apps"
+msgstr "Skryť z aplikácií spustených na pozadí"
+
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr ""
+"Skryť BudsLink zo zoznamu aplikácií bežiacich na pozadí v prostredí GNOME"
+
+msgid "Installation Status"
+msgstr "Stav inštalácie"
+
+msgid "BudsLink Installation Status"
+msgstr "Stav inštalácie BudsLink"
+
+msgid "BudsLink on Flathub"
+msgstr "BudsLink na platforme Flathub"
+
+msgid "BudsLink Documentation"
+msgstr "Dokumentácia k BudsLink"
+
+msgid "Experimental"
+msgstr "Experimentálne"
+
+msgid "Battery Service (BAS) Settings"
+msgstr "Nastavenia služby batérie (BAS)"
+
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Povoliť hlásenie stavu batérie prostredníctvom služby GATT"
+
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+"Zobraziť stav batérie zariadení Bluetooth pomocou služby GATT Battery "
+"Service (BAS)."
+
+msgid "No compatible device paired!"
+msgstr "Nie je spárované žiadne kompatibilné zariadenie!"
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Ikony v oznamovacej oblasti. Autori: Jonas Kümmerlin, Marco Trevisan a mnohí "
+"ďalší"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Úrovne nabitia batérie Bluetooth. Autori: maniacx a prispievatelia"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Skrývanie lišty. Autori: Thomas Vogt, Mathieu Bidon a prispievatelia"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Nápad priehľadnej lišty. Autor: Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "Prvky tohto okna nastavení, prevzaté cez Tare Dock. Autor: NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Odkazy"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "Repozitár na GitHube"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Poďakovanie"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar spája prácu týchto projektov do jedného rozšírenia"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Upozornenie"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar je nezávislý projekt s otvoreným zdrojovým kódom. Vyššie uvedené "
+"projekty preň neposkytujú podporu: problémy s Tare Topbar hláste projektu "
+"Tare Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Priehľadná horná lišta, ktorá sa skrýva, s ikonami v oznamovacej oblasti a "
+"úrovňami nabitia batérie Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Skupiny"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "Lišta je priehľadná a každá skupina položiek má svoje pozadie"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Celá lišta"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "Lišta je zafarbená od okraja po okraj"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Vzhľad"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Priehľadná horná lišta"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "Presvitá tapeta, za položkami alebo za celou lištou"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Pozadie"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Za čím"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Prispôsobiť tomu, čo je za lištou"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "Pozadie prevezme hlavnú farbu okna alebo tapety za ním"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Farba"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Čierna sa hodí k väčšine tapiet"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0 % ukazuje iba tapetu, 100 % je plná farba"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Polomer rohov"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Okná"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Vyplniť lištu pri oknách"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Keď okno dosiahne k lište, napríklad maximalizované"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Krytie pri oknách"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Prehľad"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Rovnaký vzhľad v prehľade"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Vypnuté: prehľad ukazuje lištu tak, ako ju tam kreslí GNOME"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Úrovne nabitia batérie v ponuke Bluetooth v rýchlych nastaveniach"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Úrovne nabitia batérie na lište"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Tvar, veľkosť a farby ikon batérie"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Vyberte ikonu každého spárovaného zariadenia alebo niektoré vynechajte"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Myši, klávesnice a ovládače, ktoré hlásia stav batérie systému"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Zariadenia, ktoré hlásia stav batérie cez Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Slúchadlá s úrovňou pre každé slúchadlo a puzdro"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Úrovne nabitia batérie Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Pozrite sa, koľko batérie zostáva slúchadlám, myši alebo klávesnici"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Zariadenia"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Zostane"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Skrývanie"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Skryť hornú lištu"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "Lišta odíde a uvoľní miesto vašim oknám"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Kedy lišta ustúpi"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Vypnuté: lišta je vždy skrytá"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Okraj obrazovky"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Čo vráti lištu späť"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Tlak na okraj"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Ako silno musí ukazovateľ tlačiť na okraj"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Čas tlaku"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "K tlaku musí dôjsť v rámci tohto času"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Pre motívy, ktoré pod lištou kreslia zaoblené rohy obrazovky"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Posun pri okraji obrazovky"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Posun pre prehľad"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Zobraziť lištu"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Kombinácia klávesov, ktorá vráti lištu späť"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Znova sa skryje po"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Vypnúť"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s je stále zapnuté"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr "Robí to isté, a preto táto časť Tare Topbar čaká, kým ho nevypnete"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Obnoviť všetko v tejto skupine"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Nastaviť skratku"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Stlačte kombináciu klávesov, napr. Super+Alt+T\n"
+"Esc zruší, Backspace vymaže"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Žiadna"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Odstrániť skratku"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Automaticky"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Ikony"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Ikony v oznamovacej oblasti"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "Aplikácie spustené na pozadí ukazujú na lište svoju ikonu"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Ikony"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Vzhľad ikon"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100 % urobí všetky ikony sivými"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Dajte ikone aplikácie v oznamovacej oblasti inú podobu"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Skryť lištu, iba keď jej miesto zaberá okno"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Iba keď miesto zaberá aktívne okno"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Zobraziť lištu, keď sa myš priblíži k okraju obrazovky"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "V takom prípade zobraziť lištu aj na celej obrazovke"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "V takom prípade zobraziť aj prehľad"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Zachovať funkciu aktívneho rohu aj pri skrytej lište"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Zobraziť lištu v prehľade"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Zachovať zaoblené rohy, keď je horná lišta skrytá"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Animácia"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Klávesové skratky"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Ďalšie stlačenie skratky lištu znova skryje"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Vodorovné zarovnanie oznamovacej oblasti"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Kompaktný režim"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Umiestni ikony v oznamovacej oblasti bližšie k sebe"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Povoliť podporu starších ikon v oznamovacej oblasti"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Pridá na lištu staršie ikony X11"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Veľkosť ikon"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Zníženie sýtosti"

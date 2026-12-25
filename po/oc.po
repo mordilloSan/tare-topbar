@@ -1,0 +1,1083 @@
+# Occitan translation for AppIndicatorExtension.
+# Copyright (C) 2022 AppIndicatorExtension translators
+# This file is distributed under the same license as the AppIndicatorExtension package.
+# Quentin PAGÈS, 2022.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-09-27 20:43+0200\n"
+"PO-Revision-Date: 2022-03-31 20:14+0200\n"
+"Last-Translator: Quentin PAGÈS\n"
+"Language-Team: \n"
+"Language: oc\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.0.1\n"
+
+msgid "Opacity (min: 0, max: 255)"
+msgstr "Opacitat (min : 0, max : 255)"
+
+msgid "Desaturation (min: 0.0, max: 1.0)"
+msgstr "Desaturacion (min : 0.0, max : 1.0)"
+
+msgid "Brightness (min: -1.0, max: 1.0)"
+msgstr "Luminositat (min : -1.0, max : 1.0)"
+
+msgid "Contrast (min: -1.0, max: 1.0)"
+msgstr "Contraste  (min: -1.0, max : 1.0)"
+
+msgid "Icon size (min: 0, max: 96)"
+msgstr "Talha d’icòna (min : 0, max : 96)"
+
+msgid "Tray horizontal alignment"
+msgstr "Alinhament orizontal del tirador"
+
+msgid "Center"
+msgstr "Centre"
+
+msgid "Left"
+msgstr "Esquèrra"
+
+msgid "Right"
+msgstr "Drecha"
+
+msgid "Indicator ID"
+msgstr "ID indicador"
+
+msgid "Icon Name"
+msgstr "Nom de l'icòna"
+
+msgid "Attention Icon Name"
+msgstr "Nom de l’icòna d’atencion"
+
+msgid "Preferences"
+msgstr "Preferéncias"
+
+msgid "Custom Icons"
+msgstr "Icònas personalizadas"
+
+msgid "Saturation"
+msgstr "Saturacion"
+
+msgid "Brightness"
+msgstr "Luminositat"
+
+msgid "Contrast"
+msgstr "Contraste"
+
+msgid "Opacity"
+msgstr "Opacitat"
+
+msgid "Icon size"
+msgstr "Talha de las icònas"
+
+msgid "Icon size in pixel"
+msgstr "Talha de las icònas en pixèl"
+
+msgid "Icon spacing"
+msgstr "Espaçament de las icònas"
+
+msgid "Icon spacing within the tray"
+msgstr "Espaçament de las icònas dedins lo tirador"
+
+msgid "Position in tray"
+msgstr "Posicion pel tirador"
+
+msgid "Set where the Icon tray should appear in Gnome tray"
+msgstr "Indica se l’icòna del tirador deu aparéisser pel panèl Gnome"
+
+msgid "Order in tray"
+msgstr "Òrdre dins lo tirador"
+
+msgid "Set where the Icon tray should appear among other trays"
+msgstr "Definís se l’icòna del tirador deu aparéisser demest los autres panèls"
+
+msgid "Custom icons"
+msgstr "Icònas personalizadas"
+
+msgid "Replace any icons with custom icons from themes"
+msgstr "Remplaçar quina icòna que siá per una icòna personalizada dels tèmas"
+
+msgid "Bluetooth Battery Meter"
+msgstr ""
+
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d connectat"
+msgstr[1] "%d connectats"
+
+msgid "Expand submenu"
+msgstr ""
+
+msgid "Disconnect"
+msgstr "Desconnectar"
+
+msgid "Connect"
+msgstr "Connectar"
+
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "Desconnectar %s"
+
+#, javascript-format
+msgid "Connect to %s"
+msgstr "Se connectar a %s"
+
+msgid "Pin to panel"
+msgstr ""
+
+msgid "Device settings"
+msgstr ""
+
+msgid "Collapse submenu"
+msgstr ""
+
+msgid "Battery Status:"
+msgstr ""
+
+msgid "Reported"
+msgstr ""
+
+msgid "Not Available"
+msgstr ""
+
+msgid "Reported from Battery Service (BAS)"
+msgstr ""
+
+msgid "Reported from BudsLink app"
+msgstr ""
+
+msgid "Icon"
+msgstr ""
+
+msgid "Select Icon"
+msgstr ""
+
+msgid "Select the icon used for the indicator and quick menu"
+msgstr ""
+
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+
+msgid "Icon can be configured in the BudsLink app"
+msgstr ""
+
+msgid "Open the BudsLink app to change the icon"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Quick Menu"
+msgstr "Menú rapid"
+
+msgid "Display Battery Level"
+msgstr ""
+
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Indicator"
+msgstr "Indicador"
+
+msgid "Configure Indicator"
+msgstr ""
+
+msgid "Choose how the indicator should behave"
+msgstr ""
+
+msgid "Do not show Icon"
+msgstr ""
+
+msgid "Show Icon without Battery level"
+msgstr ""
+
+msgid "Show Icon with Battery Level"
+msgstr ""
+
+msgid "Hide Icon"
+msgstr ""
+
+msgid "Show Icon"
+msgstr ""
+
+msgid "Configure device."
+msgstr ""
+
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Informacions de supression de periferic : lo boton es disponible après aver "
+"copat l’associacion del periferic"
+
+msgid "(Removed)"
+msgstr "(Levat)"
+
+msgid "(Paired)"
+msgstr "(Apariat)"
+
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+
+msgid "Currently supported earbuds and headbands are:"
+msgstr ""
+
+msgid "AirPods"
+msgstr "AirPods"
+
+msgid "Beats"
+msgstr "Beats"
+
+msgid "Sony"
+msgstr "Sony"
+
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+msgid "Bose"
+msgstr "Bose"
+
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+msgid "Installed"
+msgstr ""
+
+msgid "Update Extension"
+msgstr ""
+
+msgid "Update BudsLink"
+msgstr ""
+
+msgid "Not Installed"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr ""
+
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr ""
+
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+
+msgid "Alias"
+msgstr ""
+
+msgid "Device Alias"
+msgstr ""
+
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr ""
+
+msgid "(Offline)"
+msgstr ""
+
+msgid "(Online)"
+msgstr ""
+
+msgid "GNU General Public License, version 3 or later"
+msgstr "Licéncia publica generala GNU, version 3 o ulteriora"
+
+#, javascript-format
+msgid "© %s %s"
+msgstr "© %s %s"
+
+#, javascript-format
+msgid ""
+"This application comes with absolutely no warranty. See the <a "
+"href=\"%s\">%s</a> for details."
+msgstr ""
+"Aquesta aplicacion es provesida sens cap de garantida. Consultatz la <a "
+"href=\"%s\">%s</a> per mai de detalhs."
+
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr ""
+
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr ""
+
+msgid "Icon "
+msgstr "Icòna "
+
+msgid "Battery 1 Icon"
+msgstr ""
+
+msgid "Battery 2 Icon"
+msgstr ""
+
+msgid "Battery 3 Icon"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Battery Service (BAS)"
+msgstr "Servici de batariá (BAS)"
+
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr ""
+
+msgid "UPower"
+msgstr "UPower"
+
+msgid "Enable UPower Devices"
+msgstr ""
+
+msgid "Enable indicator for UPower devices"
+msgstr ""
+
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+
+msgid "Configuration by Device"
+msgstr ""
+
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+
+msgid "No compatible device found!"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Battery Widget Settings"
+msgstr "Paramètres del widget de batariá"
+
+msgid "Indicator Widget Settings"
+msgstr ""
+
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr ""
+
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+
+msgid "Display battery percentage as text"
+msgstr ""
+
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr ""
+
+msgid "Battery Level Indicator Type"
+msgstr ""
+
+msgid "Dots offer better visibility"
+msgstr ""
+
+msgid "Battery Bar Position"
+msgstr ""
+
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr ""
+
+msgid "Device Icon Size"
+msgstr ""
+
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+
+msgid "Battery Indicator Color Scheme"
+msgstr ""
+
+msgid "Choose color scheme for level bar/dots"
+msgstr ""
+
+msgid "Circle Widget Settings"
+msgstr ""
+
+msgid "Circle Widget Color Scheme"
+msgstr ""
+
+msgid "Choose color scheme for battery circle widget"
+msgstr ""
+
+msgid "Battery Level Bar"
+msgstr ""
+
+msgid "Battery Level Dot"
+msgstr ""
+
+msgid "Below"
+msgstr ""
+
+msgid "Symbolic"
+msgstr ""
+
+msgid "Colored"
+msgstr ""
+
+msgid "Customized"
+msgstr ""
+
+msgid "Device"
+msgstr "Periferic"
+
+msgid "No Bluetooth device paired!"
+msgstr ""
+
+msgid "About"
+msgstr "A prepaus"
+
+msgid "Read me"
+msgstr "Me legir"
+
+msgid "Report an Issue"
+msgstr "Senhalar un problèma"
+
+msgid "Translations"
+msgstr "Traduccions"
+
+msgid "View sources on Github"
+msgstr "Còdi font sus Github"
+
+msgid "Legal"
+msgstr "Avís legal"
+
+msgid "Weblate"
+msgstr "Weblate"
+
+msgid "Online Tutorials"
+msgstr "Tutorials en linha"
+
+msgid "Note!"
+msgstr "Nòta !"
+
+msgid "Quick Menu Settings"
+msgstr "Sortir del menú Paramètres"
+
+msgid "Modify Bluetooth device menu"
+msgstr ""
+
+msgid "Add battery information and device controls to the menu"
+msgstr ""
+
+msgid "Enable popup submenu widget mode"
+msgstr ""
+
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+
+msgid "Show battery icon for Bluetooth devices"
+msgstr ""
+
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+
+msgid "Show Bluetooth device battery percentage"
+msgstr "Mostrar lo percentatge de batariá de periferics Bluetooth"
+
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "Aficha lo nivèl de batariá de periferics Bluetooth en percentatge"
+
+msgid "Display battery level icon before text"
+msgstr "Mostrar lo percentatge avant l'icòna de batariá"
+
+msgid "Swaps position of battery level icon and percentage text"
+msgstr ""
+"Escàmbia la posicion de l’icòna de nivèl de batariá amb çò del percentatge"
+
+msgid "Sort By History"
+msgstr ""
+
+msgid "Sort devices by connection history"
+msgstr ""
+
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+
+msgid "Bluetooth System Indicator Settings"
+msgstr ""
+
+msgid "Bluetooth Connection Status Indicator"
+msgstr ""
+
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+
+msgid "Battery Indicator Settings"
+msgstr ""
+
+msgid "Choose Indicator mode"
+msgstr ""
+
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+
+msgid "Panel Button Mode"
+msgstr ""
+
+msgid "Panel button indicator mode."
+msgstr ""
+
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+
+msgid "Indicator Settings"
+msgstr "Paramètres de l'indicator"
+
+msgid "Show Multiple Battery Indicators per Device"
+msgstr ""
+
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+
+msgid "Show Popup on Hover"
+msgstr ""
+
+msgid "Show Detailed Info on Hover"
+msgstr ""
+
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+
+msgid "Hover Activation Delay"
+msgstr ""
+
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+
+msgid "Tooltips"
+msgstr ""
+
+msgid "Enable tooltips"
+msgstr ""
+
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr ""
+
+msgid "Default Behaviour"
+msgstr ""
+
+msgid "Hide Always"
+msgstr ""
+
+msgid "Hide Conditionally"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "System Tray"
+msgstr ""
+
+msgid "Panel Button"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+msgid "Enable BudsLink integration"
+msgstr ""
+
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+
+msgid "Hide from Background Apps"
+msgstr ""
+
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr ""
+
+msgid "Installation Status"
+msgstr ""
+
+msgid "BudsLink Installation Status"
+msgstr ""
+
+msgid "BudsLink on Flathub"
+msgstr ""
+
+msgid "BudsLink Documentation"
+msgstr ""
+
+msgid "Experimental"
+msgstr ""
+
+msgid "Battery Service (BAS) Settings"
+msgstr ""
+
+msgid "Enable GATT Battery Service Reporting"
+msgstr ""
+
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+
+msgid "No compatible device paired!"
+msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Icònas de la bóstia de notificacion. Per Jonas Kümmerlin, Marco Trevisan e "
+"fòrça autres autors"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Nivèls de batariá Bluetooth. Per maniacx e contributors"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Amagament de la barra. Per Thomas Vogt, Mathieu Bidon e contributors"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "L'idèa de la barra transparenta. Per Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr ""
+"Los elements d'aquesta fenèstra de paramètres, via Tare Dock. Per NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Ligams"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "Depaus GitHub"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Mercejaments"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr ""
+"Tare Topbar amassa lo trabalh d'aquestes projèctes dins una sola extension"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Avertiment"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar es un projècte independent e de font dobèrta. Los projèctes çai "
+"sus ne fornisson pas l'assisténcia : senhalatz los problèmas de Tare Topbar "
+"a Tare Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Una barra superiora transparenta que s'amaga, amb d'icònas de notificacion e "
+"de nivèls de batariá Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Grops"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "La barra es transparenta, amb un fons darrièr cada grop d'elements"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Barra entièra"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "La barra es tenchada d'un bòrd a l'autre"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Aparéncia"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Barra superiora transparenta"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr ""
+"Lo fons d'ecran se vei per transparéncia, darrièr los elements o darrièr "
+"tota la barra"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Fons"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Darrièr"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "S'acordar amb çò qu'es darrièr"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr ""
+"Lo fons pren la color principala de la fenèstra o del fons d'ecran qu'es "
+"darrièr"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Color"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Lo negre conven a la màger part dels fonses d'ecran"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0 % mòstra pas que lo fons d'ecran, 100 % es una color unida"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Rai dels cantons"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Fenèstras"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Emplenar la barra prèp de las fenèstras"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Quand una fenèstra atenh la barra, per exemple una fenèstra maximizada"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Opacitat prèp de las fenèstras"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Vista d'ensemble"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Meteissa aparéncia dins la vista d'ensemble"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr ""
+"Desactivat : la vista d'ensemble mòstra la barra coma GNOME l'i dessenha"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Nivèls de batariá dins lo menú Bluetooth dels paramètres rapids"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Nivèls de batariá dins la barra"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Forma, talha e colors de las icònas de batariá"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr ""
+"Causissètz l'icòna de cada periferic associat, o daissatz-ne un de costat"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Mirgas, clavièrs e contraròtles que senhalan lor batariá al sistèma"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Periferics que senhalan lor batariá per Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Escotadors amb un nivèl per cada escotador e per la bóstia"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Nivèls de batariá Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr ""
+"Vejatz quant de batariá demòra a vòstre casc, vòstra mirga o vòstre clavièr"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Periferics"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Demòra"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Amagar"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Amagar la barra superiora"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "La barra lisa defòra e daissa sa plaça a vòstras fenèstras"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Quand la barra s'escafa"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Desactivat : la barra es totjorn amagada"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Bòrd de l'ecran"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Çò que fa tornar la barra"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Butada al bòrd"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Amb quina fòrça lo puntador deu butar contra lo bòrd"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Durada de la butada"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "La butada se deu far dins aqueste relambi"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Pels tèmas que dessenhan de cantons d'ecran arredondits jos la barra"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Lisada al bòrd de l'ecran"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Lisada per la vista d'ensemble"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Mostrar la barra"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Una combinason de tòcas que fa tornar la barra"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "S'amaga tornarmai aprèp"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Desactivar"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s es encara activada"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Fa lo meteis trabalh, doncas aquesta partida de Tare Topbar espèra que la "
+"desactivetz"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Tot reïnicializar dins aqueste grop"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Definir l'acorchi"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Quichatz una combinason de tòcas, per exemple Super+Alt+T\n"
+"Esc anulla, Retorn arrièr escafa"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Cap"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Suprimir l'acorchi"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Automatica"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Icònas"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Icònas de notificacion"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr ""
+"Las aplicacions que demòran activas en rèireplan mòstran lor icòna dins la "
+"barra"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Icònas"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Aparéncia de las icònas"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100 % rend grisas totas las icònas"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Donar una autra icòna a una aplicacion de la bóstia de notificacion"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Amagar la barra sonque quand una fenèstra pren la plaça"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Sonque quand la fenèstra activa pren la plaça"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Mostrar la barra quand la mirga s'apròcha del bòrd de l'ecran"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "Dins aqueste cas, mostrar tanben la barra en ecran complet"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "Dins aqueste cas, mostrar tanben la vista d'ensemble"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Gardar lo canton actiu sensible, quitament quand la barra es amagada"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Mostrar la barra dins la vista d'ensemble"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Gardar los cantons arredondits quand la barra superiora es amagada"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Animacion"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Acorchis de clavièr"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Quichar tornarmai l'acorchi amaga la barra"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Alinhament orizontal de las icònas de notificacion"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Mòde compacte"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Apròcha las icònas de notificacion las unas de las autras"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Activar la presa en carga de las ancianas icònas de notificacion"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Apond las ancianas icònas de notificacion X11 a la barra"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Talha de las icònas"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Dessaturacion"
