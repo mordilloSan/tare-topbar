@@ -90,8 +90,9 @@ msgstr ""
 msgid "Open the BudsLink app to change the icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Quick Menu"
-msgstr ""
+msgstr "Hurtigmeny"
 
 msgid "Display Battery Level"
 msgstr ""
@@ -99,8 +100,9 @@ msgstr ""
 msgid "Display battery level in the Bluetooth panel quick menu"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Indicator"
-msgstr ""
+msgstr "Indikator"
 
 msgid "Configure Indicator"
 msgstr ""
@@ -249,8 +251,9 @@ msgstr ""
 msgid "Battery 3 Icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Service (BAS)"
-msgstr ""
+msgstr "Batteritjeneste (BAS)"
 
 #, javascript-format
 msgid "The button is available after disabling %s mode"
@@ -280,8 +283,9 @@ msgstr ""
 msgid "No compatible device found!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Widget Settings"
-msgstr ""
+msgstr "Innstillinger for batteriwidget"
 
 msgid "Indicator Widget Settings"
 msgstr ""
@@ -346,11 +350,13 @@ msgstr ""
 msgid "Battery Level Dot"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Left"
-msgstr ""
+msgstr "Venstre"
 
+# Machine translation, not reviewed.
 msgid "Right"
-msgstr ""
+msgstr "Høyre"
 
 msgid "Below"
 msgstr ""
@@ -364,8 +370,9 @@ msgstr ""
 msgid "Customized"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Device"
-msgstr ""
+msgstr "Enhet"
 
 msgid "No Bluetooth device paired!"
 msgstr ""
@@ -533,8 +540,9 @@ msgstr ""
 msgid "Panel Button"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "BudsLink Companion"
-msgstr ""
+msgstr "BudsLink Companion"
 
 msgid "Enable BudsLink integration"
 msgstr ""
@@ -578,3 +586,429 @@ msgstr ""
 
 msgid "No compatible device paired!"
 msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Statusikoner. Av Jonas Kümmerlin, Marco Trevisan og mange andre forfattere"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Bluetooth-batterinivåer. Av maniacx og bidragsytere"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Skjuling av linjen. Av Thomas Vogt, Mathieu Bidon og bidragsytere"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Ideen til den gjennomsiktige linjen. Av Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "Elementene i dette innstillingsvinduet, via Tare Dock. Av NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Lenker"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "GitHub-kodelager"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Bidragsytere"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar samler arbeidet fra disse prosjektene i én utvidelse"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Ansvarsfraskrivelse"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar er et uavhengig prosjekt med åpen kildekode. Prosjektene over "
+"gir ikke støtte for det: meld problemer med Tare Topbar til Tare Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"En gjennomsiktig topplinje som skjuler seg, med statusikoner og Bluetooth-"
+"batterinivåer"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Grupper"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "Linjen er klar, med en bakgrunn bak hver gruppe av elementer"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Hele linjen"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "Linjen er tonet fra kant til kant"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Utseende"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Gjennomsiktig topplinje"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr ""
+"Skrivebordsbakgrunnen skinner gjennom, bak elementene eller bak hele linjen"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Bakgrunn"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Bak"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Tilpass til det som er bak"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "Bakgrunnen tar hovedfargen fra vinduet eller skrivebordsbakgrunnen bak"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Farge"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Svart passer til de fleste skrivebordsbakgrunner"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0 % viser bare skrivebordsbakgrunnen, 100 % er en heldekkende farge"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Hjørneradius"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Vinduer"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Fyll linjen ved vinduer"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Når et vindu når linjen, for eksempel et maksimert vindu"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Dekkevne ved vinduer"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Oversikt"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Samme utseende i oversikten"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Av: oversikten viser linjen slik GNOME tegner den der"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Batterinivåer i Bluetooth-menyen i hurtiginnstillingene"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Batterinivåer i linjen"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Form, størrelse og farger på batteriikonene"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Velg ikonet for hver sammenkoblet enhet, eller utelat en"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Mus, tastaturer og kontrollere som melder batterinivået til systemet"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Enheter som melder batterinivået via Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Ørepropper med et nivå for hver propp og for etuiet"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Bluetooth-batterinivåer"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Se hvor mye batteri hodetelefonene, musen eller tastaturet har igjen"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Enheter"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Blir stående"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Skjuling"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Skjul topplinjen"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "Linjen glir bort og gir plassen sin til vinduene dine"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Når linjen går av veien"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Av: linjen er alltid skjult"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Skjermkant"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Hva som henter linjen tilbake"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Trykk mot kanten"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Hvor hardt pekeren må skyve mot kanten"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Tid for trykket"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "Trykket må skje innen denne tiden"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "For temaer som tegner avrundede skjermhjørner under linjen"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Gli ved skjermkanten"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Gli for oversikten"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Vis linjen"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "En tastekombinasjon som henter linjen tilbake"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Skjules igjen etter"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Slå av"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s er fortsatt på"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Den gjør samme jobb, så denne delen av Tare Topbar venter til du slår den av"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Tilbakestill alt i denne gruppen"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Angi snarvei"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Trykk en tastekombinasjon, f.eks. Super+Alt+T\n"
+"Esc avbryter, Backspace fjerner"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Ingen"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Fjern snarvei"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Automatisk"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Statusfelt"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Statusikoner"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr ""
+"Programmer som fortsetter å kjøre i bakgrunnen, viser ikonet sitt i linjen"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Ikoner"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Ikonenes utseende"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100 % gjør alle ikoner grå"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Gi statusikonet til et program et annet ikon"
+
+# Machine translation, not reviewed.
+msgid "Opacity"
+msgstr "Dekkevne"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Skjul linjen bare når et vindu tar plassen"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Bare når det aktive vinduet tar plassen"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Vis linjen når musen nærmer seg skjermkanten"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "Vis i så fall også linjen i fullskjerm"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "Vis i så fall også oversikten"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Hold det aktive hjørnet følsomt, også når linjen er skjult"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Vis linjen i oversikten"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Behold runde hjørner når topplinjen er skjult"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Animasjon"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Tastatursnarveier"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Trykk på snarveien igjen for å skjule linjen"
+
+# Machine translation, not reviewed.
+msgid "Center"
+msgstr "Midten"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Vannrett justering av statusfeltet"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Kompakt modus"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Plasserer statusikonene tettere sammen"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Slå på støtte for eldre statusikoner"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Legger til eldre X11-statusikoner i linjen"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Ikonstørrelse"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Avmetning"
+
+# Machine translation, not reviewed.
+msgid "Brightness"
+msgstr "Lysstyrke"
+
+# Machine translation, not reviewed.
+msgid "Contrast"
+msgstr "Kontrast"
+
+# Machine translation, not reviewed.
+msgid "Custom Icons"
+msgstr "Egendefinerte ikoner"

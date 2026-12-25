@@ -251,8 +251,9 @@ msgstr ""
 msgid "Battery 3 Icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Service (BAS)"
-msgstr ""
+msgstr "خدمت باتری (BAS)"
 
 #, javascript-format
 msgid "The button is available after disabling %s mode"
@@ -282,8 +283,9 @@ msgstr "نکته: تنظیمات عمومی ، تنظیمات منحصر به د
 msgid "No compatible device found!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Widget Settings"
-msgstr ""
+msgstr "تنظیمات ابزارک باتری"
 
 msgid "Indicator Widget Settings"
 msgstr "تنظیمات ویجت شاخص"
@@ -348,11 +350,13 @@ msgstr "درصد باتری نواری"
 msgid "Battery Level Dot"
 msgstr "درصد باتری نقطه ای"
 
+# Machine translation, not reviewed.
 msgid "Left"
-msgstr ""
+msgstr "چپ"
 
+# Machine translation, not reviewed.
 msgid "Right"
-msgstr ""
+msgstr "راست"
 
 msgid "Below"
 msgstr ""
@@ -538,8 +542,9 @@ msgstr ""
 msgid "Panel Button"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "BudsLink Companion"
-msgstr ""
+msgstr "BudsLink Companion"
 
 msgid "Enable BudsLink integration"
 msgstr ""
@@ -583,3 +588,425 @@ msgstr ""
 
 msgid "No compatible device paired!"
 msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"نقشک‌های سینی. از Jonas Kümmerlin، Marco Trevisan و نویسندگان بسیار دیگر"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "سطح باتری بلوتوث. از maniacx و مشارکت‌کنندگان"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "پنهان کردن نوار. از Thomas Vogt، Mathieu Bidon و مشارکت‌کنندگان"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "ایدهٔ نوار شفاف. از Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "اجزای این پنجرهٔ تنظیمات، از راه Tare Dock. از NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "پیوندها"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "مخزن گیت‌هاب"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "قدردانی"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar کار این پروژه‌ها را در یک افزونه گرد می‌آورد"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "سلب مسئولیت"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar پروژه‌ای مستقل و متن‌باز است. پروژه‌های بالا از آن پشتیبانی "
+"نمی‌کنند: مشکلات Tare Topbar را به Tare Topbar گزارش کنید."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr "نوار بالایی شفافی که پنهان می‌شود، با نقشک‌های سینی و سطح باتری بلوتوث"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "گروه‌ها"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "نوار شفاف است و پشت هر گروه از موارد پس‌زمینه‌ای دارد"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "کل نوار"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "نوار از لبه تا لبه رنگی است"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "ظاهر"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "نوار بالایی شفاف"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "کاغذدیواری از پشت موارد یا از پشت کل نوار دیده می‌شود"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "پس‌زمینه"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "پشتِ"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "هماهنگی با آنچه پشت آن است"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "پس‌زمینه رنگ اصلی پنجره یا کاغذدیواری پشت خود را می‌گیرد"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "رنگ"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "سیاه به بیشتر کاغذدیواری‌ها می‌آید"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "۰٪ فقط کاغذدیواری را نشان می‌دهد، ۱۰۰٪ رنگ یکدست است"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "شعاع گوشه‌ها"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "پنجره‌ها"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "پر کردن نوار کنار پنجره‌ها"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "وقتی پنجره‌ای به نوار می‌رسد، مانند پنجرهٔ بیشینه‌شده"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "ماتی کنار پنجره‌ها"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "نمای کلی"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "همان ظاهر در نمای کلی"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "خاموش: نمای کلی نوار را همان‌گونه که گنوم آنجا می‌کشد نشان می‌دهد"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "سطح باتری در فهرست بلوتوث تنظیمات سریع"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "سطح باتری در نوار"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "شکل، اندازه و رنگ نقشک‌های باتری"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "نقشک هر دستگاه جفت‌شده را برگزینید یا یکی را کنار بگذارید"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "موشی‌ها، صفحه‌کلیدها و دسته‌هایی که باتری خود را به سامانه گزارش می‌دهند"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "دستگاه‌هایی که باتری خود را با Bluetooth Low Energy گزارش می‌دهند"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "گوشی‌هایی با سطح جداگانه برای هر گوشی و جعبه"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "بلوتوث"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "سطح باتری بلوتوث"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "ببینید هدفون، موشی یا صفحه‌کلیدتان چقدر باتری دارد"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "دستگاه‌ها"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "می‌ماند"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "پنهان‌سازی"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "پنهان کردن نوار بالا"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "نوار کنار می‌رود و جایش را به پنجره‌های شما می‌دهد"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "نوار کی کنار می‌رود"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "خاموش: نوار همیشه پنهان است"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "لبهٔ صفحه"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "چه چیزی نوار را برمی‌گرداند"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "فشار به لبه"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "نشانگر باید با چه نیرویی به لبه فشار بیاورد"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "زمان فشار به لبه"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "فشار باید در این مدت رخ دهد"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "برای زمینه‌هایی که زیر نوار گوشه‌های گرد برای صفحه می‌کشند"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "لغزش در لبهٔ صفحه"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "لغزش برای نمای کلی"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "نمایش نوار"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "ترکیب کلیدی که نوار را برمی‌گرداند"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "پنهان شدن دوباره پس از"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "خاموشش کنید"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s هنوز روشن است"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"همان کار را می‌کند، پس این بخش از Tare Topbar منتظر می‌ماند تا آن را خاموش کنید"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "بازنشانی همهٔ موارد این گروه"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "تنظیم میان‌بر"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"ترکیبی از کلیدها را فشار دهید، مانند Super+Alt+T\n"
+"Esc لغو می‌کند، Backspace پاک می‌کند"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "هیچ‌کدام"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "برداشتن میان‌بر"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "خودکار"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "سینی"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "نقشک‌های سینی"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "برنامه‌هایی که در پس‌زمینه اجرا می‌مانند، نقشک خود را در نوار نشان می‌دهند"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "نقشک‌ها"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "ظاهر نقشک‌ها"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "۱۰۰٪ همهٔ نقشک‌ها را خاکستری می‌کند"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "به نقشک سینی یک برنامه نقشک دیگری بدهید"
+
+# Machine translation, not reviewed.
+msgid "Opacity"
+msgstr "ماتی"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "پنهان کردن نوار فقط وقتی پنجره‌ای جای آن را می‌گیرد"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "فقط وقتی پنجرهٔ فعال جا را می‌گیرد"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "نمایش نوار وقتی موشی به لبهٔ صفحه نزدیک می‌شود"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "در این حالت، نوار در تمام‌صفحه هم نشان داده شود"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "در این حالت، نمای کلی هم نشان داده شود"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "حساس ماندن گوشهٔ داغ، حتی هنگام پنهان بودن نوار"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "نمایش نوار در نمای کلی"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "نگه داشتن گوشه‌های گرد هنگام پنهان بودن نوار بالا"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "پویانمایی"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "میان‌برهای صفحه‌کلید"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "فشار دوبارهٔ میان‌بر نوار را پنهان می‌کند"
+
+# Machine translation, not reviewed.
+msgid "Center"
+msgstr "وسط"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "تراز افقی سینی"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "حالت فشرده"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "نشانگرهای سینی را به هم نزدیک‌تر می‌کند"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "به کار انداختن پشتیبانی نقشک‌های قدیمی سینی"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "نقشک‌های قدیمی سینی X11 را به نوار می‌افزاید"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "اندازهٔ نقشک"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "کاهش اشباع"
+
+# Machine translation, not reviewed.
+msgid "Brightness"
+msgstr "روشنایی"
+
+# Machine translation, not reviewed.
+msgid "Contrast"
+msgstr "سایه‌روشن"
+
+# Machine translation, not reviewed.
+msgid "Custom Icons"
+msgstr "نقشک‌های سفارشی"

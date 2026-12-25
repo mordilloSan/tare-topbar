@@ -19,7 +19,7 @@ SHIPPED := metadata.json extension.js prefs.js src icons LICENSE NOTICE
 STYLESHEETS := stylesheet.css src/bluetooth/stylesheet.css
 
 SCRIPTS := tools/vendor.sh tools/merge-translations.sh tools/try.sh $(wildcard tools/try/*.sh) \
-	.github/scripts/install-build-tools.sh
+	.github/scripts/install-build-tools.sh .github/scripts/stamp-version.sh
 
 .DEFAULT_GOAL := help
 .PHONY: help check test try install uninstall pack clean build

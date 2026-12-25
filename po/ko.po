@@ -344,8 +344,9 @@ msgstr "배터리 서비스 (BAS)"
 msgid "The button is available after disabling %s mode"
 msgstr "이 단추는 %s 모드를 꺼야 사용 가능합니다"
 
+# Machine translation, not reviewed.
 msgid "UPower"
-msgstr ""
+msgstr "UPower"
 
 msgid "Enable UPower Devices"
 msgstr "UPower 장치 사용"
@@ -453,8 +454,9 @@ msgstr ""
 msgid "Customized"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Device"
-msgstr ""
+msgstr "장치"
 
 msgid "No Bluetooth device paired!"
 msgstr "페어링된 블루투스 장치 없음!"
@@ -675,3 +677,404 @@ msgstr ""
 
 msgid "No compatible device paired!"
 msgstr "페어링된 호환되는 장치가 않음!"
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr "트레이 아이콘. 제작: Jonas Kümmerlin, Marco Trevisan 및 많은 저자들"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "블루투스 배터리 잔량. 제작: maniacx 및 기여자들"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "막대 숨기기. 제작: Thomas Vogt, Mathieu Bidon 및 기여자들"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "투명 막대 아이디어. 제작: Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "이 설정 창의 구성 요소(Tare Dock에서 가져옴). 제작: NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "링크"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "GitHub 저장소"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "만든 사람들"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar는 이 프로젝트들의 작업을 하나의 확장으로 합친 것입니다"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "면책 조항"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar는 독립적인 오픈 소스 프로젝트입니다. 위 프로젝트들은 지원을 제공"
+"하지 않으므로 Tare Topbar의 문제는 Tare Topbar에 알려 주세요."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"자동으로 숨는 투명한 상단 막대. 트레이 아이콘과 블루투스 배터리 잔량 포함"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "그룹"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "막대는 투명하고 항목 그룹마다 배경이 있습니다"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "전체 막대"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "막대 전체에 끝에서 끝까지 색을 입힙니다"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "모양"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "투명한 상단 막대"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "항목 뒤 또는 전체 막대 뒤로 배경 화면이 비쳐 보입니다"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "배경"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "배경 위치"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "뒤에 있는 것에 맞추기"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "배경이 뒤에 있는 창이나 배경 화면의 주된 색을 따릅니다"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "색"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "검은색은 대부분의 배경 화면에 어울립니다"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0%는 배경 화면만 보이고 100%는 단색입니다"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "모서리 반경"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "창"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "창이 닿으면 막대 채우기"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "최대화한 창처럼 창이 막대에 닿을 때"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "창이 닿을 때 불투명도"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "개요"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "개요에서도 같은 모양"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "끔: 개요에서 막대를 GNOME이 그리는 대로 표시합니다"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "빠른 설정의 블루투스 메뉴에 배터리 잔량 표시"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "막대에 배터리 잔량 표시"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "배터리 아이콘의 모양, 크기, 색"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "페어링한 장치마다 아이콘을 고르거나 제외합니다"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "배터리 상태를 시스템에 알리는 마우스, 키보드, 컨트롤러"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Bluetooth Low Energy로 배터리 상태를 알리는 장치"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "이어버드 각각과 케이스의 잔량을 보여 주는 이어버드"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "블루투스"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "블루투스 배터리 잔량"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "헤드폰, 마우스, 키보드의 배터리가 얼마나 남았는지 확인하세요"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "장치"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "계속 표시"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "숨기기"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "상단 막대 숨기기"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "막대가 미끄러져 사라지고 그 공간을 창에 내어 줍니다"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "막대가 비켜나는 때"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "끔: 막대가 항상 숨겨집니다"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "화면 가장자리"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "막대를 다시 불러오는 방법"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "가장자리 밀기"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "포인터로 가장자리를 얼마나 세게 밀어야 하는지"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "가장자리 밀기 시간"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "이 시간 안에 밀어야 합니다"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "막대 아래에 둥근 화면 모서리를 그리는 테마용"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "화면 가장자리에서 미끄러짐"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "개요에서 미끄러짐"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "막대 표시"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "막대를 다시 불러오는 키 조합"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "다시 숨기기까지의 시간"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "끄기"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s이(가) 아직 켜져 있습니다"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr "같은 일을 하므로, 끌 때까지 Tare Topbar의 이 기능은 기다립니다"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "이 그룹 모두 초기화"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "바로 가기 설정"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"키 조합을 누르세요(예: Super+Alt+T)\n"
+"Esc는 취소, Backspace는 지우기"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "없음"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "바로 가기 제거"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "자동"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "트레이"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "트레이 아이콘"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "백그라운드에서 계속 실행되는 앱의 아이콘을 막대에 표시합니다"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "아이콘"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "아이콘 모양"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100%로 하면 모든 아이콘이 회색이 됩니다"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "앱의 트레이 아이콘을 다른 아이콘으로 바꿉니다"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "창이 공간을 차지할 때만 막대 숨기기"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "활성 창이 공간을 차지할 때만"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "마우스가 화면 가장자리에 가까워지면 막대 표시"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "이 경우 전체 화면에서도 막대 표시"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "이 경우 개요도 표시"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "막대가 숨겨져 있어도 핫 코너 유지"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "개요에서 막대 표시"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "상단 막대가 숨겨져 있을 때 둥근 모서리 유지"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "애니메이션"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "키보드 바로 가기"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "바로 가기를 다시 누르면 막대 숨기기"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "트레이 가로 정렬"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "압축 모드"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "트레이 표시기 사이의 간격을 좁힙니다"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "이전 방식의 트레이 아이콘 지원 사용"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "이전 방식의 X11 트레이 아이콘을 막대에 추가합니다"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "아이콘 크기"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "채도 감소"

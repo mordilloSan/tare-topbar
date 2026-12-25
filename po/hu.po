@@ -183,8 +183,9 @@ msgstr ""
 msgid "Open the BudsLink app to change the icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Quick Menu"
-msgstr ""
+msgstr "Gyors menü"
 
 msgid "Display Battery Level"
 msgstr ""
@@ -192,8 +193,9 @@ msgstr ""
 msgid "Display battery level in the Bluetooth panel quick menu"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Indicator"
-msgstr ""
+msgstr "Jelző"
 
 msgid "Configure Indicator"
 msgstr ""
@@ -342,8 +344,9 @@ msgstr ""
 msgid "Battery 3 Icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Service (BAS)"
-msgstr ""
+msgstr "Akkumulátorszolgáltatás (BAS)"
 
 #, javascript-format
 msgid "The button is available after disabling %s mode"
@@ -373,8 +376,9 @@ msgstr ""
 msgid "No compatible device found!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Widget Settings"
-msgstr ""
+msgstr "Akkumulátorwidget beállításai"
 
 msgid "Indicator Widget Settings"
 msgstr ""
@@ -451,8 +455,9 @@ msgstr ""
 msgid "Customized"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Device"
-msgstr ""
+msgstr "Eszköz"
 
 msgid "No Bluetooth device paired!"
 msgstr ""
@@ -665,3 +670,415 @@ msgstr ""
 
 msgid "No compatible device paired!"
 msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Tálcaikonok. Készítette: Jonas Kümmerlin, Marco Trevisan és sokan mások"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Bluetooth-akkumulátorszintek. Készítette: maniacx és közreműködői"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr ""
+"A sáv elrejtése. Készítette: Thomas Vogt, Mathieu Bidon és közreműködőik"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Az átlátszó sáv ötlete. Készítette: Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr ""
+"A beállítóablak elemei, a Tare Dock közvetítésével. Készítette: NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Hivatkozások"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "GitHub-tároló"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Köszönetnyilvánítás"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr ""
+"A Tare Topbar egyetlen kiterjesztésben egyesíti ezeknek a projekteknek a "
+"munkáját"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Jogi nyilatkozat"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"A Tare Topbar független, nyílt forráskódú projekt. A fenti projektek nem "
+"nyújtanak hozzá támogatást: a Tare Topbar hibáit a Tare Topbarnál jelentse."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Átlátszó felső sáv, amely elrejtőzik, tálcaikonokkal és Bluetooth-"
+"akkumulátorszintekkel"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Csoportok"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "A sáv átlátszó, és minden elemcsoport mögött háttér van"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Teljes sáv"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "A sáv széltől szélig színezett"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Kinézet"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Átlátszó felső sáv"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "A háttérkép átlátszik az elemek vagy a teljes sáv mögött"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Háttér"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Mi mögött"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Igazítás a mögötte lévőhöz"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "A háttér átveszi a mögötte lévő ablak vagy háttérkép fő színét"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Szín"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "A fekete a legtöbb háttérképhez illik"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% esetén csak a háttérkép látszik, 100% egyszínű kitöltés"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Sarkok sugara"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Ablakok"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Sáv kitöltése ablakoknál"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Amikor egy ablak eléri a sávot, például egy teljes méretű ablak"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Átlátszatlanság ablakoknál"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Áttekintés"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Azonos megjelenés az áttekintésben"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Ki: az áttekintés úgy mutatja a sávot, ahogy a GNOME ott rajzolja"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Akkumulátorszintek a gyorsbeállítások Bluetooth menüjében"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Akkumulátorszintek a sávon"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Az akkumulátorikonok alakja, mérete és színei"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Válassza ki minden párosított eszköz ikonját, vagy hagyjon ki egyet"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr ""
+"Egerek, billentyűzetek és vezérlők, amelyek jelentik az akkumulátorukat a "
+"rendszernek"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr ""
+"Eszközök, amelyek Bluetooth Low Energy kapcsolaton jelentik az "
+"akkumulátorukat"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Fülhallgatók külön szinttel mindkét fülhallgatóhoz és a tokhoz"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Bluetooth-akkumulátorszintek"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr ""
+"Nézze meg, mennyi töltés maradt a fejhallgatóban, az egérben vagy a "
+"billentyűzetben"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Eszközök"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Marad"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Elrejtés"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Felső sáv elrejtése"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "A sáv kicsúszik, és átadja a helyét az ablakoknak"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Mikor tér ki a sáv az útból"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Ki: a sáv mindig rejtve van"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Képernyő széle"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Mi hozza vissza a sávot"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Nyomás a szélen"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Milyen erősen kell a mutatónak a szélhez nyomódnia"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Nyomás ideje"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "A nyomásnak ezen az időn belül kell megtörténnie"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr ""
+"Olyan témákhoz, amelyek lekerekített képernyősarkokat rajzolnak a sáv alá"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Csúszás a képernyő szélén"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Csúszás az áttekintéshez"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Sáv megjelenítése"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Billentyűkombináció, amely visszahozza a sávot"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Újra elrejtőzik ennyi idő után"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Kikapcsolás"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "A következő még be van kapcsolva: %s"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Ugyanazt a feladatot látja el, ezért a Tare Topbar ezen része addig vár, "
+"amíg ki nem kapcsolja"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "A csoport összes beállításának visszaállítása"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Gyorsbillentyű beállítása"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Nyomjon meg egy billentyűkombinációt, pl. Super+Alt+T\n"
+"Az Esc megszakítja, a Backspace törli"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Nincs"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Gyorsbillentyű eltávolítása"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Automatikus"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Tálca"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Tálcaikonok"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "A háttérben futó alkalmazások megjelenítik ikonjukat a sávon"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Ikonok"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Ikonok megjelenése"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% esetén minden ikon szürke"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Adjon másik ikont egy alkalmazás tálcaikonjának"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Sáv elrejtése csak akkor, ha egy ablak elfoglalja a helyét"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Csak ha az aktív ablak foglalja el a helyet"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Sáv megjelenítése, amikor az egér a képernyő széléhez közelít"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "Ilyenkor a sáv teljes képernyős módban is megjelenik"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "Ilyenkor az áttekintés is megjelenik"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Az aktív sarok rejtett állapotban is érzékeny marad"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Sáv megjelenítése az áttekintésben"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Lekerekített sarkok megtartása, amikor a felső sáv rejtve van"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Animáció"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Gyorsbillentyűk"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "A gyorsbillentyű ismételt megnyomása elrejti a sávot"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Tálca vízszintes igazítása"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Kompakt mód"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Közelebb helyezi egymáshoz a tálcaikonokat"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Régi X11-tálcaikonok hozzáadása a sávhoz"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Ikonméret"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Telítettség csökkentése"

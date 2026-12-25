@@ -92,8 +92,9 @@ msgstr ""
 msgid "Open the BudsLink app to change the icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Quick Menu"
-msgstr ""
+msgstr "Trình đơn nhanh"
 
 msgid "Display Battery Level"
 msgstr ""
@@ -101,8 +102,9 @@ msgstr ""
 msgid "Display battery level in the Bluetooth panel quick menu"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Indicator"
-msgstr ""
+msgstr "Chỉ báo"
 
 msgid "Configure Indicator"
 msgstr ""
@@ -249,8 +251,9 @@ msgstr ""
 msgid "Battery 3 Icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Service (BAS)"
-msgstr ""
+msgstr "Dịch vụ pin (BAS)"
 
 #, javascript-format
 msgid "The button is available after disabling %s mode"
@@ -280,8 +283,9 @@ msgstr ""
 msgid "No compatible device found!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Widget Settings"
-msgstr ""
+msgstr "Cài đặt tiện ích pin"
 
 msgid "Indicator Widget Settings"
 msgstr ""
@@ -346,11 +350,13 @@ msgstr ""
 msgid "Battery Level Dot"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Left"
-msgstr ""
+msgstr "Trái"
 
+# Machine translation, not reviewed.
 msgid "Right"
-msgstr ""
+msgstr "Phải"
 
 msgid "Below"
 msgstr ""
@@ -364,14 +370,16 @@ msgstr ""
 msgid "Customized"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Device"
-msgstr ""
+msgstr "Thiết bị"
 
 msgid "No Bluetooth device paired!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "About"
-msgstr ""
+msgstr "Giới thiệu"
 
 msgid "Read me"
 msgstr ""
@@ -533,8 +541,9 @@ msgstr ""
 msgid "Panel Button"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "BudsLink Companion"
-msgstr ""
+msgstr "BudsLink Companion"
 
 msgid "Enable BudsLink integration"
 msgstr ""
@@ -578,3 +587,428 @@ msgstr ""
 
 msgid "No compatible device paired!"
 msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Biểu tượng khay. Của Jonas Kümmerlin, Marco Trevisan và nhiều tác giả khác"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Mức pin Bluetooth. Của maniacx và những người đóng góp"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Ẩn thanh. Của Thomas Vogt, Mathieu Bidon và những người đóng góp"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Ý tưởng về thanh trong suốt. Của Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr ""
+"Các thành phần của cửa sổ cài đặt này, thông qua Tare Dock. Của NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Liên kết"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "Kho mã GitHub"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Ghi công"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar gộp công sức của các dự án này vào một phần mở rộng"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Tuyên bố miễn trừ"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar là một dự án mã nguồn mở độc lập. Các dự án trên không hỗ trợ "
+"nó: hãy báo lỗi của Tare Topbar cho Tare Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Thanh trên trong suốt biết tự ẩn, có biểu tượng khay và mức pin Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Nhóm"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "Thanh trong suốt, có nền phía sau mỗi nhóm mục"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Toàn bộ thanh"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "Thanh được phủ màu từ mép này sang mép kia"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Giao diện"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Thanh trên trong suốt"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "Hình nền hiện qua phía sau các mục hoặc phía sau toàn bộ thanh"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Nền"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Phía sau"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Khớp với những gì ở phía sau"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "Nền lấy màu chính của cửa sổ hoặc hình nền ở phía sau"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Màu"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Màu đen hợp với hầu hết hình nền"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% chỉ hiện hình nền, 100% là màu đặc"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Bán kính góc"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Cửa sổ"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Tô đầy thanh khi có cửa sổ"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Khi một cửa sổ chạm tới thanh, chẳng hạn cửa sổ được phóng to"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Độ mờ đục khi có cửa sổ"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Tổng quan"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Giữ nguyên giao diện trong Tổng quan"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Tắt: Tổng quan hiện thanh theo cách GNOME vẽ ở đó"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Mức pin trong trình đơn Bluetooth của Cài đặt nhanh"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Mức pin trên thanh"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Hình dạng, kích thước và màu của biểu tượng pin"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr ""
+"Chọn biểu tượng cho từng thiết bị đã ghép đôi, hoặc bỏ qua thiết bị nào đó"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Chuột, bàn phím và tay cầm có báo mức pin cho hệ thống"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Thiết bị báo mức pin qua Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Tai nghe có mức pin riêng cho từng bên và hộp sạc"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Mức pin Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Xem tai nghe, chuột hoặc bàn phím của bạn còn bao nhiêu pin"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Thiết bị"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Giữ nguyên"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Ẩn"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Ẩn thanh trên"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "Thanh trượt đi và nhường chỗ cho các cửa sổ của bạn"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Khi nào thanh tránh sang một bên"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Tắt: thanh luôn ẩn"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Mép màn hình"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Điều gì đưa thanh trở lại"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Lực đẩy vào mép"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Con trỏ phải đẩy vào mép mạnh đến mức nào"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Thời gian đẩy vào mép"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "Việc đẩy phải diễn ra trong khoảng thời gian này"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Dành cho chủ đề vẽ góc màn hình bo tròn dưới thanh"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Trượt ở mép màn hình"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Trượt cho Tổng quan"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Hiện thanh"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Tổ hợp phím đưa thanh trở lại"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Ẩn lại sau"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Tắt đi"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s vẫn đang bật"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Nó làm cùng một việc, nên phần này của Tare Topbar chờ đến khi bạn tắt nó"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Đặt lại mọi thứ trong nhóm này"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Đặt phím tắt"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Nhấn một tổ hợp phím, ví dụ Super+Alt+T\n"
+"Esc để hủy, Backspace để xóa"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Không có"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Bỏ phím tắt"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Tự động"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Khay"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Biểu tượng khay"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "Ứng dụng tiếp tục chạy nền sẽ hiện biểu tượng trên thanh"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Biểu tượng"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Giao diện biểu tượng"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% làm mọi biểu tượng thành màu xám"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Đổi biểu tượng khay của một ứng dụng sang biểu tượng khác"
+
+# Machine translation, not reviewed.
+msgid "Opacity"
+msgstr "Độ mờ đục"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Chỉ ẩn thanh khi có cửa sổ chiếm chỗ"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Chỉ khi cửa sổ đang hoạt động chiếm chỗ"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Hiện thanh khi chuột tới gần mép màn hình"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "Trong trường hợp đó, hiện thanh cả khi toàn màn hình"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "Trong trường hợp đó, hiện cả Tổng quan"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Giữ góc nóng hoạt động ngay cả khi thanh đang ẩn"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Hiện thanh trong Tổng quan"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Giữ góc bo tròn khi thanh trên đang ẩn"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Hiệu ứng động"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Phím tắt bàn phím"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Nhấn lại phím tắt sẽ ẩn thanh"
+
+# Machine translation, not reviewed.
+msgid "Center"
+msgstr "Giữa"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Căn ngang khay"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Chế độ gọn"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Đặt các chỉ báo khay sát nhau hơn"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Bật hỗ trợ biểu tượng khay kiểu cũ"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Thêm biểu tượng khay X11 kiểu cũ vào thanh"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Kích thước biểu tượng"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Giảm độ bão hòa"
+
+# Machine translation, not reviewed.
+msgid "Brightness"
+msgstr "Độ sáng"
+
+# Machine translation, not reviewed.
+msgid "Contrast"
+msgstr "Độ tương phản"
+
+# Machine translation, not reviewed.
+msgid "Custom Icons"
+msgstr "Biểu tượng tùy chỉnh"

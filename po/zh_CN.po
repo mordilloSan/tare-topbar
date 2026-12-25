@@ -734,6 +734,358 @@ msgstr "仅当有窗口占用面板空间时才隐藏面板"
 msgid "Only when the active window takes the space"
 msgstr "仅当活动窗口占用面板空间时才隐藏面板"
 
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr "托盘图标。作者：Jonas Kümmerlin、Marco Trevisan 及众多其他作者"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "蓝牙电量。作者：maniacx 及贡献者"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "隐藏面板。作者：Thomas Vogt、Mathieu Bidon 及贡献者"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "透明面板的创意。作者：Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "此设置窗口的组件（来自 Tare Dock）。作者：NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "链接"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "GitHub 仓库"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "致谢"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar 将这些项目的成果合并为一个扩展"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "免责声明"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar 是一个独立的开源项目。上述项目不为其提供支持：请将 Tare Topbar 的"
+"问题反馈给 Tare Topbar。"
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr "可自动隐藏的透明顶栏，带有托盘图标和蓝牙电量"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "分组"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "面板透明，每组项目后面各有一块背景"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "整个面板"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "面板从一端到另一端都着色"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "外观"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "透明顶栏"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "壁纸会从项目后面或整个面板后面透出来"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "背景"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "背景范围"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "匹配后方内容"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "背景采用其后方窗口或壁纸的主色"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "颜色"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "黑色适合大多数壁纸"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% 只显示壁纸，100% 为纯色"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "圆角半径"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "窗口"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "窗口靠近时填充面板"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "当窗口触及面板时，例如最大化的窗口"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "窗口靠近时的不透明度"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "活动概览"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "在活动概览中保持相同外观"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "关闭：活动概览中按 GNOME 的默认样式显示面板"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "在快速设置的蓝牙菜单中显示电量"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "在面板中显示电量"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "电池图标的形状、大小和颜色"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "为每个已配对的设备选择图标，或排除某个设备"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "会向系统报告电量的鼠标、键盘和手柄"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "通过 Bluetooth Low Energy 报告电量的设备"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "可分别显示每只耳机和充电盒电量的耳机"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "蓝牙"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "蓝牙电量"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "查看耳机、鼠标或键盘还剩多少电量"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "设备"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "保持显示"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "隐藏"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "隐藏顶栏"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "面板会滑出屏幕，把空间让给窗口"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "面板何时让开"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "关闭：面板始终隐藏"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "屏幕边缘"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "如何唤回面板"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "边缘推力"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "指针需要用多大力度推向边缘"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "边缘推动时间"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "必须在此时间内完成推动"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "适用于在面板下方绘制屏幕圆角的主题"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "在屏幕边缘滑动"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "活动概览的滑动"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "显示面板"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "用于唤回面板的组合键"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "再次隐藏前的等待时间"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "将其关闭"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s 仍处于开启状态"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr "它的作用相同，因此 Tare Topbar 的这一部分会等到您将其关闭后再启用"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "重置此组中的所有设置"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "设置快捷键"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"请按下组合键，例如 Super+Alt+T\n"
+"按 Esc 取消，按 Backspace 清除"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "无"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "移除快捷键"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "自动"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "托盘"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "托盘图标"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "在后台持续运行的应用会在面板中显示图标"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "图标"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "图标外观"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% 会让所有图标变为灰色"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "为应用的托盘图标换一个图标"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "托盘水平对齐"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "紧凑模式"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "让托盘指示器排列得更紧密"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "将旧式 X11 托盘图标添加到面板"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "图标大小"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "降低饱和度"
+
 #~ msgid "Spacing between icons (min: 0, max: 20)"
 #~ msgstr "图标间隔（最小：0，最大：20）"
 

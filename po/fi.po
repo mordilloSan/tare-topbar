@@ -111,8 +111,9 @@ msgstr ""
 msgid "Open the BudsLink app to change the icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Quick Menu"
-msgstr ""
+msgstr "Pikavalikko"
 
 msgid "Display Battery Level"
 msgstr ""
@@ -120,8 +121,9 @@ msgstr ""
 msgid "Display battery level in the Bluetooth panel quick menu"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Indicator"
-msgstr ""
+msgstr "Ilmaisin"
 
 msgid "Configure Indicator"
 msgstr ""
@@ -270,8 +272,9 @@ msgstr ""
 msgid "Battery 3 Icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Service (BAS)"
-msgstr ""
+msgstr "Akkupalvelu (BAS)"
 
 #, javascript-format
 msgid "The button is available after disabling %s mode"
@@ -301,8 +304,9 @@ msgstr ""
 msgid "No compatible device found!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Widget Settings"
-msgstr ""
+msgstr "Akkuwidgetin asetukset"
 
 msgid "Indicator Widget Settings"
 msgstr ""
@@ -367,11 +371,13 @@ msgstr ""
 msgid "Battery Level Dot"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Left"
-msgstr ""
+msgstr "Vasen"
 
+# Machine translation, not reviewed.
 msgid "Right"
-msgstr ""
+msgstr "Oikea"
 
 msgid "Below"
 msgstr ""
@@ -385,8 +391,9 @@ msgstr ""
 msgid "Customized"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Device"
-msgstr ""
+msgstr "Laite"
 
 msgid "No Bluetooth device paired!"
 msgstr ""
@@ -554,8 +561,9 @@ msgstr ""
 msgid "Panel Button"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "BudsLink Companion"
-msgstr ""
+msgstr "BudsLink Companion"
 
 msgid "Enable BudsLink integration"
 msgstr ""
@@ -599,3 +607,432 @@ msgstr ""
 
 msgid "No compatible device paired!"
 msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Ilmaisinkuvakkeet. Tekijät Jonas Kümmerlin, Marco Trevisan ja monet muut"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Bluetooth-laitteiden akkutasot. Tekijät maniacx ja avustajat"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Palkin piilotus. Tekijät Thomas Vogt, Mathieu Bidon ja avustajat"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Idea läpinäkyvästä palkista. Tekijä Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "Tämän asetusikkunan osat, Tare Dockin kautta. Tekijä NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Linkit"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "GitHub-tietovarasto"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Tekijät"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar yhdistää näiden projektien työn yhdeksi laajennukseksi"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Vastuuvapauslauseke"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar on itsenäinen avoimen lähdekoodin projekti. Yllä olevat "
+"projektit eivät tarjoa sille tukea: ilmoita Tare Topbarin ongelmista Tare "
+"Topbarille."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Läpinäkyvä yläpalkki, joka piiloutuu ja näyttää ilmaisinkuvakkeet ja "
+"Bluetooth-laitteiden akkutasot"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Ryhmät"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "Palkki on kirkas, ja jokaisen kohderyhmän takana on tausta"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Koko palkki"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "Palkki on sävytetty reunasta reunaan"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Ulkoasu"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Läpinäkyvä yläpalkki"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "Taustakuva näkyy läpi kohteiden tai koko palkin takaa"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Tausta"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Takana"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Mukaudu taustalla olevaan"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "Tausta ottaa takana olevan ikkunan tai taustakuvan päävärin"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Väri"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Musta sopii useimpiin taustakuviin"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0 % näyttää vain taustakuvan, 100 % on yhtenäinen väri"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Kulmien säde"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Ikkunat"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Täytä palkki ikkunoiden kohdalla"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Kun ikkuna ulottuu palkkiin, esimerkiksi suurennettu ikkuna"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Peittävyys ikkunoiden kohdalla"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Yleisnäkymä"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Sama ulkoasu yleisnäkymässä"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr ""
+"Pois: yleisnäkymä näyttää palkin sellaisena kuin GNOME sen siellä piirtää"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Akkutasot pika-asetusten Bluetooth-valikossa"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Akkutasot palkissa"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Akkukuvakkeiden muoto, koko ja värit"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Valitse jokaisen laiteparin kuvake tai jätä laite pois"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr ""
+"Hiiret, näppäimistöt ja ohjaimet, jotka ilmoittavat akkunsa järjestelmälle"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Laitteet, jotka ilmoittavat akkunsa Bluetooth Low Energyn kautta"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Nappikuulokkeet, joissa on taso kummallekin napille ja kotelolle"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Bluetooth-laitteiden akkutasot"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr ""
+"Näe, paljonko akkua kuulokkeissa, hiiressä tai näppäimistössä on jäljellä"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Laitteet"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Pysyy"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Piilotus"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Piilota yläpalkki"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "Palkki liukuu pois ja antaa tilansa ikkunoille"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Milloin palkki väistyy"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Pois: palkki on aina piilossa"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Näytön reuna"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Mikä tuo palkin takaisin"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Työntö reunaan"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Kuinka voimakkaasti osoittimen on työnnettävä reunaa"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Työnnön aika"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "Työnnön on tapahduttava tämän ajan kuluessa"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Teemoille, jotka piirtävät pyöristetyt näytön kulmat palkin alle"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Liuku näytön reunalla"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Liuku yleisnäkymässä"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Näytä palkki"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Näppäinyhdistelmä, joka tuo palkin takaisin"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Piiloutuu jälleen"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Poista käytöstä"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s on yhä käytössä"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Se tekee saman työn, joten tämä Tare Topbarin osa odottaa, kunnes poistat "
+"sen käytöstä"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Palauta kaikki tässä ryhmässä"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Aseta pikanäppäin"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Paina näppäinyhdistelmää, esim. Super+Alt+T\n"
+"Esc peruuttaa, askelpalautin tyhjentää"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Ei mitään"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Poista pikanäppäin"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Automaattinen"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Kuvakkeet"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Ilmaisinkuvakkeet"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "Taustalla käynnissä pysyvät sovellukset näyttävät kuvakkeensa palkissa"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Kuvakkeet"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Kuvakkeiden ulkoasu"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100 % tekee kaikista kuvakkeista harmaita"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Anna sovelluksen ilmaisinkuvakkeelle toinen kuvake"
+
+# Machine translation, not reviewed.
+msgid "Opacity"
+msgstr "Peittävyys"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Piilota palkki vain, kun ikkuna vie sen tilan"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Vain kun aktiivinen ikkuna vie tilan"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Näytä palkki, kun hiiri lähestyy näytön reunaa"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "Näytä palkki tällöin myös koko näytön tilassa"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "Näytä tällöin myös yleisnäkymä"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Pidä kuuma kulma toiminnassa myös palkin ollessa piilossa"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Näytä palkki yleisnäkymässä"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Säilytä pyöristetyt kulmat, kun yläpalkki on piilossa"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Animaatio"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Pikanäppäimet"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Pikanäppäimen painaminen uudelleen piilottaa palkin"
+
+# Machine translation, not reviewed.
+msgid "Center"
+msgstr "Keskellä"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Ilmaisinalueen vaakasuuntainen tasaus"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Tiivis tila"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Sijoittaa ilmaisinkuvakkeet lähemmäs toisiaan"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Käytä vanhojen ilmaisinkuvakkeiden tukea"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Lisää vanhat X11-ilmaisinkuvakkeet palkkiin"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Kuvakekoko"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Värikylläisyyden vähennys"
+
+# Machine translation, not reviewed.
+msgid "Brightness"
+msgstr "Kirkkaus"
+
+# Machine translation, not reviewed.
+msgid "Contrast"
+msgstr "Kontrasti"
+
+# Machine translation, not reviewed.
+msgid "Custom Icons"
+msgstr "Mukautetut kuvakkeet"

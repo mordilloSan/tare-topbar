@@ -99,8 +99,9 @@ msgstr ""
 msgid "Open the BudsLink app to change the icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Quick Menu"
-msgstr ""
+msgstr "Meniu rapid"
 
 msgid "Display Battery Level"
 msgstr ""
@@ -108,8 +109,9 @@ msgstr ""
 msgid "Display battery level in the Bluetooth panel quick menu"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Indicator"
-msgstr ""
+msgstr "Indicator"
 
 msgid "Configure Indicator"
 msgstr ""
@@ -258,8 +260,9 @@ msgstr ""
 msgid "Battery 3 Icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Service (BAS)"
-msgstr ""
+msgstr "Serviciul de baterie (BAS)"
 
 #, javascript-format
 msgid "The button is available after disabling %s mode"
@@ -289,8 +292,9 @@ msgstr ""
 msgid "No compatible device found!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Widget Settings"
-msgstr ""
+msgstr "Configurările widgetului de baterie"
 
 msgid "Indicator Widget Settings"
 msgstr ""
@@ -355,11 +359,13 @@ msgstr ""
 msgid "Battery Level Dot"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Left"
-msgstr ""
+msgstr "Stânga"
 
+# Machine translation, not reviewed.
 msgid "Right"
-msgstr ""
+msgstr "Dreapta"
 
 msgid "Below"
 msgstr ""
@@ -373,8 +379,9 @@ msgstr ""
 msgid "Customized"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Device"
-msgstr ""
+msgstr "Dispozitiv"
 
 msgid "No Bluetooth device paired!"
 msgstr ""
@@ -542,8 +549,9 @@ msgstr ""
 msgid "Panel Button"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "BudsLink Companion"
-msgstr ""
+msgstr "BudsLink Companion"
 
 msgid "Enable BudsLink integration"
 msgstr ""
@@ -587,3 +595,436 @@ msgstr ""
 
 msgid "No compatible device paired!"
 msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Pictograme de notificare. De Jonas Kümmerlin, Marco Trevisan și mulți alți "
+"autori"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Niveluri ale bateriei Bluetooth. De maniacx și contribuitori"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Ascunderea barei. De Thomas Vogt, Mathieu Bidon și contribuitori"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Ideea barei transparente. De Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr ""
+"Elementele acestei ferestre de configurare, prin Tare Dock. De NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Legături"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "Depozit GitHub"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Mulțumiri"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar reunește munca acestor proiecte într-o singură extensie"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Declinarea responsabilității"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar este un proiect independent, cu sursă deschisă. Proiectele de "
+"mai sus nu oferă asistență pentru el: raportați problemele Tare Topbar la "
+"Tare Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"O bară superioară transparentă care se ascunde, cu pictograme de notificare "
+"și niveluri ale bateriei Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Grupuri"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr ""
+"Bara este transparentă, cu un fundal în spatele fiecărui grup de elemente"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Întreaga bară"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "Bara este colorată de la o margine la alta"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Aspect"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Bară superioară transparentă"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr ""
+"Tapetul se vede prin bară, în spatele elementelor sau în spatele întregii "
+"bare"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Fundal"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "În spate"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Potrivește cu ce este în spate"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr ""
+"Fundalul preia culoarea principală a ferestrei sau a tapetului din spate"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Culoare"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Negrul se potrivește cu majoritatea tapetelor"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% arată doar tapetul, 100% este o culoare solidă"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Raza colțurilor"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Ferestre"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Umple bara lângă ferestre"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Când o fereastră ajunge la bară, de exemplu una maximizată"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Opacitate lângă ferestre"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Vedere de ansamblu"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Același aspect în vederea de ansamblu"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Oprit: vederea de ansamblu arată bara așa cum o desenează GNOME acolo"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Niveluri ale bateriei în meniul Bluetooth din configurările rapide"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Niveluri ale bateriei în bară"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Forma, dimensiunea și culorile pictogramelor bateriei"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Alegeți pictograma fiecărui dispozitiv asociat sau omiteți unul"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Mausuri, tastaturi și controlere care raportează bateria către sistem"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Dispozitive care raportează bateria prin Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Căști cu un nivel pentru fiecare cască și pentru carcasă"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Niveluri ale bateriei Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Vedeți câtă baterie mai au căștile, mausul sau tastatura"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Dispozitive"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Rămâne"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Ascundere"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Ascunde bara superioară"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "Bara alunecă în afară și își cedează spațiul ferestrelor"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Când se dă bara la o parte"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Oprit: bara este mereu ascunsă"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Marginea ecranului"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Ce aduce bara înapoi"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Apăsare pe margine"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Cât de tare trebuie să împingă cursorul în margine"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Durata apăsării"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "Apăsarea trebuie să aibă loc în acest interval"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Pentru teme care desenează colțuri de ecran rotunjite sub bară"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Alunecare la marginea ecranului"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Alunecare pentru vederea de ansamblu"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Arată bara"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "O combinație de taste care aduce bara înapoi"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Se ascunde din nou după"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Oprește"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s este încă pornită"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Face același lucru, așa că această parte din Tare Topbar așteaptă până o "
+"opriți"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Resetează tot în acest grup"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Stabilește scurtătura"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Apăsați o combinație de taste, de ex. Super+Alt+T\n"
+"Esc anulează, Backspace șterge"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Niciuna"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Elimină scurtătura"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Automată"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Notificare"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Pictograme de notificare"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr ""
+"Aplicațiile care rulează în continuare în fundal își arată pictograma în bară"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Pictograme"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Aspectul pictogramelor"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% face gri toate pictogramele"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Dați altă pictogramă unei aplicații din zona de notificare"
+
+# Machine translation, not reviewed.
+msgid "Opacity"
+msgstr "Opacitate"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Ascunde bara doar când o fereastră îi ocupă spațiul"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Doar când fereastra activă ocupă spațiul"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Arată bara când mausul se apropie de marginea ecranului"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "În cazul de mai sus, arată bara și pe tot ecranul"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "În cazul de mai sus, arată și vederea de ansamblu"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Păstrează colțul activ sensibil, chiar și când bara este ascunsă"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Arată bara în vederea de ansamblu"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Păstrează colțurile rotunjite când bara superioară este ascunsă"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Animație"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Scurtături de tastatură"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Apăsarea din nou a scurtăturii ascunde bara"
+
+# Machine translation, not reviewed.
+msgid "Center"
+msgstr "Centru"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Alinierea orizontală a zonei de notificare"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Mod compact"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Apropie indicatorii din zona de notificare"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Activează suportul pentru pictogramele de notificare vechi"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Adaugă în bară pictogramele de notificare vechi X11"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Dimensiunea pictogramelor"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Desaturare"
+
+# Machine translation, not reviewed.
+msgid "Brightness"
+msgstr "Luminozitate"
+
+# Machine translation, not reviewed.
+msgid "Contrast"
+msgstr "Contrast"
+
+# Machine translation, not reviewed.
+msgid "Custom Icons"
+msgstr "Pictograme personalizate"

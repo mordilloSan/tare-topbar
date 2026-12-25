@@ -451,8 +451,9 @@ msgstr "الجهاز"
 msgid "No Bluetooth device paired!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "About"
-msgstr ""
+msgstr "حول"
 
 msgid "Read me"
 msgstr ""
@@ -659,3 +660,384 @@ msgstr ""
 
 msgid "No compatible device paired!"
 msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"أيقونات الحافة. من Jonas Kümmerlin و Marco Trevisan ومؤلفين كثيرين غيرهما"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "مستويات بطارية البلوتوث. من maniacx والمساهمين"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "إخفاء الشريط. من Thomas Vogt و Mathieu Bidon والمساهمين"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "فكرة الشريط الشفاف. من Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "عناصر نافذة الإعدادات هذه، عبر Tare Dock. من NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "روابط"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "مستودع GitHub"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "شكر وتقدير"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "يجمع Tare Topbar عمل هذه المشاريع في امتداد واحد"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "إخلاء المسؤولية"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar مشروع مستقل ومفتوح المصدر. المشاريع أعلاه لا تقدم الدعم له: أبلغ "
+"عن مشكلات Tare Topbar إلى Tare Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr "شريط علوي شفاف يختفي، مع أيقونات الحافة ومستويات بطارية البلوتوث"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "المجموعات"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "الشريط شفاف، مع خلفية وراء كل مجموعة من العناصر"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "الشريط كله"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "الشريط ملوّن من الحافة إلى الحافة"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "المظهر"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "شريط علوي شفاف"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "تظهر خلفية الشاشة من وراء العناصر أو من وراء الشريط كله"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "الخلفية"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "وراء"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "المطابقة مع ما في الخلف"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "تأخذ الخلفية اللون الرئيسي للنافذة أو لخلفية الشاشة التي وراءها"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "اللون"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "الأسود يناسب معظم خلفيات الشاشة"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% يُظهر خلفية الشاشة فقط، و100% لون مصمت"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "نصف قطر الزوايا"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "النوافذ"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "ملء الشريط عند النوافذ"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "عندما تصل نافذة إلى الشريط، مثل نافذة مكبّرة"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "العتامة عند النوافذ"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "النظرة العامة"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "المظهر نفسه في النظرة العامة"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "معطّل: تُظهر النظرة العامة الشريط كما يرسمه GNOME هناك"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "مستويات البطارية في قائمة البلوتوث ضمن الإعدادات السريعة"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "مستويات البطارية في الشريط"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "شكل أيقونات البطارية وحجمها وألوانها"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "اختر أيقونة كل جهاز مقترن، أو استبعد أحدها"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "الفئران ولوحات المفاتيح وأذرع التحكم التي تبلغ النظام ببطاريتها"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "الأجهزة التي تبلغ عن بطاريتها عبر Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "سماعات أذن بمستوى لكل سماعة وللعلبة"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "بلوتوث"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "مستويات بطارية البلوتوث"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "اعرف كم تبقى من بطارية سماعاتك أو فأرتك أو لوحة مفاتيحك"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "الأجهزة"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "يبقى"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "الإخفاء"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "إخفاء الشريط العلوي"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "ينزلق الشريط بعيدًا ويترك مساحته لنوافذك"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "متى يبتعد الشريط عن الطريق"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "معطّل: الشريط مخفي دائمًا"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "حافة الشاشة"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "ما الذي يعيد الشريط"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "الدفع عند الحافة"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "مدى قوة دفع المؤشر نحو الحافة"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "مدة الدفع عند الحافة"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "يجب أن يحدث الدفع خلال هذه المدة"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "للسمات التي ترسم زوايا شاشة مستديرة تحت الشريط"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "الانزلاق عند حافة الشاشة"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "الانزلاق للنظرة العامة"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "إظهار الشريط"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "مجموعة مفاتيح تعيد الشريط"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "يختفي مجددًا بعد"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "إيقافه"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s لا يزال مفعّلًا"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr "إنه يؤدي العمل نفسه، لذا ينتظر هذا الجزء من Tare Topbar حتى توقفه"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "إعادة ضبط كل ما في هذه المجموعة"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "تعيين اختصار"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"اضغط مجموعة مفاتيح، مثل Super+Alt+T\n"
+"Esc للإلغاء، Backspace للمسح"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "لا شيء"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "إزالة الاختصار"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "تلقائي"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "الحافة"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "أيقونات الحافة"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "التطبيقات التي تواصل العمل في الخلفية تعرض أيقونتها في الشريط"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "الأيقونات"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "مظهر الأيقونات"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% يجعل كل الأيقونات رمادية"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "امنح أيقونة الحافة لتطبيق ما أيقونة أخرى"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "إخفاء الشريط فقط عندما تشغل نافذة مساحته"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "فقط عندما تشغل النافذة النشطة المساحة"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "إظهار الشريط عندما تقترب الفأرة من حافة الشاشة"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "في هذه الحالة، أظهر الشريط أيضًا في وضع ملء الشاشة"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "في هذه الحالة، أظهر النظرة العامة أيضًا"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "إبقاء الزاوية الفعالة حساسة حتى عند إخفاء الشريط"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "إظهار الشريط في النظرة العامة"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "الإبقاء على الزوايا المستديرة عند إخفاء الشريط العلوي"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "الحركة"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "اختصارات لوحة المفاتيح"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "الضغط على الاختصار مجددًا يخفي الشريط"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "الوضع المدمج"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "يقرّب أيقونات الحافة بعضها من بعض"

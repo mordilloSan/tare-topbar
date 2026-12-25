@@ -706,3 +706,396 @@ msgstr "Ocultar la barra solo cuando una ventana ocupe su espacio"
 
 msgid "Only when the active window takes the space"
 msgstr "Solo cuando la ventana activa ocupe su espacio"
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Iconos de la bandeja. Por Jonas Kümmerlin, Marco Trevisan y muchos otros "
+"autores"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Niveles de batería de Bluetooth. Por maniacx y colaboradores"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Ocultación de la barra. Por Thomas Vogt, Mathieu Bidon y colaboradores"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "La idea de la barra transparente. Por Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr ""
+"Los elementos de esta ventana de configuración, a través de Tare Dock. Por "
+"NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Enlaces"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "Repositorio de GitHub"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Créditos"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar reúne el trabajo de estos proyectos en una sola extensión"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Aviso legal"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar es un proyecto independiente de código abierto. Los proyectos "
+"anteriores no le dan soporte: informe de los problemas de Tare Topbar a Tare "
+"Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Una barra superior transparente que se oculta, con iconos de la bandeja y "
+"niveles de batería de Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Grupos"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr ""
+"La barra es transparente, con un fondo detrás de cada grupo de elementos"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Barra completa"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "La barra está teñida de borde a borde"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Aspecto"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Barra superior transparente"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr ""
+"El fondo de pantalla se ve a través, detrás de los elementos o detrás de "
+"toda la barra"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Fondo"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Detrás"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Adaptarse a lo que hay detrás"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr ""
+"El fondo toma el color principal de la ventana o del fondo de pantalla que "
+"tiene detrás"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Color"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "El negro queda bien con la mayoría de los fondos de pantalla"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0 % muestra solo el fondo de pantalla, 100 % es un color sólido"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Radio de las esquinas"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Ventanas"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Rellenar la barra junto a las ventanas"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Cuando una ventana llega a la barra, por ejemplo una maximizada"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Opacidad junto a las ventanas"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Vista de actividades"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Mismo aspecto en la vista de actividades"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr ""
+"Desactivado: la vista de actividades muestra la barra como GNOME la dibuja "
+"allí"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Niveles de batería en el menú Bluetooth de los ajustes rápidos"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Niveles de batería en la barra"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Forma, tamaño y colores de los iconos de batería"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Elija el icono de cada dispositivo emparejado, o excluya alguno"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Ratones, teclados y mandos que informan de su batería al sistema"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Dispositivos que informan de su batería por Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Auriculares con un nivel para cada auricular y para el estuche"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Niveles de batería de Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Vea cuánta batería les queda a sus auriculares, ratón o teclado"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Dispositivos"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Permanece"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Ocultación"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Ocultar la barra superior"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "La barra se desliza fuera y deja su espacio a las ventanas"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Cuándo se aparta la barra"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Desactivado: la barra está siempre oculta"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Borde de la pantalla"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Qué hace volver a la barra"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Empuje en el borde"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Con cuánta fuerza debe empujar el puntero contra el borde"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Tiempo del empuje"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "El empuje debe producirse dentro de este tiempo"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Para temas que dibujan esquinas de pantalla redondeadas bajo la barra"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Deslizamiento en el borde de la pantalla"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Deslizamiento en la vista de actividades"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Mostrar la barra"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Una combinación de teclas que hace volver a la barra"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Se oculta de nuevo tras"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Desactivar"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s sigue activada"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Hace el mismo trabajo, así que esta parte de Tare Topbar espera a que la "
+"desactive"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Restablecer todo en este grupo"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Establecer atajo"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Pulse una combinación de teclas, p. ej. Super+Alt+T\n"
+"Esc cancela, Retroceso borra"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Ninguno"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Quitar atajo"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Automático"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Bandeja"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Iconos de la bandeja"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr ""
+"Las aplicaciones que siguen en segundo plano muestran su icono en la barra"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Iconos"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Aspecto de los iconos"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100 % vuelve grises todos los iconos"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Dar otro icono a una aplicación de la bandeja"
+
+# Machine translation, not reviewed.
+msgid "Opacity"
+msgstr "Opacidad"
+
+# Machine translation, not reviewed.
+msgid "Center"
+msgstr "Centro"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Alineación horizontal de la bandeja"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Modo compacto"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Acerca entre sí los indicadores de la bandeja"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Activar la compatibilidad con iconos de bandeja antiguos"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Añade los iconos de bandeja antiguos de X11 a la barra"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Tamaño de los iconos"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Desaturación"
+
+# Machine translation, not reviewed.
+msgid "Brightness"
+msgstr "Brillo"
+
+# Machine translation, not reviewed.
+msgid "Contrast"
+msgstr "Contraste"
+
+# Machine translation, not reviewed.
+msgid "Custom Icons"
+msgstr "Iconos personalizados"

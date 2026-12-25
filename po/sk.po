@@ -709,3 +709,408 @@ msgstr ""
 
 msgid "No compatible device paired!"
 msgstr "Nie je spárované žiadne kompatibilné zariadenie!"
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Ikony v oznamovacej oblasti. Autori: Jonas Kümmerlin, Marco Trevisan a mnohí "
+"ďalší"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Úrovne nabitia batérie Bluetooth. Autori: maniacx a prispievatelia"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Skrývanie lišty. Autori: Thomas Vogt, Mathieu Bidon a prispievatelia"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Nápad priehľadnej lišty. Autor: Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "Prvky tohto okna nastavení, prevzaté cez Tare Dock. Autor: NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Odkazy"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "Repozitár na GitHube"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Poďakovanie"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar spája prácu týchto projektov do jedného rozšírenia"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Upozornenie"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar je nezávislý projekt s otvoreným zdrojovým kódom. Vyššie uvedené "
+"projekty preň neposkytujú podporu: problémy s Tare Topbar hláste projektu "
+"Tare Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Priehľadná horná lišta, ktorá sa skrýva, s ikonami v oznamovacej oblasti a "
+"úrovňami nabitia batérie Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Skupiny"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "Lišta je priehľadná a každá skupina položiek má svoje pozadie"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Celá lišta"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "Lišta je zafarbená od okraja po okraj"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Vzhľad"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Priehľadná horná lišta"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "Presvitá tapeta, za položkami alebo za celou lištou"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Pozadie"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Za čím"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Prispôsobiť tomu, čo je za lištou"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "Pozadie prevezme hlavnú farbu okna alebo tapety za ním"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Farba"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Čierna sa hodí k väčšine tapiet"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0 % ukazuje iba tapetu, 100 % je plná farba"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Polomer rohov"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Okná"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Vyplniť lištu pri oknách"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Keď okno dosiahne k lište, napríklad maximalizované"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Krytie pri oknách"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Prehľad"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Rovnaký vzhľad v prehľade"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Vypnuté: prehľad ukazuje lištu tak, ako ju tam kreslí GNOME"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Úrovne nabitia batérie v ponuke Bluetooth v rýchlych nastaveniach"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Úrovne nabitia batérie na lište"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Tvar, veľkosť a farby ikon batérie"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Vyberte ikonu každého spárovaného zariadenia alebo niektoré vynechajte"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Myši, klávesnice a ovládače, ktoré hlásia stav batérie systému"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Zariadenia, ktoré hlásia stav batérie cez Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Slúchadlá s úrovňou pre každé slúchadlo a puzdro"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Úrovne nabitia batérie Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Pozrite sa, koľko batérie zostáva slúchadlám, myši alebo klávesnici"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Zariadenia"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Zostane"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Skrývanie"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Skryť hornú lištu"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "Lišta odíde a uvoľní miesto vašim oknám"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Kedy lišta ustúpi"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Vypnuté: lišta je vždy skrytá"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Okraj obrazovky"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Čo vráti lištu späť"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Tlak na okraj"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Ako silno musí ukazovateľ tlačiť na okraj"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Čas tlaku"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "K tlaku musí dôjsť v rámci tohto času"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Pre motívy, ktoré pod lištou kreslia zaoblené rohy obrazovky"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Posun pri okraji obrazovky"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Posun pre prehľad"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Zobraziť lištu"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Kombinácia klávesov, ktorá vráti lištu späť"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Znova sa skryje po"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Vypnúť"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s je stále zapnuté"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr "Robí to isté, a preto táto časť Tare Topbar čaká, kým ho nevypnete"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Obnoviť všetko v tejto skupine"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Nastaviť skratku"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Stlačte kombináciu klávesov, napr. Super+Alt+T\n"
+"Esc zruší, Backspace vymaže"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Žiadna"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Odstrániť skratku"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Automaticky"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Ikony"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Ikony v oznamovacej oblasti"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "Aplikácie spustené na pozadí ukazujú na lište svoju ikonu"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Ikony"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Vzhľad ikon"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100 % urobí všetky ikony sivými"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Dajte ikone aplikácie v oznamovacej oblasti inú podobu"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Skryť lištu, iba keď jej miesto zaberá okno"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Iba keď miesto zaberá aktívne okno"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Zobraziť lištu, keď sa myš priblíži k okraju obrazovky"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "V takom prípade zobraziť lištu aj na celej obrazovke"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "V takom prípade zobraziť aj prehľad"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Zachovať funkciu aktívneho rohu aj pri skrytej lište"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Zobraziť lištu v prehľade"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Zachovať zaoblené rohy, keď je horná lišta skrytá"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Animácia"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Klávesové skratky"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Ďalšie stlačenie skratky lištu znova skryje"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Vodorovné zarovnanie oznamovacej oblasti"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Kompaktný režim"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Umiestni ikony v oznamovacej oblasti bližšie k sebe"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Povoliť podporu starších ikon v oznamovacej oblasti"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Pridá na lištu staršie ikony X11"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Veľkosť ikon"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Zníženie sýtosti"

@@ -5,7 +5,7 @@
 #
 # Tare Topbar has one translation domain, so each language gets one catalogue. Where two
 # projects translate the same text, the first one named wins. Text that only Tare Topbar has
-# (its own settings pages) is not in any of them and stays in English until someone adds it.
+# (its own settings pages) is not in any of them, so its translations exist only in po/.
 #
 # A po/<language>.po that already exists is read first, so translations added here survive.
 set -euo pipefail

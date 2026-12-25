@@ -645,8 +645,9 @@ msgstr "Системний Трей"
 msgid "Panel Button"
 msgstr "Кнопка Панелі"
 
+# Machine translation, not reviewed.
 msgid "BudsLink Companion"
-msgstr ""
+msgstr "BudsLink Companion"
 
 msgid "Enable BudsLink integration"
 msgstr ""
@@ -692,6 +693,408 @@ msgstr ""
 
 msgid "No compatible device paired!"
 msgstr "Сумісні пристрої не з'єднано!"
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Піктограми лотка. Автори: Jonas Kümmerlin, Marco Trevisan та багато інших"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Рівні заряду Bluetooth-пристроїв. Автори: maniacx та учасники проєкту"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr ""
+"Приховування панелі. Автори: Thomas Vogt, Mathieu Bidon та учасники проєкту"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Ідея прозорої панелі. Автор: Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "Елементи цього вікна параметрів, узяті з Tare Dock. Автор: NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Посилання"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "Репозиторій на GitHub"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Подяки"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar об'єднує роботу цих проєктів в одному розширенні"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Відмова від відповідальності"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar — незалежний проєкт із відкритим кодом. Наведені вище проєкти "
+"його не підтримують: повідомляйте про проблеми Tare Topbar до Tare Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Прозора верхня панель, яка ховається, з піктограмами лотка та рівнями заряду "
+"Bluetooth-пристроїв"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Групи"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "Панель прозора, а за кожною групою елементів є тло"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Уся панель"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "Панель забарвлена від краю до краю"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Вигляд"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Прозора верхня панель"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "Шпалери просвічують за елементами або за всією панеллю"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Тло"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Де тло"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Підлаштовуватися під те, що позаду"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "Тло бере основний колір вікна або шпалер, що за ним"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Колір"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Чорний пасує до більшості шпалер"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% — видно лише шпалери, 100% — суцільний колір"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Радіус кутів"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Вікна"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Заповнювати панель біля вікон"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Коли вікно сягає панелі, наприклад розгорнуте"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Непрозорість біля вікон"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Огляд"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Такий самий вигляд в огляді"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Вимк.: в огляді панель виглядає так, як її малює GNOME"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Рівні заряду в меню Bluetooth швидких параметрів"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Рівні заряду на панелі"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Форма, розмір і кольори піктограм батареї"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Виберіть піктограму для кожного спареного пристрою або вилучіть якийсь"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Миші, клавіатури та геймпади, які повідомляють системі про заряд"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Пристрої, які повідомляють про заряд через Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Навушники з окремим рівнем для кожного навушника та футляра"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Рівні заряду Bluetooth-пристроїв"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Дізнайтеся, скільки заряду лишилося у навушників, миші чи клавіатури"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Пристрої"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Не ховається"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Сховати"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Приховувати верхню панель"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "Панель від'їжджає і віддає своє місце вікнам"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Коли панель поступається місцем"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Вимк.: панель завжди прихована"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Край екрана"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Що повертає панель"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Натиск на край"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Наскільки сильно вказівник має тиснути на край"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Час натиску"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "Натиск має статися протягом цього часу"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Для тем, які малюють заокруглені кути екрана під панеллю"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Зсув біля краю екрана"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Зсув для огляду"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Показати панель"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Комбінація клавіш, яка повертає панель"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Знову ховається через"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Вимкнути"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "Розширення «%s» досі ввімкнено"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Воно робить те саме, тому ця частина Tare Topbar чекає, доки ви його не "
+"вимкнете"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Скинути все в цій групі"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Задати комбінацію клавіш"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Натисніть комбінацію клавіш, наприклад Super+Alt+T\n"
+"Esc — скасувати, Backspace — очистити"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Немає"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Вилучити комбінацію клавіш"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Автоматично"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Лоток"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Піктограми лотка"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "Програми, які працюють у тлі, показують свою піктограму на панелі"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Піктограми"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Вигляд піктограм"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% робить усі піктограми сірими"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Замініть піктограму програми в лотку на іншу"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Ховати панель, лише коли її місце займає вікно"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Лише коли місце займає активне вікно"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Показувати панель, коли миша наближається до краю екрана"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "У цьому разі показувати панель і в повноекранному режимі"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "У цьому разі показувати також огляд"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Залишати гарячий кут чутливим, навіть коли панель прихована"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Показувати панель в огляді"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Зберігати заокруглені кути, коли верхню панель приховано"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Анімація"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Комбінації клавіш"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Повторне натискання комбінації знову ховає панель"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Горизонтальне вирівнювання лотка"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Компактний режим"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Розташовує піктограми лотка ближче одна до одної"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Додає застарілі піктограми лотка X11 на панель"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Розмір піктограм"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Знебарвлення"
 
 #~ msgid "Reported from enhanced device service"
 #~ msgstr "Звітовано з розширеної служби пристрою"

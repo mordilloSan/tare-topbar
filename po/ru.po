@@ -347,8 +347,9 @@ msgstr ""
 msgid "Battery 3 Icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Service (BAS)"
-msgstr ""
+msgstr "Служба батареи (BAS)"
 
 #, javascript-format
 msgid "The button is available after disabling %s mode"
@@ -380,8 +381,9 @@ msgstr ""
 msgid "No compatible device found!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Widget Settings"
-msgstr ""
+msgstr "Настройки виджета батареи"
 
 msgid "Indicator Widget Settings"
 msgstr "Настройки иконок системной панели"
@@ -750,3 +752,347 @@ msgstr "Скрывать панель только тогда, когда окн
 
 msgid "Only when the active window takes the space"
 msgstr "Только когда активное окно занимает пространство"
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr "Значки в трее. Авторы: Jonas Kümmerlin, Marco Trevisan и многие другие"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Уровни заряда Bluetooth-устройств. Авторы: maniacx и участники проекта"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Скрытие панели. Авторы: Thomas Vogt, Mathieu Bidon и участники проекта"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Идея прозрачной панели. Автор: Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "Элементы этого окна настроек, взятые из Tare Dock. Автор: NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Ссылки"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "Репозиторий на GitHub"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Благодарности"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar объединяет работу этих проектов в одном расширении"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Отказ от ответственности"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar — независимый проект с открытым исходным кодом. Перечисленные "
+"выше проекты его не поддерживают: сообщайте о проблемах Tare Topbar в Tare "
+"Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Прозрачная верхняя панель, которая скрывается, со значками в трее и уровнями "
+"заряда Bluetooth-устройств"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Группы"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "Панель прозрачна, а за каждой группой элементов есть фон"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Вся панель"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "Панель окрашена от края до края"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Вид"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Прозрачная верхняя панель"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "Обои просвечивают за элементами или за всей панелью"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Фон"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Где фон"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Подстраиваться под то, что сзади"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "Фон берёт основной цвет окна или обоев, которые находятся за ним"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Цвет"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Чёрный подходит к большинству обоев"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% — видны только обои, 100% — сплошной цвет"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Радиус углов"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Окна"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Заполнять панель рядом с окнами"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Когда окно доходит до панели, например развёрнутое"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Непрозрачность рядом с окнами"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Обзор"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Тот же вид в обзоре"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Выкл.: в обзоре панель выглядит так, как её рисует GNOME"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Уровни заряда в меню Bluetooth быстрых настроек"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Уровни заряда на панели"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Форма, размер и цвета значков батареи"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr ""
+"Выберите значок для каждого сопряжённого устройства или исключите какое-либо"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Мыши, клавиатуры и геймпады, которые сообщают системе о заряде"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Устройства, которые сообщают о заряде через Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Наушники с отдельным уровнем для каждого наушника и футляра"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Уровни заряда Bluetooth-устройств"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Узнайте, сколько заряда осталось у наушников, мыши или клавиатуры"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Устройства"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Не скрывается"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Скрытие"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Скрывать верхнюю панель"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "Панель уезжает и отдаёт своё место окнам"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Когда панель уступает место"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Выкл.: панель всегда скрыта"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Край экрана"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Что возвращает панель"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Нажим на край"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Насколько сильно указатель должен давить на край"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Время нажима"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "Нажим должен произойти в течение этого времени"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Для тем, которые рисуют скруглённые углы экрана под панелью"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Сдвиг у края экрана"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Сдвиг для обзора"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Показать панель"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Сочетание клавиш, которое возвращает панель"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Снова скрывается через"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Выключить"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "Расширение «%s» всё ещё включено"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Оно делает то же самое, поэтому эта часть Tare Topbar ждёт, пока вы его не "
+"выключите"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Сбросить всё в этой группе"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Задать сочетание клавиш"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Нажмите сочетание клавиш, например Super+Alt+T\n"
+"Esc — отмена, Backspace — очистка"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Нет"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Удалить сочетание клавиш"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Автоматически"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Трей"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Значки в трее"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr ""
+"Приложения, которые продолжают работать в фоне, показывают свой значок на "
+"панели"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Значки"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Вид значков"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% делает все значки серыми"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Замените значок приложения в трее на другой"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Компактный режим"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Располагает значки в трее ближе друг к другу"

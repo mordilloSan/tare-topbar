@@ -101,3 +101,441 @@ msgstr "தனிப்பயன் சின்னங்கள்"
 
 msgid "Replace any icons with custom icons from themes"
 msgstr "தீம்களிலிருந்து தனிப்பயன் ஐகான்களுடன் ஏதேனும் ஐகான்களை மாற்றவும்"
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr "தட்டு சின்னங்கள். Jonas Kümmerlin, Marco Trevisan மற்றும் பல ஆசிரியர்கள்"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "புளூடூத் மின்கல அளவுகள். maniacx மற்றும் பங்களிப்பாளர்கள்"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "பட்டையை மறைத்தல். Thomas Vogt, Mathieu Bidon மற்றும் பங்களிப்பாளர்கள்"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "ஒளிபுகும் பட்டை என்ற எண்ணம். Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "இந்த அமைப்புகள் சாளரத்தின் கூறுகள், Tare Dock வழியாக. NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "இணைப்புகள்"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "GitHub களஞ்சியம்"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "நன்றிகள்"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar இந்தத் திட்டங்களின் பணியை ஒரே நீட்டிப்பில் இணைக்கிறது"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "பொறுப்புத் துறப்பு"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar ஒரு தன்னிச்சையான திறந்த மூலத் திட்டம். மேலே உள்ள திட்டங்கள் இதற்கு ஆதரவு "
+"அளிப்பதில்லை: Tare Topbar சிக்கல்களை Tare Topbar இடம் தெரிவிக்கவும்."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"மறைந்துகொள்ளும் ஒளிபுகும் மேல் பட்டை, தட்டு சின்னங்கள் மற்றும் புளூடூத் மின்கல அளவுகளுடன்"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "குழுக்கள்"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr ""
+"பட்டை தெளிவாக இருக்கும், ஒவ்வொரு உருப்படிக் குழுவின் பின்னும் ஒரு பின்னணி இருக்கும்"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "முழுப் பட்டை"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "பட்டை ஓரத்திலிருந்து ஓரம் வரை நிறமூட்டப்படும்"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "தோற்றம்"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "ஒளிபுகும் மேல் பட்டை"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "உருப்படிகளின் பின்னோ முழுப் பட்டையின் பின்னோ சுவர்த்தாள் தெரியும்"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "பின்னணி"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "எதன் பின்"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "பின்னால் இருப்பதற்கு ஏற்ப அமை"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "பின்னால் உள்ள சாளரம் அல்லது சுவர்த்தாளின் முதன்மை நிறத்தைப் பின்னணி எடுத்துக்கொள்ளும்"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "நிறம்"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "கருப்பு பெரும்பாலான சுவர்த்தாள்களுக்குப் பொருந்தும்"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% சுவர்த்தாளை மட்டும் காட்டும், 100% முழு நிறம்"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "மூலை ஆரம்"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "சாளரங்கள்"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "சாளரங்களின் அருகே பட்டையை நிரப்பு"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "ஒரு சாளரம் பட்டையைத் தொடும்போது, எ.கா. பெரிதாக்கப்பட்ட சாளரம்"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "சாளரங்களின் அருகே ஒளிபுகாநிலை"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "மேலோட்டம்"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "மேலோட்டத்திலும் அதே தோற்றம்"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "முடக்கம்: GNOME வரையும் விதத்திலேயே மேலோட்டம் பட்டையைக் காட்டும்"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "விரைவு அமைப்புகளின் புளூடூத் பட்டியலில் மின்கல அளவுகள்"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "பட்டையில் மின்கல அளவுகள்"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "மின்கலச் சின்னங்களின் வடிவம், அளவு மற்றும் நிறங்கள்"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr ""
+"இணைக்கப்பட்ட ஒவ்வொரு சாதனத்தின் சின்னத்தையும் தேர்ந்தெடுக்கவும், அல்லது ஒன்றை விலக்கவும்"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "தங்கள் மின்கலத்தை கணினிக்குத் தெரிவிக்கும் சுட்டிகள், விசைப்பலகைகள், கட்டுப்படுத்திகள்"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Bluetooth Low Energy வழியாகத் தங்கள் மின்கலத்தைத் தெரிவிக்கும் சாதனங்கள்"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "ஒவ்வொரு காதணிக்கும் பெட்டிக்கும் தனி அளவு கொண்ட காதணி கேட்பிகள்"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "புளூடூத்"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "புளூடூத் மின்கல அளவுகள்"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr ""
+"உங்கள் கேட்பி, சுட்டி அல்லது விசைப்பலகையில் எவ்வளவு மின்கலம் மீதமுள்ளது எனப் பாருங்கள்"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "சாதனங்கள்"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "நிலைத்திருக்கும்"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "மறை"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "மேல் பட்டையை மறை"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "பட்டை நகர்ந்து சென்று தன் இடத்தை உங்கள் சாளரங்களுக்குத் தரும்"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "பட்டை எப்போது வழிவிடும்"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "முடக்கம்: பட்டை எப்போதும் மறைந்திருக்கும்"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "திரையின் ஓரம்"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "பட்டையைத் திரும்பக் கொண்டுவருவது எது"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "ஓர அழுத்தம்"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "சுட்டி ஓரத்தை எவ்வளவு வலுவாகத் தள்ள வேண்டும்"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "ஓர அழுத்த நேரம்"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "இந்த நேரத்திற்குள் அழுத்தம் நிகழ வேண்டும்"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "பட்டையின் கீழ் வட்டமான திரை மூலைகளை வரையும் கருப்பொருள்களுக்கு"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "திரை ஓரத்தில் நகர்வு"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "மேலோட்டத்திற்கான நகர்வு"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "பட்டையைக் காட்டு"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "பட்டையைத் திரும்பக் கொண்டுவரும் விசைச் சேர்க்கை"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "மீண்டும் மறையும் நேரம்"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "அதை முடக்கு"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s இன்னும் இயக்கத்தில் உள்ளது"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"அது இதே வேலையைச் செய்கிறது, எனவே நீங்கள் அதை முடக்கும் வரை Tare Topbar இன் இந்தப் "
+"பகுதி காத்திருக்கும்"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "இந்தக் குழுவில் உள்ள அனைத்தையும் மீட்டமை"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "குறுக்குவழியை அமை"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"ஒரு விசைச் சேர்க்கையை அழுத்தவும், எ.கா. Super+Alt+T\n"
+"Esc ரத்து செய்யும், Backspace அழிக்கும்"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "ஏதுமில்லை"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "குறுக்குவழியை நீக்கு"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "தானியங்கி"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "தட்டு"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "தட்டு சின்னங்கள்"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "பின்னணியில் தொடர்ந்து இயங்கும் செயலிகள் தங்கள் சின்னத்தைப் பட்டையில் காட்டும்"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "சின்னங்கள்"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "சின்னத் தோற்றம்"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% எல்லாச் சின்னங்களையும் சாம்பல் நிறமாக்கும்"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "ஒரு செயலியின் தட்டு சின்னத்திற்கு வேறு சின்னம் கொடுங்கள்"
+
+# Machine translation, not reviewed.
+msgid "About"
+msgstr "பற்றி"
+
+# Machine translation, not reviewed.
+msgid "Quick Menu"
+msgstr "விரைவுப் பட்டியல்"
+
+# Machine translation, not reviewed.
+msgid "Indicator"
+msgstr "காட்டி"
+
+# Machine translation, not reviewed.
+msgid "Battery Widget Settings"
+msgstr "மின்கல நிரல்பலகை அமைப்புகள்"
+
+# Machine translation, not reviewed.
+msgid "Device"
+msgstr "சாதனம்"
+
+# Machine translation, not reviewed.
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+msgid "Battery Service (BAS)"
+msgstr "மின்கலச் சேவை (BAS)"
+
+# Machine translation, not reviewed.
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "ஒரு சாளரம் இடத்தை எடுக்கும்போது மட்டும் பட்டையை மறை"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "செயலில் உள்ள சாளரம் இடத்தை எடுக்கும்போது மட்டும்"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "சுட்டி திரையின் ஓரத்தை நெருங்கும்போது பட்டையைக் காட்டு"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "அந்நிலையில், முழுத்திரையிலும் பட்டையைக் காட்டு"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "அந்நிலையில், மேலோட்டத்தையும் காட்டு"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "பட்டை மறைந்திருந்தாலும் செயல் மூலையை இயக்கத்தில் வை"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "மேலோட்டத்தில் பட்டையைக் காட்டு"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "மேல் பட்டை மறைந்திருக்கும்போது வட்டமான மூலைகளை வைத்திரு"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "அசைவூட்டம்"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "விசைப்பலகை குறுக்குவழிகள்"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "குறுக்குவழியை மீண்டும் அழுத்தினால் பட்டை மறையும்"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "தட்டின் கிடைமட்டச் சீரமைப்பு"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "கச்சிதப் பயன்முறை"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "தட்டு காட்டிகளை நெருக்கமாக வைக்கும்"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "பழைய தட்டு சின்னங்களுக்கான ஆதரவை இயக்கு"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "பழைய X11 தட்டு சின்னங்களைப் பட்டையில் சேர்க்கும்"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "சின்ன அளவு"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "நிறச்செறிவு குறைப்பு"

@@ -100,8 +100,9 @@ msgstr ""
 msgid "Open the BudsLink app to change the icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Quick Menu"
-msgstr ""
+msgstr "Quick Menu"
 
 msgid "Display Battery Level"
 msgstr ""
@@ -109,8 +110,9 @@ msgstr ""
 msgid "Display battery level in the Bluetooth panel quick menu"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Indicator"
-msgstr ""
+msgstr "Indicator"
 
 msgid "Configure Indicator"
 msgstr ""
@@ -257,15 +259,17 @@ msgstr ""
 msgid "Battery 3 Icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Service (BAS)"
-msgstr ""
+msgstr "Battery Service (BAS)"
 
 #, javascript-format
 msgid "The button is available after disabling %s mode"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "UPower"
-msgstr ""
+msgstr "UPower"
 
 msgid "Enable UPower Devices"
 msgstr ""
@@ -288,8 +292,9 @@ msgstr ""
 msgid "No compatible device found!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Widget Settings"
-msgstr ""
+msgstr "Battery Widget Settings"
 
 msgid "Indicator Widget Settings"
 msgstr ""
@@ -354,11 +359,13 @@ msgstr ""
 msgid "Battery Level Dot"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Left"
-msgstr ""
+msgstr "Left"
 
+# Machine translation, not reviewed.
 msgid "Right"
-msgstr ""
+msgstr "Right"
 
 msgid "Below"
 msgstr ""
@@ -372,14 +379,16 @@ msgstr ""
 msgid "Customized"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Device"
-msgstr ""
+msgstr "Device"
 
 msgid "No Bluetooth device paired!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "About"
-msgstr ""
+msgstr "About"
 
 msgid "Read me"
 msgstr ""
@@ -541,8 +550,9 @@ msgstr ""
 msgid "Panel Button"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "BudsLink Companion"
-msgstr ""
+msgstr "BudsLink Companion"
 
 msgid "Enable BudsLink integration"
 msgstr ""
@@ -586,3 +596,428 @@ msgstr ""
 
 msgid "No compatible device paired!"
 msgstr ""
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Bluetooth battery levels. By maniacx and contributors"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "The idea of the see-through bar. By Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Links"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "GitHub Repository"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Credits"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar joins the work of these projects into one extension"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Disclaimer"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Groups"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "The bar is clear, with a background behind each group of items"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Whole Bar"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "The bar is tinted from edge to edge"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Look"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "See-Through Top Bar"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "The wallpaper shows through, behind the items or behind the whole bar"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Background"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Behind"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Match What Is Behind"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr ""
+"The background takes the main colour of the window or wallpaper behind it"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Colour"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Black suits most wallpapers"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% shows only the wallpaper, 100% is a solid colour"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Corner Radius"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Windows"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Fill the Bar Under Windows"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "When a window reaches the bar, such as a maximised one"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Opacity Under Windows"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Overview"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Same Look in the Overview"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Off: the overview shows the bar the way GNOME draws it there"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Battery levels in the Bluetooth menu of Quick Settings"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Battery levels in the bar"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Shape, size and colours of the battery icons"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Choose the icon of each paired device, or leave one out"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr ""
+"Mice, keyboards and controllers that report their battery to the system"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Devices that report their battery over Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Earbuds with a level for each bud and the case"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Bluetooth Battery Levels"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "See how much battery your headphones, mouse or keyboard have left"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Devices"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Stays"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Hiding"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Hide the Top Bar"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "The bar slides away and gives its space to your windows"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "When the bar steps out of the way"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Off: the bar is always hidden"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Screen Edge"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "What brings the bar back"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Edge Push"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "How hard the pointer has to push against the edge"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Edge Push Time"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "The push has to happen within this time"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "For themes that draw rounded screen corners under the bar"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Slide at the Screen Edge"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Slide for the Overview"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Show the Bar"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "A key combination that brings the bar back"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Hides Again After"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Turn It Off"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s is still on"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Reset all in this group"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Set Shortcut"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "None"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Remove shortcut"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Automatic"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Tray"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Tray Icons"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "Apps that keep running in the background show their icon in the bar"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Icons"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Icon Look"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% makes every icon grey"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Give the tray icon of an app another icon"
+
+# Machine translation, not reviewed.
+msgid "Opacity"
+msgstr "Opacity"
+
+# Machine translation, not reviewed.
+msgid "Only hide panel when a window takes the space"
+msgstr "Only hide panel when a window takes the space"
+
+# Machine translation, not reviewed.
+msgid "Only when the active window takes the space"
+msgstr "Only when the active window takes the space"
+
+# Machine translation, not reviewed.
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Show panel when mouse approaches edge of the screen"
+
+# Machine translation, not reviewed.
+msgid "In the above case, also show panel when fullscreen"
+msgstr "In the above case, also show panel when fullscreen"
+
+# Machine translation, not reviewed.
+msgid "In the above case show overview, too"
+msgstr "In the above case show overview, too"
+
+# Machine translation, not reviewed.
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Keep hot corner sensitive, even in hidden state"
+
+# Machine translation, not reviewed.
+msgid "Show panel in overview"
+msgstr "Show panel in overview"
+
+# Machine translation, not reviewed.
+msgid "Keep round corners when top bar is hidden"
+msgstr "Keep round corners when top bar is hidden"
+
+# Machine translation, not reviewed.
+msgid "Animation"
+msgstr "Animation"
+
+# Machine translation, not reviewed.
+msgid "Keyboard shortcuts"
+msgstr "Keyboard shortcuts"
+
+# Machine translation, not reviewed.
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Pressing the shortcut again rehides the panel"
+
+# Machine translation, not reviewed.
+msgid "Center"
+msgstr "Centre"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Tray Horizontal Alignment"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Compact Mode"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Puts tray indicators closer together"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Enable Legacy Tray Icons support"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Add X11 legacy tray icons to the panel area"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Icon Size"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Desaturation"
+
+# Machine translation, not reviewed.
+msgid "Brightness"
+msgstr "Brightness"
+
+# Machine translation, not reviewed.
+msgid "Contrast"
+msgstr "Contrast"
+
+# Machine translation, not reviewed.
+msgid "Custom Icons"
+msgstr "Custom Icons"

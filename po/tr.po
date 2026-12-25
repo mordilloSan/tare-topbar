@@ -181,8 +181,9 @@ msgstr ""
 msgid "Open the BudsLink app to change the icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Quick Menu"
-msgstr ""
+msgstr "Hızlı Menü"
 
 msgid "Display Battery Level"
 msgstr ""
@@ -190,8 +191,9 @@ msgstr ""
 msgid "Display battery level in the Bluetooth panel quick menu"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Indicator"
-msgstr ""
+msgstr "Gösterge"
 
 msgid "Configure Indicator"
 msgstr ""
@@ -340,8 +342,9 @@ msgstr ""
 msgid "Battery 3 Icon"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Service (BAS)"
-msgstr ""
+msgstr "Pil Hizmeti (BAS)"
 
 #, javascript-format
 msgid "The button is available after disabling %s mode"
@@ -371,8 +374,9 @@ msgstr ""
 msgid "No compatible device found!"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Battery Widget Settings"
-msgstr ""
+msgstr "Pil Araç Takımı Ayarları"
 
 msgid "Indicator Widget Settings"
 msgstr ""
@@ -449,8 +453,9 @@ msgstr ""
 msgid "Customized"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "Device"
-msgstr ""
+msgstr "Aygıt"
 
 msgid "No Bluetooth device paired!"
 msgstr ""
@@ -618,8 +623,9 @@ msgstr ""
 msgid "Panel Button"
 msgstr ""
 
+# Machine translation, not reviewed.
 msgid "BudsLink Companion"
-msgstr ""
+msgstr "BudsLink Companion"
 
 msgid "Enable BudsLink integration"
 msgstr ""
@@ -728,6 +734,369 @@ msgstr "Üst çubuğu yalnızca bir pencere yer kapladığında gizle"
 
 msgid "Only when the active window takes the space"
 msgstr "Yalnızca etkin pencere yer kapladığında"
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Tepsi simgeleri. Jonas Kümmerlin, Marco Trevisan ve diğer birçok yazar "
+"tarafından"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Bluetooth pil düzeyleri. maniacx ve katkıda bulunanlar tarafından"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr ""
+"Çubuğun gizlenmesi. Thomas Vogt, Mathieu Bidon ve katkıda bulunanlar "
+"tarafından"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "Saydam çubuk fikri. Enrico Sorio tarafından"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr ""
+"Bu ayarlar penceresinin öğeleri, Tare Dock aracılığıyla. NarkAgni tarafından"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Bağlantılar"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "GitHub Deposu"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Emeği Geçenler"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar bu projelerin çalışmalarını tek bir eklentide birleştirir"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Sorumluluk Reddi"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar bağımsız bir açık kaynak projesidir. Yukarıdaki projeler ona "
+"destek vermez: Tare Topbar sorunlarını Tare Topbar'a bildirin."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Gizlenen, tepsi simgeleri ve Bluetooth pil düzeyleri olan saydam bir üst "
+"çubuk"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Gruplar"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "Çubuk saydamdır, her öğe grubunun arkasında bir arka plan vardır"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Tüm Çubuk"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "Çubuk bir kenardan diğerine renklendirilir"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Görünüm"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Saydam Üst Çubuk"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "Duvar kâğıdı, öğelerin veya tüm çubuğun arkasından görünür"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Arka Plan"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Neyin Arkasında"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Arkadakine Uydur"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr ""
+"Arka plan, arkasındaki pencerenin veya duvar kâğıdının ana rengini alır"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Renk"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "Siyah çoğu duvar kâğıdına uyar"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "%0 yalnızca duvar kâğıdını gösterir, %100 düz bir renktir"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Köşe Yarıçapı"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Pencereler"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Pencerelerde Çubuğu Doldur"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Bir pencere çubuğa ulaştığında, örneğin büyütülmüş bir pencere"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Pencerelerde Matlık"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Genel Görünüm"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Genel Görünüm'de Aynı Görünüm"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "Kapalı: Genel Görünüm, çubuğu GNOME'un orada çizdiği gibi gösterir"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Hızlı Ayarlar'ın Bluetooth menüsünde pil düzeyleri"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Çubukta pil düzeyleri"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Pil simgelerinin biçimi, boyutu ve renkleri"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Eşleştirilmiş her aygıtın simgesini seçin veya birini dışarıda bırakın"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Pilini sisteme bildiren fareler, klavyeler ve oyun kumandaları"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Pilini Bluetooth Low Energy ile bildiren aygıtlar"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Her kulaklık ve kutu için ayrı düzeyi olan kulak içi kulaklıklar"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Bluetooth Pil Düzeyleri"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr ""
+"Kulaklığınızın, farenizin veya klavyenizin ne kadar pili kaldığını görün"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Aygıtlar"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Kalır"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Gizleme"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Üst Çubuğu Gizle"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "Çubuk kayarak çekilir ve yerini pencerelerinize bırakır"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Çubuk ne zaman yoldan çekilir"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Kapalı: çubuk her zaman gizlidir"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Ekran Kenarı"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Çubuğu ne geri getirir"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Kenar İtmesi"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "İşaretçinin kenarı ne kadar güçlü itmesi gerektiği"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Kenar İtme Süresi"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "İtme bu süre içinde gerçekleşmelidir"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Çubuğun altına yuvarlatılmış ekran köşeleri çizen temalar için"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Ekran Kenarında Kayma"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Genel Görünüm İçin Kayma"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Çubuğu Göster"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Çubuğu geri getiren bir tuş birleşimi"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "Yeniden Gizlenme Süresi"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Kapat"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s hâlâ açık"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Aynı işi yaptığı için Tare Topbar'ın bu bölümü, siz onu kapatana kadar bekler"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Bu gruptakilerin tümünü sıfırla"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Kısayol Ayarla"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Bir tuş birleşimine basın, örn. Super+Alt+T\n"
+"Esc iptal eder, Backspace temizler"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Yok"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Kısayolu kaldır"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Otomatik"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Tepsi"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Tepsi Simgeleri"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr ""
+"Arka planda çalışmayı sürdüren uygulamalar simgelerini çubukta gösterir"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Simgeler"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Simge Görünümü"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "%100 tüm simgeleri gri yapar"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Bir uygulamanın tepsi simgesine başka bir simge verin"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Tepsinin Yatay Hizalaması"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Sıkışık Kip"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Tepsi göstergelerini birbirine yaklaştırır"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Eski X11 tepsi simgelerini çubuğa ekler"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Simge Boyutu"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Doygunluğu Azaltma"
 
 #~ msgid "Spacing between icons (min: 0, max: 20)"
 #~ msgstr "Simgeler arasında boşluk (az: 0, çok: 20)"

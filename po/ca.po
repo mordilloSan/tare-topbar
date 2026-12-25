@@ -78,3 +78,435 @@ msgstr "Oculta la barra només quan una finestra n'ocupi l'espai."
 
 msgid "Only when the active window takes the space"
 msgstr "Oculta la barra només quan la finestra activa n'ocupi l'espai."
+
+# Machine translation, not reviewed.
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Icones de la safata. Per Jonas Kümmerlin, Marco Trevisan i molts altres "
+"autors"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Nivells de bateria Bluetooth. Per maniacx i col·laboradors"
+
+# Machine translation, not reviewed.
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgstr "Ocultació de la barra. Per Thomas Vogt, Mathieu Bidon i col·laboradors"
+
+# Machine translation, not reviewed.
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "La idea de la barra transparent. Per Enrico Sorio"
+
+# Machine translation, not reviewed.
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr ""
+"Els elements d'aquesta finestra de configuració, a través de Tare Dock. Per "
+"NarkAgni"
+
+# Machine translation, not reviewed.
+msgid "Links"
+msgstr "Enllaços"
+
+# Machine translation, not reviewed.
+msgid "GitHub Repository"
+msgstr "Repositori de GitHub"
+
+# Machine translation, not reviewed.
+msgid "Credits"
+msgstr "Crèdits"
+
+# Machine translation, not reviewed.
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar uneix la feina d'aquests projectes en una sola extensió"
+
+# Machine translation, not reviewed.
+msgid "Disclaimer"
+msgstr "Avís legal"
+
+# Machine translation, not reviewed.
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar és un projecte independent de codi obert. Els projectes "
+"anteriors no hi donen suport: informeu dels problemes de Tare Topbar a Tare "
+"Topbar."
+
+# Machine translation, not reviewed.
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Una barra superior transparent que s'oculta, amb icones de la safata i "
+"nivells de bateria Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Groups"
+msgstr "Grups"
+
+# Machine translation, not reviewed.
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "La barra és transparent, amb un fons darrere de cada grup d'elements"
+
+# Machine translation, not reviewed.
+msgid "Whole Bar"
+msgstr "Barra sencera"
+
+# Machine translation, not reviewed.
+msgid "The bar is tinted from edge to edge"
+msgstr "La barra està tenyida de punta a punta"
+
+# Machine translation, not reviewed.
+msgid "Look"
+msgstr "Aspecte"
+
+# Machine translation, not reviewed.
+msgid "See-Through Top Bar"
+msgstr "Barra superior transparent"
+
+# Machine translation, not reviewed.
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr ""
+"El fons de pantalla es veu a través, darrere dels elements o darrere de tota "
+"la barra"
+
+# Machine translation, not reviewed.
+msgid "Background"
+msgstr "Fons"
+
+# Machine translation, not reviewed.
+msgid "Behind"
+msgstr "Darrere"
+
+# Machine translation, not reviewed.
+msgid "Match What Is Behind"
+msgstr "Adapta't al que hi ha darrere"
+
+# Machine translation, not reviewed.
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr ""
+"El fons pren el color principal de la finestra o del fons de pantalla que té "
+"darrere"
+
+# Machine translation, not reviewed.
+msgid "Colour"
+msgstr "Color"
+
+# Machine translation, not reviewed.
+msgid "Black suits most wallpapers"
+msgstr "El negre queda bé amb la majoria de fons de pantalla"
+
+# Machine translation, not reviewed.
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% mostra només el fons de pantalla, 100% és un color sòlid"
+
+# Machine translation, not reviewed.
+msgid "Corner Radius"
+msgstr "Radi de les cantonades"
+
+# Machine translation, not reviewed.
+msgid "Windows"
+msgstr "Finestres"
+
+# Machine translation, not reviewed.
+msgid "Fill the Bar Under Windows"
+msgstr "Omple la barra al costat de les finestres"
+
+# Machine translation, not reviewed.
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Quan una finestra arriba a la barra, com ara una de maximitzada"
+
+# Machine translation, not reviewed.
+msgid "Opacity Under Windows"
+msgstr "Opacitat al costat de les finestres"
+
+# Machine translation, not reviewed.
+msgid "Overview"
+msgstr "Vista general"
+
+# Machine translation, not reviewed.
+msgid "Same Look in the Overview"
+msgstr "Mateix aspecte a la vista general"
+
+# Machine translation, not reviewed.
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr ""
+"Desactivat: la vista general mostra la barra tal com GNOME la hi dibuixa"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Nivells de bateria al menú Bluetooth de la configuració ràpida"
+
+# Machine translation, not reviewed.
+msgid "Battery levels in the bar"
+msgstr "Nivells de bateria a la barra"
+
+# Machine translation, not reviewed.
+msgid "Shape, size and colours of the battery icons"
+msgstr "Forma, mida i colors de les icones de bateria"
+
+# Machine translation, not reviewed.
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Trieu la icona de cada dispositiu aparellat, o deixeu-ne algun fora"
+
+# Machine translation, not reviewed.
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "Ratolins, teclats i comandaments que informen de la bateria al sistema"
+
+# Machine translation, not reviewed.
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Dispositius que informen de la bateria per Bluetooth Low Energy"
+
+# Machine translation, not reviewed.
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Auriculars amb un nivell per a cada auricular i per a l'estoig"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "Bluetooth Battery Levels"
+msgstr "Nivells de bateria Bluetooth"
+
+# Machine translation, not reviewed.
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Vegeu quanta bateria els queda als auriculars, al ratolí o al teclat"
+
+# Machine translation, not reviewed.
+msgid "Devices"
+msgstr "Dispositius"
+
+# Machine translation, not reviewed.
+msgid "Stays"
+msgstr "Es queda"
+
+# Machine translation, not reviewed.
+msgid "Hiding"
+msgstr "Ocultació"
+
+# Machine translation, not reviewed.
+msgid "Hide the Top Bar"
+msgstr "Oculta la barra superior"
+
+# Machine translation, not reviewed.
+msgid "The bar slides away and gives its space to your windows"
+msgstr "La barra llisca cap enfora i cedeix l'espai a les finestres"
+
+# Machine translation, not reviewed.
+msgid "When the bar steps out of the way"
+msgstr "Quan s'aparta la barra"
+
+# Machine translation, not reviewed.
+msgid "Off: the bar is always hidden"
+msgstr "Desactivat: la barra està sempre oculta"
+
+# Machine translation, not reviewed.
+msgid "Screen Edge"
+msgstr "Vora de la pantalla"
+
+# Machine translation, not reviewed.
+msgid "What brings the bar back"
+msgstr "Què fa tornar la barra"
+
+# Machine translation, not reviewed.
+msgid "Edge Push"
+msgstr "Empenta a la vora"
+
+# Machine translation, not reviewed.
+msgid "How hard the pointer has to push against the edge"
+msgstr "Amb quina força ha d'empènyer el punter contra la vora"
+
+# Machine translation, not reviewed.
+msgid "Edge Push Time"
+msgstr "Temps de l'empenta"
+
+# Machine translation, not reviewed.
+msgid "The push has to happen within this time"
+msgstr "L'empenta s'ha de produir dins d'aquest temps"
+
+# Machine translation, not reviewed.
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr ""
+"Per a temes que dibuixen cantonades de pantalla arrodonides sota la barra"
+
+# Machine translation, not reviewed.
+msgid "Slide at the Screen Edge"
+msgstr "Lliscament a la vora de la pantalla"
+
+# Machine translation, not reviewed.
+msgid "Slide for the Overview"
+msgstr "Lliscament per a la vista general"
+
+# Machine translation, not reviewed.
+msgid "Show the Bar"
+msgstr "Mostra la barra"
+
+# Machine translation, not reviewed.
+msgid "A key combination that brings the bar back"
+msgstr "Una combinació de tecles que fa tornar la barra"
+
+# Machine translation, not reviewed.
+msgid "Hides Again After"
+msgstr "S'oculta de nou després de"
+
+# Machine translation, not reviewed.
+msgid "Turn It Off"
+msgstr "Desactiva-la"
+
+# Machine translation, not reviewed.
+msgid "%s is still on"
+msgstr "%s encara està activada"
+
+# Machine translation, not reviewed.
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Fa la mateixa feina, així que aquesta part de Tare Topbar espera fins que la "
+"desactiveu"
+
+# Machine translation, not reviewed.
+msgid "Reset all in this group"
+msgstr "Restableix-ho tot en aquest grup"
+
+# Machine translation, not reviewed.
+msgid "Set Shortcut"
+msgstr "Estableix la drecera"
+
+# Machine translation, not reviewed.
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Premeu una combinació de tecles, p. ex. Super+Alt+T\n"
+"Esc cancel·la, Retrocés esborra"
+
+# Machine translation, not reviewed.
+msgid "None"
+msgstr "Cap"
+
+# Machine translation, not reviewed.
+msgid "Remove shortcut"
+msgstr "Elimina la drecera"
+
+# Machine translation, not reviewed.
+msgid "Automatic"
+msgstr "Automàtica"
+
+# Machine translation, not reviewed.
+msgid "Tray"
+msgstr "Safata"
+
+# Machine translation, not reviewed.
+msgid "Tray Icons"
+msgstr "Icones de la safata"
+
+# Machine translation, not reviewed.
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr ""
+"Les aplicacions que continuen en segon pla mostren la seva icona a la barra"
+
+# Machine translation, not reviewed.
+msgid "Icons"
+msgstr "Icones"
+
+# Machine translation, not reviewed.
+msgid "Icon Look"
+msgstr "Aspecte de les icones"
+
+# Machine translation, not reviewed.
+msgid "100% makes every icon grey"
+msgstr "100% fa grises totes les icones"
+
+# Machine translation, not reviewed.
+msgid "Give the tray icon of an app another icon"
+msgstr "Doneu una altra icona a una aplicació de la safata"
+
+# Machine translation, not reviewed.
+msgid "About"
+msgstr "Quant a"
+
+# Machine translation, not reviewed.
+msgid "Opacity"
+msgstr "Opacitat"
+
+# Machine translation, not reviewed.
+msgid "Quick Menu"
+msgstr "Menú ràpid"
+
+# Machine translation, not reviewed.
+msgid "Indicator"
+msgstr "Indicador"
+
+# Machine translation, not reviewed.
+msgid "Battery Widget Settings"
+msgstr "Configuració del giny de bateria"
+
+# Machine translation, not reviewed.
+msgid "Device"
+msgstr "Dispositiu"
+
+# Machine translation, not reviewed.
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+msgid "Battery Service (BAS)"
+msgstr "Servei de bateria (BAS)"
+
+# Machine translation, not reviewed.
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+msgid "Left"
+msgstr "Esquerra"
+
+# Machine translation, not reviewed.
+msgid "Center"
+msgstr "Centre"
+
+# Machine translation, not reviewed.
+msgid "Right"
+msgstr "Dreta"
+
+# Machine translation, not reviewed.
+msgid "Tray Horizontal Alignment"
+msgstr "Alineació horitzontal de la safata"
+
+# Machine translation, not reviewed.
+msgid "Compact Mode"
+msgstr "Mode compacte"
+
+# Machine translation, not reviewed.
+msgid "Puts tray indicators closer together"
+msgstr "Acosta entre si els indicadors de la safata"
+
+# Machine translation, not reviewed.
+msgid "Enable Legacy Tray Icons support"
+msgstr "Activa la compatibilitat amb icones de safata antigues"
+
+# Machine translation, not reviewed.
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Afegeix les icones de safata antigues d'X11 a la barra"
+
+# Machine translation, not reviewed.
+msgid "Icon Size"
+msgstr "Mida de les icones"
+
+# Machine translation, not reviewed.
+msgid "Desaturation"
+msgstr "Dessaturació"
+
+# Machine translation, not reviewed.
+msgid "Brightness"
+msgstr "Brillantor"
+
+# Machine translation, not reviewed.
+msgid "Contrast"
+msgstr "Contrast"
+
+# Machine translation, not reviewed.
+msgid "Custom Icons"
+msgstr "Icones personalitzades"
