@@ -618,8 +618,8 @@ msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Bluetooth-laitteiden akkutasot. Tekijät maniacx ja avustajat"
 
 # Machine translation, not reviewed.
-msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
-msgstr "Palkin piilotus. Tekijät Thomas Vogt, Mathieu Bidon ja avustajat"
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "Palkin piilotus. Tekijät Thomas Vogt, Mathieu Lutfy ja avustajat"
 
 # Machine translation, not reviewed.
 msgid "The idea of the see-through bar. By Enrico Sorio"

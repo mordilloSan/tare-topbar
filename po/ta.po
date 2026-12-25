@@ -111,8 +111,8 @@ msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "புளூடூத் மின்கல அளவுகள். maniacx மற்றும் பங்களிப்பாளர்கள்"
 
 # Machine translation, not reviewed.
-msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
-msgstr "பட்டையை மறைத்தல். Thomas Vogt, Mathieu Bidon மற்றும் பங்களிப்பாளர்கள்"
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "பட்டையை மறைத்தல். Thomas Vogt, Mathieu Lutfy மற்றும் பங்களிப்பாளர்கள்"
 
 # Machine translation, not reviewed.
 msgid "The idea of the see-through bar. By Enrico Sorio"

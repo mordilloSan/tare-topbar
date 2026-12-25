@@ -115,8 +115,8 @@ msgstr ""
 "Bluetooth მოწყობილობების ელემენტის დონეები. ავტორები: maniacx და მონაწილეები"
 
 # Machine translation, not reviewed.
-msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
-msgstr "ზოლის დამალვა. ავტორები: Thomas Vogt, Mathieu Bidon და მონაწილეები"
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "ზოლის დამალვა. ავტორები: Thomas Vogt, Mathieu Lutfy და მონაწილეები"
 
 # Machine translation, not reviewed.
 msgid "The idea of the see-through bar. By Enrico Sorio"

@@ -600,8 +600,8 @@ msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Bluetoothi aku tasemed. Autorid maniacx ja kaasautorid"
 
 # Machine translation, not reviewed.
-msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
-msgstr "Riba peitmine. Autorid Thomas Vogt, Mathieu Bidon ja kaasautorid"
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "Riba peitmine. Autorid Thomas Vogt, Mathieu Lutfy ja kaasautorid"
 
 # Machine translation, not reviewed.
 msgid "The idea of the see-through bar. By Enrico Sorio"

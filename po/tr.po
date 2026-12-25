@@ -746,9 +746,9 @@ msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Bluetooth pil düzeyleri. maniacx ve katkıda bulunanlar tarafından"
 
 # Machine translation, not reviewed.
-msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
 msgstr ""
-"Çubuğun gizlenmesi. Thomas Vogt, Mathieu Bidon ve katkıda bulunanlar "
+"Çubuğun gizlenmesi. Thomas Vogt, Mathieu Lutfy ve katkıda bulunanlar "
 "tarafından"
 
 # Machine translation, not reviewed.

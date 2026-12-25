@@ -687,8 +687,8 @@ msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "블루투스 배터리 잔량. 제작: maniacx 및 기여자들"
 
 # Machine translation, not reviewed.
-msgid "Hiding the bar. By Thomas Vogt, Mathieu Bidon and contributors"
-msgstr "막대 숨기기. 제작: Thomas Vogt, Mathieu Bidon 및 기여자들"
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "막대 숨기기. 제작: Thomas Vogt, Mathieu Lutfy 및 기여자들"
 
 # Machine translation, not reviewed.
 msgid "The idea of the see-through bar. By Enrico Sorio"

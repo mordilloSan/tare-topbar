@@ -236,7 +236,7 @@ Tare Topbar joins the work of these projects. Their authors keep the copyright o
 
 - <a href="https://github.com/ubuntu/gnome-shell-extension-appindicator">AppIndicator and KStatusNotifierItem Support</a>, by Jonas Kümmerlin, Marco Trevisan and <a href="src/tray/AUTHORS.md">many other authors</a>. GPL-2.0-or-later.
 - <a href="https://github.com/maniacx/Bluetooth-Battery-Meter">Bluetooth Battery Meter</a>, by maniacx and contributors. GPL-3.0-or-later.
-- <a href="https://gitlab.gnome.org/tuxor1337/hidetopbar">Hide Top Bar</a>, by Thomas Vogt, Mathieu Bidon and contributors. GPL-3.0-or-later.
+- <a href="https://gitlab.gnome.org/tuxor1337/hidetopbar">Hide Top Bar</a>, by Thomas Vogt, Mathieu Lutfy and contributors. GPL-3.0-or-later.
 - <a href="https://github.com/esorio/transparent-topbar">Transparent Topbar</a>, by Enrico Sorio, for the idea of the see-through bar. GPL-3.0.
 - <a href="https://github.com/narkagni/dhruva">Dhruva</a>, by NarkAgni, whose settings widgets came here by way of Tare Dock. GPL-3.0-or-later.
 
